@@ -1,0 +1,31 @@
+{
+  "provenance": "synthetic",
+  "initial_sha256": "654fa4f4c26f01f1c99451c1d1ed3ef9f2a470f065cf1c3681b73673963f8a48",
+  "manifest_sha256": "758770d52b51c5db453681c6f43c32668e8a078450cccbe41f40bf03ed2f8b90",
+  "checkpoint_sha256": "c692bb2446860036138b4960b0783a5fe4e92074aa625d1716225488c6feaabe",
+  "dataset_index_sha256": "7681cf0ea937fc35bd4a329ab797ceb933618192318f79eb0de9c09e37b17d83",
+  "architecture_revision": "a41d478cb966eabce78af2b79e6cbfef3aebd589",
+  "torch": "2.2.0",
+  "python": "3.8.10",
+  "device": "cpu",
+  "hardware": "aarch64",
+  "seed": 42,
+  "batch_size": 16,
+  "epochs": 2,
+  "learning_rate": 0.0001,
+  "trainable": "dist_pred_net",
+  "optimizer": "AdamW",
+  "loss": "velocity-scale-normalized MSE",
+  "dataset_format": 2,
+  "observed_pairs": {
+    "train": 348,
+    "validation": 348
+  },
+  "windows": {
+    "train": 26,
+    "validation": 26
+  },
+  "best_validation_epoch": 2,
+  "best_validation_loss": 0.022201379156275385,
+  "elapsed_s": 21.50332230099957
+}

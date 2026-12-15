@@ -1,0 +1,8 @@
+/usr/lib/python3/dist-packages/requests/__init__.py:89: RequestsDependencyWarning: urllib3 (2.2.1) or chardet (3.0.4) doesn't match a supported version!
+  warnings.warn("urllib3 ({}) or chardet ({}) doesn't match a supported "
+/usr/local/lib/python3.8/dist-packages/transformers/utils/hub.py:124: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+There was a problem when trying to write in your cache folder (/data/models/huggingface). You should set the environment variable TRANSFORMERS_CACHE to a writable directory.
+/usr/local/lib/python3.8/dist-packages/torch/nn/modules/transformer.py:286: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(f"enable_nested_tensor is True, but self.use_nested_tensor is False because {why_not_sparsity_fast_path}")
+{"affinity": [0, 1], "peak_process_rss_kib": 1718980, "user_cpu_s": 19.097534, "system_cpu_s": 11.662823, "elapsed_s": 16.656080138000107}

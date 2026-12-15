@@ -1,0 +1,16 @@
+{
+  "start_utc": "2026-12-11T11:23:32.236177+00:00",
+  "end_utc": "2026-12-11T11:23:44.728333+00:00",
+  "wrapper_exit": 0,
+  "elapsed_s": 12.492080092999458,
+  "devices": {
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": ""
+  },
+  "containers": {
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  }
+}

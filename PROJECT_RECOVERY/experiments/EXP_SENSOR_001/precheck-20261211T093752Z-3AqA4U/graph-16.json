@@ -1,0 +1,21 @@
+{
+  "captured_utc": "2026-12-11T09:38:04.830514+00:00",
+  "discovery_seconds": 2.0,
+  "discovery_server_configured": false,
+  "domain_id_env": "16",
+  "hostname": "limo003367",
+  "localhost_only_env": "1",
+  "middleware": "rmw_fastrtps_cpp",
+  "other_nodes": [],
+  "ros_distro": "foxy",
+  "status": "observed",
+  "topics": {
+    "/parameter_events": {
+      "publishers": [],
+      "subscribers": [],
+      "types": [
+        "rcl_interfaces/msg/ParameterEvent"
+      ]
+    }
+  }
+}

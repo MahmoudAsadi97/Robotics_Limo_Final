@@ -1,0 +1,11 @@
+{
+  "validation_file": "/home/student/.local/state/limo-nav/sensor-tf-4yr7ebaj/depth_scan.npz",
+  "sha256": "fa34eb2b95146b8f93a7bf7284ac5d860a87e22fad224dca324b690ef5e79812",
+  "same_placement": true,
+  "paired_observations": 12,
+  "case_camera_m": 0.8279462652989763,
+  "case_lidar_m": 0.8298253108465998,
+  "case_median_absolute_difference_mm": 1.8409478651065236,
+  "wall_at_one_metre_median_absolute_difference_mm": 1.310730853059383,
+  "absolute_mount_verified": false
+}

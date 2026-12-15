@@ -1,0 +1,26 @@
+{
+  "context": "link-time hardware substitutes and generated JPEG only",
+  "native_source_sha256": "5998a981943f6c5ec2157ba3e0178732ae552ba3d1dc3ace4d26976af7625fde",
+  "results": {
+    "exact": {
+      "exit_code": 0,
+      "pipe_bytes": 921600
+    },
+    "truncated": {
+      "exit_code": 1,
+      "pipe_bytes": 0
+    },
+    "poll_timeout": {
+      "exit_code": 1,
+      "pipe_bytes": 0
+    },
+    "unmap_fail": {
+      "exit_code": 1,
+      "pipe_bytes": 0
+    },
+    "close_fail": {
+      "exit_code": 1,
+      "pipe_bytes": 0
+    }
+  }
+}

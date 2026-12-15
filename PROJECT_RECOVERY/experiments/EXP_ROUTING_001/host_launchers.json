@@ -1,0 +1,96 @@
+{
+  "captured_utc": "2026-12-11T10:07:03.863196+00:00",
+  "host": "limo003367",
+  "config_fields": {
+    "/etc/limo/robot.env": {
+      "ROBOT_NAME": "LM-003367",
+      "ROS_DOMAIN_ID": "16"
+    },
+    "/etc/limo-jazzy/limo-jazzy.env": {
+      "LIMO_NAMESPACE": "limo_pro_3367",
+      "ROS_DOMAIN_ID": "42",
+      "LIMO_COMPONENTS": "base lidar camera compressor description",
+      "LIMO_DDS_INTERFACE": "wlan0",
+      "LIMO_DDS_MULTICAST": "spdp",
+      "LIMO_BASE_PORT": "ttyTHS0",
+      "LIMO_CAMERA_FPS": "15"
+    }
+  },
+  "host_launcher_files": {
+    "/etc/systemd/system/limo-jazzy@.service": {
+      "sha256": "03059a82d7e1f3a6e52d0be8ebe5a2280a3e7f79ed29e20813471a75b2463f59",
+      "lines": [
+        {
+          "line": 14,
+          "text": "ExecStart=/usr/local/lib/limo-jazzy/limo-jazzy-run %i"
+        },
+        {
+          "line": 15,
+          "text": "ExecStopPost=-/bin/sh -c 'docker rm -f \"$(/usr/local/lib/limo-jazzy/limo-jazzy-run --name %i)\" >/dev/null 2>&1 || true'"
+        },
+        {
+          "line": 16,
+          "text": "Restart=always"
+        }
+      ]
+    },
+    "/usr/local/lib/limo-jazzy/limo-jazzy-run": {
+      "sha256": "c8aa5af6e0f853edba58286ee46db1dc1e8e30d34c6630d0f81574573fd174f7",
+      "lines": [
+        {
+          "line": 56,
+          "text": "base)         hardware=1; cmd=(ros2 launch limo_jazzy_bringup base.launch.py) ;;"
+        },
+        {
+          "line": 57,
+          "text": "lidar)        hardware=1; cmd=(ros2 launch limo_jazzy_bringup lidar.launch.py) ;;"
+        },
+        {
+          "line": 58,
+          "text": "camera)       hardware=1; cmd=(ros2 launch limo_jazzy_bringup camera.launch.py) ;;"
+        },
+        {
+          "line": 61,
+          "text": "-r \"in:=/$NS/limo_camera/color/image_raw\""
+        },
+        {
+          "line": 62,
+          "text": "-r \"out/compressed:=/$NS/limo_camera/color/image/compressed\") ;;"
+        },
+        {
+          "line": 72,
+          "text": "args=(--rm --init --name \"$name\" --network host --ipc host"
+        },
+        {
+          "line": 74,
+          "text": "-e ROS_DOMAIN_ID=\"$DOMAIN\" -e RMW_IMPLEMENTATION=rmw_cyclonedds_cpp"
+        },
+        {
+          "line": 81,
+          "text": "args+=(--privileged -v /dev:/dev)"
+        },
+        {
+          "line": 83,
+          "text": "gid=$(getent group $g | cut -d: -f3) && [ -n \"$gid\" ] && args+=(--group-add \"$gid\")"
+        },
+        {
+          "line": 88,
+          "text": "docker rm -f \"$name\" >/dev/null 2>&1 || true"
+        },
+        {
+          "line": 89,
+          "text": "exec docker run \"${args[@]}\" \"$IMAGE\" \"${cmd[@]}\" \"$@\""
+        }
+      ]
+    },
+    "/usr/local/bin/limo-jazzy": {
+      "sha256": "5b42748c9ca33915646adcfa23ac8d9c5489caf565f0698927c86667102efc83",
+      "lines": [
+        {
+          "line": 15,
+          "text": "# Without component names, start uses LIMO_COMPONENTS from the config. The foxglove_bridge"
+        }
+      ]
+    }
+  }
+}

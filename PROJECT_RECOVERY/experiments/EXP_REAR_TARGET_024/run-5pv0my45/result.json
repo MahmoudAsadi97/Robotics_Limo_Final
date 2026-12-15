@@ -1,0 +1,21 @@
+{
+  "completed_utc": "2026-12-11T13:07:29.741972+00:00",
+  "baseline": {
+    "scan_sha256": "84d3eb9615c50cf53419b8c6bba30e9dcdee0114a9ef751e64d5fc99ae0a780e",
+    "scans": 51,
+    "panel_supported_fraction": 0.0,
+    "median_panel_rays": 0,
+    "rear_near_scans": 47,
+    "other_near_scans": 48
+  },
+  "panel": {
+    "scan_sha256": "f811beb9594032637ad1d0383bbf3992a699810f580f59dbf80e91a4a468b4ca",
+    "scans": 52,
+    "panel_supported_fraction": 0.0,
+    "median_panel_rays": 0.0,
+    "rear_near_scans": 50,
+    "other_near_scans": 49
+  },
+  "rear_landmark_change": "inconclusive",
+  "near_return_identity": "requires_independent_confirmation"
+}

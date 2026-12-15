@@ -1,0 +1,14 @@
+{
+  "context": "link-time device syscall substitutes, generated JPEG in memory",
+  "native_sha256": "0afa06283f77816c788327784c46e8faffd3e71e8a6ae3f437b9c1da442dc1f6",
+  "exit_codes": {
+    "exact": 0,
+    "upper_tick": 0,
+    "bad_magic": 1,
+    "missing_eoi": 1,
+    "truncated": 1,
+    "wrong_shape": 1,
+    "foreign_tail": 1,
+    "poll_timeout": 1
+  }
+}

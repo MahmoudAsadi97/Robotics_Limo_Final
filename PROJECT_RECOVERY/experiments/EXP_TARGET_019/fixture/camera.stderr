@@ -1,0 +1,5 @@
+{"stage": "verify_isolation", "monotonic_ns": 13071963862220}
+{"stage": "build_native_probe", "monotonic_ns": 13071978427214}
+{"stage": "native_probe", "monotonic_ns": 13072384077636}
+{"event":"camera_timing","experiment":"EXP_SHADOW_014","mode":"fixture","origin":"generated_fixture","v4l2_timestamp_ns":13072396903000,"v4l2_flags":73728,"v4l2_sequence":0,"timestamp_clock":"monotonic","timestamp_source":"soe","timestamp_quantum_ns":1000,"receipt_monotonic_before_ns":13072396903981,"receipt_unix_ns":1796991969135224846,"receipt_monotonic_after_ns":13072396904141}
+{"experiment":"EXP_SHADOW_014","mode":"fixture","width":640,"height":480,"fourcc":"MJPG","rgb_encoding":"RGB8","rgb_bytes":921600,"jpeg_bytes":15441,"receipt_unix_ns":1796991969135224846,"jpeg_sha256":"56252a3c65b05b4d97f79c93c1d09b70822f27154bf60a0ec7d1a39ab0f19374","rgb8_sha256":"58406e162401bc70212af83b77cda0de8401ba733278c2894048168cc7eed675"}

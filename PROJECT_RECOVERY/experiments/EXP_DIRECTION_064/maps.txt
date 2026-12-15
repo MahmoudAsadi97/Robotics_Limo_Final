@@ -1,0 +1,6 @@
+183812 route-_1zl1j8n full False straight False original center -1
+184042 route-jv8j9dh1 full False straight False original center 100
+184302 route-3zmcs812 full False straight False original center 100
+184655 route-x7tk_m7k full False straight False original center -1
+184837 route-_xle3_3w full False straight False original center 100
+184916 route-wtiw2fnz full False straight False original center -1

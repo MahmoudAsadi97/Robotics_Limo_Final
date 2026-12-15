@@ -1,0 +1,178 @@
+{
+  "mode": "synthetic range, vision, odometry and motion",
+  "instruction": "Find the black box and return home",
+  "outcome": "returned_home",
+  "home": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "final_pose": [
+    -0.022613148979957382,
+    0.052983687553248636,
+    1.6653345369377348e-16
+  ],
+  "views": [
+    {
+      "xy": [
+        0.0,
+        0.0
+      ],
+      "yaw": 0.0,
+      "visible": false
+    },
+    {
+      "xy": [
+        0.0,
+        0.0
+      ],
+      "yaw": 0.7853981633974483,
+      "visible": false
+    },
+    {
+      "xy": [
+        0.0,
+        0.0
+      ],
+      "yaw": 1.5707963267948966,
+      "visible": false
+    },
+    {
+      "xy": [
+        0.0,
+        0.0
+      ],
+      "yaw": 2.356194490192345,
+      "visible": false
+    },
+    {
+      "xy": [
+        0.0,
+        0.0
+      ],
+      "yaw": 3.141592653589793,
+      "visible": false
+    },
+    {
+      "xy": [
+        0.0,
+        0.0
+      ],
+      "yaw": -2.3561944901923453,
+      "visible": false
+    },
+    {
+      "xy": [
+        0.0,
+        0.0
+      ],
+      "yaw": -1.570796326794897,
+      "visible": false
+    },
+    {
+      "xy": [
+        0.0,
+        0.0
+      ],
+      "yaw": -0.7853981633974485,
+      "visible": false
+    },
+    {
+      "xy": [
+        -0.36745872120970885,
+        1.2025098270483963
+      ],
+      "yaw": 2.160454731322298,
+      "visible": false
+    },
+    {
+      "xy": [
+        -0.36745872120970885,
+        1.2025098270483963
+      ],
+      "yaw": 2.945852894719746,
+      "visible": false
+    },
+    {
+      "xy": [
+        -0.36745872120970885,
+        1.2025098270483963
+      ],
+      "yaw": -2.551934249062392,
+      "visible": true
+    }
+  ],
+  "legs": [
+    {
+      "name": "search_viewpoint",
+      "planned_poses": 52,
+      "tracking": {
+        "simulated_seconds": 19.7,
+        "traveled_m": 1.28,
+        "endpoint_error_m": 0.058,
+        "footprint_radius_m": 0.205,
+        "final_xy": [
+          -0.36745872120970885,
+          1.2025098270483963
+        ],
+        "final_yaw": 2.160454731322298
+      },
+      "odom_endpoint": [
+        -0.36745872120970885,
+        1.2025098270483963,
+        2.160454731322298
+      ]
+    },
+    {
+      "name": "approach",
+      "planned_poses": 51,
+      "tracking": {
+        "simulated_seconds": 13.2,
+        "traveled_m": 1.221,
+        "endpoint_error_m": 0.059,
+        "footprint_radius_m": 0.205,
+        "final_xy": [
+          -1.2237671208723486,
+          0.46301103382320613
+        ],
+        "final_yaw": -1.1828370765893248
+      },
+      "odom_endpoint": [
+        -1.2237671208723486,
+        0.4630110338232059,
+        -1.1828370765893248
+      ]
+    },
+    {
+      "name": "return_home",
+      "planned_poses": 77,
+      "tracking": {
+        "simulated_seconds": 27.2,
+        "traveled_m": 1.89,
+        "endpoint_error_m": 0.058,
+        "footprint_radius_m": 0.205,
+        "final_xy": [
+          -0.022613148979956317,
+          0.05298368755324884
+        ],
+        "final_yaw": -7.472153681756306
+      },
+      "odom_endpoint": [
+        -0.022613148979957382,
+        0.052983687553248636,
+        -1.1889683745767206
+      ]
+    }
+  ],
+  "arrival": {
+    "standoff_m": 0.4857773818155933,
+    "bearing_rad": 0.09204684886340675,
+    "position": [
+      -1.2237671208723486,
+      0.4630110338232059
+    ]
+  },
+  "map_updates": 32,
+  "closest_simulated_return_m": 0.4542716145515442,
+  "wheel_commands": 0
+}

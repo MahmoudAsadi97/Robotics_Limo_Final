@@ -1,0 +1,5 @@
+pair_id,config,expected_object,first_object,elapsed_s,time_limit_s,collision,takeover,interventions,travelled_m,end_reason
+synthetic-a,synthetic-baseline,bottle,bottle,22,45,0,0,1,1.8,stop
+synthetic-a,synthetic-optimized,bottle,bottle,17,45,0,0,0,1.7,stop
+synthetic-b,synthetic-baseline,cup,chair,31,45,1,1,2,2.0,collision
+synthetic-b,synthetic-optimized,cup,cup,29,45,0,0,1,1.9,stop

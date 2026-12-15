@@ -1,0 +1,36 @@
+--- a/lelan_hybrid.py
++++ b/lelan_hybrid.py
+@@ -2,7 +2,6 @@
+ import argparse
+ from pathlib import Path
+ import time
+-from threading import Lock
+ 
+ from bench import summarize
+ from lelan_baseline import bearing, load_policy, process_observation, save, sha256_file
+@@ -25,7 +24,6 @@
+         else:
+             raise ValueError("unknown text encoder format")
+         self.head = TrtHead(engine, gpu_allocator=gpu_allocator)
+-        self._predict_lock = Lock()
+         self.prompt = None
+         self.embedding = None
+ 
+@@ -35,14 +33,11 @@
+ 
+         if rgb.mode != "RGB" or not isinstance(prompt, str) or not prompt.strip():
+             raise ValueError("a decoded RGB image and nonempty text instruction are required")
+-        # One TRT context, output buffer and prompt cache belong to this stream.
+-        # The blocking CPU copy finishes before the next caller reuses the buffer.
+-        with self._predict_lock, torch.cuda.stream(self.head.stream), torch.inference_mode():
+-            device = self.head.stream.device
++        with torch.inference_mode():
+             if prompt != self.prompt:
+-                self.embedding = self.encode_text(clip.tokenize([prompt]).to(device)).float()
++                self.embedding = self.encode_text(clip.tokenize([prompt]).cuda()).float()
+                 self.prompt = prompt
+-            features = process_observation(rgb).to(device), self.embedding
++            features = process_observation(rgb).cuda(), self.embedding
+             horizon = self.head.predict(features).cpu()[0]
+         if horizon.shape != (24, 2) or not torch.isfinite(horizon).all():
+             raise ValueError("invalid action horizon")

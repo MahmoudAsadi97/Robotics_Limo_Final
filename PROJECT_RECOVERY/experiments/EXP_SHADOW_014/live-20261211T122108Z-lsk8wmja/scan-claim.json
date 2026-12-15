@@ -1,0 +1,18 @@
+{
+  "experiment": "EXP_SHADOW_014",
+  "stream": "scan",
+  "scanner": {
+    "alias": "/dev/ydlidar",
+    "tty": "/dev/ttyUSB0",
+    "char_numbers": "188:0",
+    "gid": 20,
+    "usb_node": "/dev/bus/usb/001/009",
+    "usb_port": "1-2.4",
+    "usb_vid": "10c4",
+    "usb_pid": "ea60",
+    "usb_model": "CP2102 USB to UART Bridge Controller",
+    "driver": "cp210x"
+  },
+  "approval_sha256": "b5c4fab37cfbb1a9eb90c11d9b5a153b9de98ce7789be45b5f9799dadf615666",
+  "claimed_utc": "2026-12-11T12:21:20.333951+00:00"
+}

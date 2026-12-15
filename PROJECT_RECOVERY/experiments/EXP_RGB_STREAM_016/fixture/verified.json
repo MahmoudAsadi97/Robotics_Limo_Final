@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "context": "link-time device substitutes with private image and zero capture devices",
+  "source_sha256": {
+    "stream.c": "b12418315697e1837179f10b9cbd861a8dc40137e1714db1da60fe80ba6e2f75",
+    "mock.c": "c6047d897f36fb51ec60e317ae21d06e8590cf30a7e7c989cd098ca8b335d3f1",
+    "isolated.py": "2b6130f5239b44915782b89edd686eca7057905ec4198cfca71a73b848def41f",
+    "run.sh": "d919df12499b3a57a369c109ca6fc4a4e40059a0e4c6f92abd3d647949b9e044",
+    "run_profile.py": "1f69272192434b706e770e34e3d6aa4a5bfcee06c139045395d208d8dc2d03c5"
+  },
+  "fixture_sha256": {
+    "vga30": "46fdbcb35c72f17cae58ed7b2ec896b752ef9b9e96698fcade5f0cbc539fbcc5",
+    "vga15": "ec32c52a42ee5d108bb94d4aacc545994dbf700d9cb5d99e19b0c30c6d106e5c",
+    "qvga30": "da7d9e4c3762f59b1b0a031f8e072bb0dc1d9b798a7bef77ee690cb9c2d506c8"
+  }
+}

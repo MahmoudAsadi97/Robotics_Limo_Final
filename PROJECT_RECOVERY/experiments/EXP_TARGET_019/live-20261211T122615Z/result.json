@@ -1,0 +1,83 @@
+{
+  "passed": true,
+  "mode": "capture-approved",
+  "experiment": "EXP_TARGET_019",
+  "rgb_sha256": "5b514a0adda1c37643b11d39bba91e9d2a3925d72114854f08e5437ab07f1ca5",
+  "bytes": 921600,
+  "camera": {
+    "experiment": "EXP_SHADOW_014",
+    "mode": "capture-approved",
+    "width": 640,
+    "height": 480,
+    "fourcc": "MJPG",
+    "rgb_encoding": "RGB8",
+    "rgb_bytes": 921600,
+    "jpeg_bytes": 21784,
+    "receipt_unix_ns": 1796991988903625334,
+    "jpeg_sha256": "e8aba1acbf33cda8891844a8e867fdea747cee6f297f208d0de1aca77c6f6bc1",
+    "rgb8_sha256": "5b514a0adda1c37643b11d39bba91e9d2a3925d72114854f08e5437ab07f1ca5"
+  },
+  "time_source": {
+    "event": "camera_timing",
+    "experiment": "EXP_SHADOW_014",
+    "mode": "capture-approved",
+    "origin": "v4l2_dequeue",
+    "v4l2_timestamp_ns": 13092133064000,
+    "v4l2_flags": 73729,
+    "v4l2_sequence": 2,
+    "timestamp_clock": "monotonic",
+    "timestamp_source": "soe",
+    "timestamp_quantum_ns": 1000,
+    "receipt_monotonic_before_ns": 13092165304373,
+    "receipt_unix_ns": 1796991988903625334,
+    "receipt_monotonic_after_ns": 13092165304757
+  },
+  "warm_selected": [
+    {
+      "event": "camera_warm_buffer",
+      "ordinal": 2,
+      "sequence": 2,
+      "flags": 73729,
+      "monotonic_soe": true,
+      "age_ns": 32240757,
+      "selected": true
+    }
+  ],
+  "source_to_event_ms": {
+    "camera_dequeue": 32.240757,
+    "host_rgb": 159.323753,
+    "policy_finished": 185.778262,
+    "policy_available": 199.970828,
+    "detector_finished": 249.060999,
+    "detector_available": 257.693925,
+    "camera_digest_available": 158.276198,
+    "all_outputs_available": 257.693925
+  },
+  "event_monotonic_ns": {
+    "camera_dequeue": 13092165304757,
+    "host_rgb": 13092292387753,
+    "policy_finished": 13092318842262,
+    "policy_available": 13092333034828,
+    "detector_finished": 13092382124999,
+    "detector_available": 13092390757925,
+    "camera_digest_available": 13092291340198,
+    "all_outputs_available": 13092390757925
+  },
+  "class_counts": {
+    "0.20": 1,
+    "0.35": 0,
+    "0.50": 0,
+    "0.65": 0,
+    "0.80": 0
+  },
+  "primary_threshold": 0.5,
+  "primary_outcome": "no_candidate_evidence",
+  "ground_truth": "unknown",
+  "log_only": true,
+  "component_exit_codes": [
+    0,
+    0,
+    0
+  ],
+  "completed_utc": "2026-12-11T12:26:30.950163+00:00"
+}

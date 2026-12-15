@@ -1,0 +1,26 @@
+{
+  "experiment": "EXP_GUI_013",
+  "passed": true,
+  "camera": {
+    "identity_ok": true,
+    "visible_owners_clear": true,
+    "usb_vid_pid": [
+      "2bc5",
+      "0557"
+    ],
+    "camera_name": "Dabai DC1: Dabai DC1",
+    "camera_index": "0",
+    "usb_port": "1-3.2",
+    "targets": [
+      "/dev/video0",
+      "/dev/video1",
+      "/dev/bus/usb/001/005",
+      "/dev/ttyTHS0"
+    ],
+    "owner_pids": "",
+    "owner_diagnostics": "",
+    "fuser_exit": 1,
+    "conflicting_containers": []
+  },
+  "checked_utc": "2026-12-11T12:01:24.028352+00:00"
+}

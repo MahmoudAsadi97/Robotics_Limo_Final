@@ -1,0 +1,61 @@
+{
+  "time_utc": "2026-12-11T11:05:30.884302+00:00",
+  "host": "limo003367",
+  "ssh_context": true,
+  "workspace": "/home/student/limo_nav_mahmoud_session",
+  "branch": "Mahmoud_Dev",
+  "git_head": "2c283be2e0b202f9082fa290ce66c932dfc38791",
+  "source_sha256": {
+    "run.sh": "86bc1fdb21634c107ff3580d70d6abe85c5daa01619a78a970775d6770e5b03c",
+    "prepare.py": "477186eced443aa1197ec23883d74dd213a0c302bbf85cfa6cde0e92260ac223",
+    "native.patch": "9f9f0d0b2b554e773c6b286aa67036849aa3f682737dd43a238befb558cb501d",
+    "jpeg_decode.h": "83527de59f3532a377a2a7517e3e15f55f04e7c7cf8559a964790065ba613f9e",
+    "../EXP_RGB_003/capture.py": "787c5233002461b0d73171ecc3d9c494823bd2c82124aa194edcfefdba2c644d",
+    "../EXP_RGB_004/native.c": "d4b280e16be0f022d585b28d6fd59623fe9c1f424993e08fc69fa4698ab28950",
+    "../EXP_RGB_004/run.sh": "4e0d1305d51f18f3b754da1a9226414cba7cac756d42eac2bcf6d49c80e88bbf",
+    "../EXP_RGB_004/capture.py": "1090b6ae4248ac559924036460f281ed71ad07c18b3f4ae5f33ae9ccb1ccd9d5"
+  },
+  "free_bytes": 19012358144,
+  "device": [
+    81,
+    0
+  ],
+  "device_group": 44,
+  "usb": [
+    "2bc5",
+    "0557"
+  ],
+  "index": "0",
+  "name": "Dabai DC1: Dabai DC1",
+  "image": "sha256:75078d6ed68c0018eae1059954509fb9ee7721e0c8497e16b244a1c5d7f69401",
+  "dry": {
+    "experiment": "EXP_RGB_005",
+    "mode": "check",
+    "frames_read": 0,
+    "native_sha256_check": true
+  },
+  "containers": {
+    "code": 0,
+    "out": "",
+    "err": ""
+  },
+  "units": {
+    "code": 0,
+    "out": "",
+    "err": ""
+  },
+  "owners": {
+    "code": 1,
+    "out": "",
+    "err": ""
+  },
+  "controller_matches": [],
+  "checks": {
+    "identity": true,
+    "source_and_dry": true,
+    "camera": true,
+    "no_reported_owners": true,
+    "no_known_competitors": true,
+    "storage": true
+  }
+}

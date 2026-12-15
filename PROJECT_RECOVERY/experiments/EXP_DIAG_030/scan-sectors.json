@@ -1,0 +1,81 @@
+{
+  "source": "limo003367, native ROS Jazzy domain 93 /scan laser_link",
+  "timing": "five seconds of subscription including discovery",
+  "stamp_ns_first": 1797001152858936000,
+  "stamp_ns_last": 1797001156942073000,
+  "count": 42,
+  "near_m": 0.065,
+  "sectors_45deg": {
+    "front": {
+      "scans_near": 0,
+      "median_near_beams": 0.0,
+      "range_of_per_scan_min_m": [
+        3.224,
+        3.32
+      ]
+    },
+    "front_left": {
+      "scans_near": 0,
+      "median_near_beams": 0.0,
+      "range_of_per_scan_min_m": [
+        1.595,
+        1.606
+      ]
+    },
+    "left": {
+      "scans_near": 0,
+      "median_near_beams": 0.0,
+      "range_of_per_scan_min_m": [
+        1.493,
+        1.497
+      ]
+    },
+    "rear_left": {
+      "scans_near": 0,
+      "median_near_beams": 0.0,
+      "range_of_per_scan_min_m": [
+        0.083,
+        0.107
+      ]
+    },
+    "rear": {
+      "scans_near": 41,
+      "median_near_beams": 4.0,
+      "range_of_per_scan_min_m": [
+        0.03,
+        0.08
+      ]
+    },
+    "rear_right": {
+      "scans_near": 0,
+      "median_near_beams": 0.0,
+      "range_of_per_scan_min_m": [
+        0.069,
+        0.103
+      ]
+    },
+    "right": {
+      "scans_near": 0,
+      "median_near_beams": 0.0,
+      "range_of_per_scan_min_m": [
+        0.229,
+        0.257
+      ]
+    },
+    "front_right": {
+      "scans_near": 0,
+      "median_near_beams": 0.0,
+      "range_of_per_scan_min_m": [
+        0.706,
+        0.732
+      ]
+    }
+  },
+  "bins_10deg_center_ccw_from_forward__scans_with_near_return": {
+    "-180": 25,
+    "-170": 20,
+    "-160": 33,
+    "160": 17,
+    "170": 21
+  }
+}

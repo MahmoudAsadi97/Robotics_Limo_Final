@@ -1,0 +1,124 @@
+{
+  "isolation": {
+    "interfaces": [
+      "lo"
+    ],
+    "devices": {
+      "/dev/urandom": [
+        1,
+        9
+      ],
+      "/dev/zero": [
+        1,
+        5
+      ],
+      "/dev/tty": [
+        5,
+        0
+      ],
+      "/dev/full": [
+        1,
+        7
+      ],
+      "/dev/random": [
+        1,
+        8
+      ],
+      "/dev/null": [
+        1,
+        3
+      ],
+      "/dev/pts/ptmx": [
+        5,
+        2
+      ]
+    },
+    "effective_caps": "0000000000000000",
+    "no_new_privileges": "1"
+  },
+  "sensor_drivers": {
+    "camera": {
+      "argv": [
+        "ros2",
+        "launch",
+        "limo_jazzy_bringup",
+        "camera.launch.py",
+        "namespace:=stationary_fixture",
+        "fps:=15"
+      ],
+      "launch_sha256": "38ae6ee632e24edd82c37fa34e9e7108fdb6212a726ec4fbc2d21f8e60543a16",
+      "exit_before_shutdown": null,
+      "exit_after_shutdown": 0
+    },
+    "lidar": {
+      "argv": [
+        "ros2",
+        "launch",
+        "limo_jazzy_bringup",
+        "lidar.launch.py",
+        "namespace:=stationary_fixture"
+      ],
+      "launch_sha256": "514fe852c95b6f96a48f1ef2e4f9619076e351b5a2c0e28e18a211a91ac49a1a",
+      "exit_before_shutdown": null,
+      "exit_after_shutdown": 0
+    }
+  },
+  "authority": "hardware-free fixture",
+  "nodes": [
+    "/fixture_introspection",
+    "/launch_ros_32",
+    "/stationary_fixture/limo_camera/camera_container",
+    "/stationary_fixture/limo_camera/limo_camera",
+    "/stationary_fixture/static_tf_pub_laser",
+    "/stationary_fixture/ydlidar_ros2_driver_node"
+  ],
+  "topics": [
+    [
+      "/parameter_events",
+      "rcl_interfaces/msg/ParameterEvent"
+    ],
+    [
+      "/rosout",
+      "rcl_interfaces/msg/Log"
+    ],
+    [
+      "/stationary_fixture/limo_camera/color/image_raw",
+      "sensor_msgs/msg/Image"
+    ],
+    [
+      "/stationary_fixture/limo_camera/depth/image_raw",
+      "sensor_msgs/msg/Image"
+    ],
+    [
+      "/stationary_fixture/scan",
+      "sensor_msgs/msg/LaserScan"
+    ],
+    [
+      "/tf_static",
+      "tf2_msgs/msg/TFMessage"
+    ]
+  ],
+  "max_publishers": {
+    "/parameter_events": 5,
+    "/stationary_fixture/limo_camera/color/image_raw": 0,
+    "/stationary_fixture/limo_camera/depth/image_raw": 0,
+    "/stationary_fixture/scan": 1,
+    "/rosout": 4,
+    "/tf_static": 1
+  },
+  "process_executables": [
+    "component_container",
+    "docker-init",
+    "python3",
+    "static_transform_publisher",
+    "timeout",
+    "ydlidar_ros2_driver_node"
+  ],
+  "received_samples": {
+    "rgb": 0,
+    "depth": 0,
+    "scan": 0
+  },
+  "command_topics": [],
+  "motion_nodes": []
+}

@@ -1,0 +1,2 @@
+{"target": "black box", "rgb_sha256": "0b150fd32588b1daca5569992ebe559c0102c837306b1af4c44d35128ec58366", "seconds_since_start": 18.971917994999785, "request_seconds": 0.6639285250003013, "regions": []}
+{"target": "blue bottle", "rgb_sha256": "0b150fd32588b1daca5569992ebe559c0102c837306b1af4c44d35128ec58366", "seconds_since_start": 19.63610528799927, "request_seconds": 0.1105314010001166, "regions": []}

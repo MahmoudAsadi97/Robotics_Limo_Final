@@ -1,0 +1,11 @@
+{
+  "weights_sha256": "654fa4f4c26f01f1c99451c1d1ed3ef9f2a470f065cf1c3681b73673963f8a48",
+  "precision": "FP32",
+  "cases_sha256": "09165eb440577e87b06c1b4acdf1ff2a2b9a78f9901b0d580aaa4024f94fc165",
+  "torch": "2.2.0",
+  "cuda": "11.4",
+  "gpu": "Orin",
+  "tf32": false,
+  "cases": 48,
+  "forward_passes": 96
+}

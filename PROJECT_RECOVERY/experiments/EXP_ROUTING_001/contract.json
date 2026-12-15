@@ -1,0 +1,32 @@
+{
+  "scope": {
+    "hostname": "simulated-limo",
+    "domain_id_env": "16",
+    "middleware": "rmw_fastrtps_cpp",
+    "localhost_only_env": null,
+    "discovery_server_configured": true
+  },
+  "nodes": {
+    "policy": "/example/policy",
+    "expert": "/example/teleop",
+    "mux": "/twist_mux",
+    "safety": "/collision_monitor",
+    "guard": "/cmd_vel_guard",
+    "base": "/example/base",
+    "scanner": "/example/laser"
+  },
+  "topics": {
+    "policy": "/nav/vla_cmd_vel",
+    "expert": "/nav/teleop_cmd_vel",
+    "selected": "/cmd_vel_mux",
+    "filtered": "/cmd_vel",
+    "base_input": "/cmd_vel_safe",
+    "scan": "/scan"
+  },
+  "command_type": "geometry_msgs/msg/Twist",
+  "stop_only_node": "/cmd_vel_watchdog",
+  "command_observers": {
+    "selected": ["/safety_logger"],
+    "filtered": ["/safety_logger"]
+  }
+}

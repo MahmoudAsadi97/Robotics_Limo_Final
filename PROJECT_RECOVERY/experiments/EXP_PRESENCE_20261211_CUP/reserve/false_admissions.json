@@ -1,0 +1,106 @@
+[
+  {
+    "image_id": 560011,
+    "mode": "full",
+    "cup_score": 0.3907884359359741,
+    "highest_annotation_iou": 0.888795374731048,
+    "coco_annotation": 1536000,
+    "overlapping_class": "bowl"
+  },
+  {
+    "image_id": 559513,
+    "mode": "full_and_tiles",
+    "cup_score": 0.552327036857605,
+    "highest_annotation_iou": 0.07533169676730259,
+    "coco_annotation": 687555,
+    "overlapping_class": "fork"
+  },
+  {
+    "image_id": 84664,
+    "mode": "full",
+    "cup_score": 0.23732727766036987,
+    "highest_annotation_iou": 0.0333819542709769,
+    "coco_annotation": 1616768,
+    "overlapping_class": "dining table"
+  },
+  {
+    "image_id": 363840,
+    "mode": "full",
+    "cup_score": 0.2835161089897156,
+    "highest_annotation_iou": 0.0,
+    "coco_annotation": 1968468,
+    "overlapping_class": "tv"
+  },
+  {
+    "image_id": 523100,
+    "mode": "full_and_tiles",
+    "cup_score": 0.5439921617507935,
+    "highest_annotation_iou": 0.6535792722158836,
+    "coco_annotation": 1911836,
+    "overlapping_class": "orange"
+  },
+  {
+    "image_id": 32334,
+    "mode": "full",
+    "cup_score": 0.48411428928375244,
+    "highest_annotation_iou": 0.055798851174857986,
+    "coco_annotation": 1496388,
+    "overlapping_class": "wine glass"
+  },
+  {
+    "image_id": 32334,
+    "mode": "full_and_tiles",
+    "cup_score": 0.7448861598968506,
+    "highest_annotation_iou": 0.05434490436584796,
+    "coco_annotation": 1496388,
+    "overlapping_class": "wine glass"
+  },
+  {
+    "image_id": 16439,
+    "mode": "full",
+    "cup_score": 0.2364875078201294,
+    "highest_annotation_iou": 0.6121294062552036,
+    "coco_annotation": 1497036,
+    "overlapping_class": "wine glass"
+  },
+  {
+    "image_id": 513041,
+    "mode": "full",
+    "cup_score": 0.261552631855011,
+    "highest_annotation_iou": 0.7828466211394685,
+    "coco_annotation": 1495937,
+    "overlapping_class": "wine glass"
+  },
+  {
+    "image_id": 512476,
+    "mode": "full_and_tiles",
+    "cup_score": 0.6234279274940491,
+    "highest_annotation_iou": 0.0,
+    "coco_annotation": 1133133,
+    "overlapping_class": "sink"
+  },
+  {
+    "image_id": 312192,
+    "mode": "full",
+    "cup_score": 0.3130824863910675,
+    "highest_annotation_iou": 0.49058551511273896,
+    "coco_annotation": 80226,
+    "overlapping_class": "bottle"
+  },
+  {
+    "image_id": 511453,
+    "mode": "full",
+    "cup_score": 0.6180609464645386,
+    "highest_annotation_iou": 0.9067348825788734,
+    "coco_annotation": 93252,
+    "overlapping_class": "bottle"
+  },
+  {
+    "image_id": 511453,
+    "mode": "full_and_tiles",
+    "cup_score": 0.6757060885429382,
+    "highest_annotation_iou": 0.9590333025701537,
+    "coco_annotation": 93252,
+    "overlapping_class": "bottle"
+  }
+]

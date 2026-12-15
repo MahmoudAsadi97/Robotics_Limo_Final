@@ -1,0 +1,48 @@
+[camera]
+[INFO] [launch]: All log files can be found below /tmp/roslog/2026-12-11-10-53-34-222241-sensor-launch-fixture-32
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [component_container-1]: process started with pid [73]
+[component_container-1] [INFO] [1796986414.965136601] [stationary_fixture.limo_camera.camera_container]: Load Library: /opt/limo_ws/install/lib/liborbbec_camera.so
+[component_container-1] [INFO] [1796986415.289356557] [stationary_fixture.limo_camera.camera_container]: Found class: rclcpp_components::NodeFactoryTemplate<orbbec_camera::OBCameraNodeDriver>
+[component_container-1] [INFO] [1796986415.289459857] [stationary_fixture.limo_camera.camera_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<orbbec_camera::OBCameraNodeDriver>
+[component_container-1] [12/11 10:53:35.351745][error][73][Logger.cpp:130] Error creating file sink for logger! Failed opening file Log//OrbbecSDK.log.txt for writing: No such file or directory
+[component_container-1] [12/11 10:53:35.352218][info][73][Context.cpp:68] Context created with config: /opt/limo_ws/install/share/orbbec_camera/config/OrbbecSDKConfig_v1.0.xml
+[component_container-1] [12/11 10:53:35.352236][info][73][Context.cpp:73] Work directory=/, SDK version=v1.10.12-20240827-8bbe16b
+[component_container-1] [12/11 10:53:35.352248][info][73][LinuxPal.cpp:32] createObPal: create LinuxPal!
+[component_container-1] [12/11 10:53:35.352489][error][73][ContextLibusb.cpp:22] libusb_init failed
+[component_container-1] Stack trace (most recent call last):
+[component_container-1] #1    Object "/opt/limo_ws/install/lib/libob_usb.so", at 0xffff902356ef, in libusb_get_device_list
+[component_container-1] #0    Object "/lib/aarch64-linux-gnu/libc.so.6", at 0xffff97d28a50, in pthread_mutex_lock
+[component_container-1] Segmentation fault (Address not mapped to object [0x38])
+[ERROR] [component_container-1]: process has died [pid 73, exit code -11, cmd '/opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args -r __node:=camera_container -r __ns:=/stationary_fixture/limo_camera -p color_optical_frame_id:=stationary_fixture/limo_camera_color_optical_frame -p limo_camera_color_frame_id:=stationary_fixture/limo_camera_color_frame -p depth_optical_frame_id:=stationary_fixture/limo_camera_depth_optical_frame -p limo_camera_depth_frame_id:=stationary_fixture/limo_camera_depth_frame -r tf:=/tf -r tf_static:=/tf_static'].
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[WARNING] [launch_ros.actions.load_composable_nodes]: Abandoning wait for the '/stationary_fixture/limo_camera/camera_container/_container/load_node' service response, due to shutdown.
+
+[lidar]
+/opt/ros/jazzy/lib/python3.12/site-packages/launch/logging/__init__.py:149: UserWarning: Cannot create a symlink to latest log directory: [Errno 17] File exists: '/tmp/roslog/2026-12-11-10-53-34-222246-sensor-launch-fixture-33' -> '/tmp/roslog/latest'
+
+  warnings.warn(
+[INFO] [launch]: All log files can be found below /tmp/roslog/2026-12-11-10-53-34-222246-sensor-launch-fixture-33
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [ydlidar_ros2_driver_node-1]: process started with pid [38]
+[INFO] [static_transform_publisher-2]: process started with pid [41]
+[ydlidar_ros2_driver_node-1] [0m[INFO] [1796986414.451735350] [stationary_fixture.ydlidar_ros2_driver_node]: [YDLIDAR INFO] Current ROS Driver Version: 1.0.1
+[ydlidar_ros2_driver_node-1] [0m
+[ydlidar_ros2_driver_node-1] YDLidar SDK initializing
+[ydlidar_ros2_driver_node-1] YDLidar SDK has been initialized
+[ydlidar_ros2_driver_node-1] [YDLIDAR]:SDK Version: 1.1.3
+[ydlidar_ros2_driver_node-1] [CYdLidar] Error, cannot bind to the specified serial port[/dev/ydlidar] and baudrate[230400]
+[ydlidar_ros2_driver_node-1] [CYdLidar::initialize] Error initializing YDLIDAR check Comms.
+[ydlidar_ros2_driver_node-1] [31m[ERROR] [1796986414.452776282] [stationary_fixture.ydlidar_ros2_driver_node]: Unknown error
+[ydlidar_ros2_driver_node-1] [0m
+[static_transform_publisher-2] [INFO] [1796986414.457165809] [stationary_fixture.static_tf_pub_laser]: Spinning until stopped - publishing transform
+[static_transform_publisher-2] translation: ('0.000000', '0.000000', '0.020000')
+[static_transform_publisher-2] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-2] from 'stationary_fixture/base_link' to 'stationary_fixture/laser_frame'
+[ydlidar_ros2_driver_node-1] [0m[INFO] [1796986414.458988016] [stationary_fixture.ydlidar_ros2_driver_node]: [YDLIDAR INFO] Now YDLIDAR is stopping .......[0m
+[INFO] [ydlidar_ros2_driver_node-1]: process has finished cleanly [pid 38]
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[static_transform_publisher-2] [INFO] [1796986421.505669294] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [static_transform_publisher-2]: sending signal 'SIGINT' to process[static_transform_publisher-2]
+[ERROR] [static_transform_publisher-2]: process has died [pid 41, exit code -2, cmd '/opt/ros/jazzy/lib/tf2_ros/static_transform_publisher --z 0.02 --frame-id stationary_fixture/base_link --child-frame-id stationary_fixture/laser_frame --ros-args -r __node:=static_tf_pub_laser -r __ns:=/stationary_fixture -r tf:=/tf -r tf_static:=/tf_static'].
+

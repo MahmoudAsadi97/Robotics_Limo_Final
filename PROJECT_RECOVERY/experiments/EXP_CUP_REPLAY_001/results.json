@@ -1,0 +1,81 @@
+{
+  "model_sha256": "43449de95b7c7ccf81203966c61f482c57e9c3e40982603af84bd728e08be5bc",
+  "provider": "CPUExecutionProvider",
+  "onnxruntime": "1.16.3",
+  "opencv": "4.2.0",
+  "threshold": 0.5,
+  "samples": [
+    {
+      "scene": "cup-20261209-231221/cup-absent",
+      "target": "cup",
+      "frame_sha256": "8ff74c1bd475871e81ba0d4199e80de3eed46cef6fc25c2af4b2369b58007f9c",
+      "expected": "absent",
+      "predicted": "absent",
+      "confidence": null,
+      "correct": true
+    },
+    {
+      "scene": "cup-20261209-231221/cup-center",
+      "target": "cup",
+      "frame_sha256": "2c4e3f9174c7edc0176beaf6ecc6f85327cbd32be8fb1e15a477f2f6b7b8b17a",
+      "expected": "center",
+      "predicted": "absent",
+      "confidence": null,
+      "correct": false
+    },
+    {
+      "scene": "cup-20261209-231221/cup-left",
+      "target": "cup",
+      "frame_sha256": "4c7cac2d50b1b4dae0996ba129f840d1442208792d8a8974a622cbf59d866897",
+      "expected": "left",
+      "predicted": "absent",
+      "confidence": null,
+      "correct": false
+    },
+    {
+      "scene": "cup-20261209-231221/cup-right",
+      "target": "cup",
+      "frame_sha256": "36514e17ec080f322dbce9338755bee21e253e0b198d10cdb12548e9d8917e0c",
+      "expected": "right",
+      "predicted": "absent",
+      "confidence": null,
+      "correct": false
+    },
+    {
+      "scene": "cup-close-20261209-233845/center",
+      "target": "cup",
+      "frame_sha256": "d72d1ba870e955d6613777a97595179d267bda0a9ccda2c15ece9437cdbcdfea",
+      "expected": "center",
+      "predicted": "absent",
+      "confidence": null,
+      "correct": false
+    },
+    {
+      "scene": "cup-near-20261209-233347/near-center",
+      "target": "cup",
+      "frame_sha256": "144097652e866dddaf095e79a2d6fc632cb5c6f7698302f09baaf78a7520267a",
+      "expected": "center",
+      "predicted": "absent",
+      "confidence": null,
+      "correct": false
+    },
+    {
+      "scene": "cup-visible-20261209-234024/center",
+      "target": "cup",
+      "frame_sha256": "0241219d19561d7752774e9352055038e6ff75307ac5b435e4769942ef61fbdd",
+      "expected": "center",
+      "predicted": "absent",
+      "confidence": null,
+      "correct": false
+    },
+    {
+      "scene": "cup-visible-20261209-234054/center",
+      "target": "cup",
+      "frame_sha256": "4535ee0edaded345bacef5be988ea6299611f0514bd02189bd78b3b6baf5976c",
+      "expected": "center",
+      "predicted": "center",
+      "confidence": 0.8235735297203064,
+      "correct": true
+    }
+  ]
+}

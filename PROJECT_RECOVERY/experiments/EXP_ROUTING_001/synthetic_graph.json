@@ -1,0 +1,204 @@
+{
+  "hostname": "simulated-limo",
+  "domain_id_env": "16",
+  "middleware": "rmw_fastrtps_cpp",
+  "localhost_only_env": null,
+  "discovery_server_configured": true,
+  "status": "observed",
+  "provenance": "synthetic offline fixture",
+  "topics": {
+    "/nav/vla_cmd_vel": {
+      "types": [
+        "geometry_msgs/msg/Twist"
+      ],
+      "publishers": [
+        {
+          "node": "/example/policy",
+          "type": "geometry_msgs/msg/Twist",
+          "reliability": "RELIABLE",
+          "durability": "VOLATILE",
+          "history": "KEEP_LAST",
+          "depth": 10
+        }
+      ],
+      "subscribers": [
+        {
+          "node": "/twist_mux",
+          "type": "geometry_msgs/msg/Twist",
+          "reliability": "RELIABLE",
+          "durability": "VOLATILE",
+          "history": "KEEP_LAST",
+          "depth": 10
+        }
+      ]
+    },
+    "/nav/teleop_cmd_vel": {
+      "types": [
+        "geometry_msgs/msg/Twist"
+      ],
+      "publishers": [
+        {
+          "node": "/example/teleop",
+          "type": "geometry_msgs/msg/Twist",
+          "reliability": "RELIABLE",
+          "durability": "VOLATILE",
+          "history": "KEEP_LAST",
+          "depth": 10
+        }
+      ],
+      "subscribers": [
+        {
+          "node": "/twist_mux",
+          "type": "geometry_msgs/msg/Twist",
+          "reliability": "RELIABLE",
+          "durability": "VOLATILE",
+          "history": "KEEP_LAST",
+          "depth": 10
+        }
+      ]
+    },
+    "/cmd_vel_mux": {
+      "types": [
+        "geometry_msgs/msg/Twist"
+      ],
+      "publishers": [
+        {
+          "node": "/twist_mux",
+          "type": "geometry_msgs/msg/Twist",
+          "reliability": "RELIABLE",
+          "durability": "VOLATILE",
+          "history": "KEEP_LAST",
+          "depth": 10
+        },
+        {
+          "node": "/cmd_vel_watchdog",
+          "type": "geometry_msgs/msg/Twist",
+          "reliability": "RELIABLE",
+          "durability": "VOLATILE",
+          "history": "KEEP_LAST",
+          "depth": 10
+        }
+      ],
+      "subscribers": [
+        {
+          "node": "/cmd_vel_watchdog",
+          "type": "geometry_msgs/msg/Twist",
+          "reliability": "RELIABLE",
+          "durability": "VOLATILE",
+          "history": "KEEP_LAST",
+          "depth": 10
+        },
+        {
+          "node": "/collision_monitor",
+          "type": "geometry_msgs/msg/Twist",
+          "reliability": "RELIABLE",
+          "durability": "VOLATILE",
+          "history": "KEEP_LAST",
+          "depth": 10
+        },
+        {
+          "node": "/safety_logger",
+          "type": "geometry_msgs/msg/Twist",
+          "reliability": "RELIABLE",
+          "durability": "VOLATILE",
+          "history": "KEEP_LAST",
+          "depth": 10
+        }
+      ]
+    },
+    "/cmd_vel": {
+      "types": [
+        "geometry_msgs/msg/Twist"
+      ],
+      "publishers": [
+        {
+          "node": "/collision_monitor",
+          "type": "geometry_msgs/msg/Twist",
+          "reliability": "RELIABLE",
+          "durability": "VOLATILE",
+          "history": "KEEP_LAST",
+          "depth": 10
+        }
+      ],
+      "subscribers": [
+        {
+          "node": "/cmd_vel_guard",
+          "type": "geometry_msgs/msg/Twist",
+          "reliability": "RELIABLE",
+          "durability": "VOLATILE",
+          "history": "KEEP_LAST",
+          "depth": 10
+        },
+        {
+          "node": "/safety_logger",
+          "type": "geometry_msgs/msg/Twist",
+          "reliability": "RELIABLE",
+          "durability": "VOLATILE",
+          "history": "KEEP_LAST",
+          "depth": 10
+        }
+      ]
+    },
+    "/cmd_vel_safe": {
+      "types": [
+        "geometry_msgs/msg/Twist"
+      ],
+      "publishers": [
+        {
+          "node": "/cmd_vel_guard",
+          "type": "geometry_msgs/msg/Twist",
+          "reliability": "RELIABLE",
+          "durability": "VOLATILE",
+          "history": "KEEP_LAST",
+          "depth": 10
+        }
+      ],
+      "subscribers": [
+        {
+          "node": "/example/base",
+          "type": "geometry_msgs/msg/Twist",
+          "reliability": "RELIABLE",
+          "durability": "VOLATILE",
+          "history": "KEEP_LAST",
+          "depth": 10
+        }
+      ]
+    },
+    "/scan": {
+      "types": [
+        "sensor_msgs/msg/LaserScan"
+      ],
+      "publishers": [
+        {
+          "node": "/example/laser",
+          "type": "sensor_msgs/msg/LaserScan",
+          "reliability": "BEST_EFFORT",
+          "durability": "VOLATILE",
+          "history": "KEEP_LAST",
+          "depth": 10
+        }
+      ],
+      "subscribers": [
+        {
+          "node": "/collision_monitor",
+          "type": "sensor_msgs/msg/LaserScan",
+          "reliability": "BEST_EFFORT",
+          "durability": "VOLATILE",
+          "history": "KEEP_LAST",
+          "depth": 10
+        }
+      ]
+    }
+  },
+  "other_nodes": [
+    "/cmd_vel_guard",
+    "/cmd_vel_watchdog",
+    "/collision_monitor",
+    "/example/base",
+    "/example/laser",
+    "/example/policy",
+    "/example/teleop",
+    "/safety_logger",
+    "/twist_mux"
+  ]
+}

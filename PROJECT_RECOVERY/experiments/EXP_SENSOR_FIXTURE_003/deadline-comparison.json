@@ -1,0 +1,34 @@
+{
+  "1": {
+    "raw_sha256": "9e8304baa30ac6d931f65f440a1d6cef1f05ef1a3e5027df5f9b8413aa083d9f",
+    "observer_sha256": "b23622ce8b68fd270dcf7ffa56872d00a8ce3d5b9926722f3fdc602f56f2f28d",
+    "retained_samples_at_or_after_deadline": {
+      "rgb": 1,
+      "depth": 0,
+      "scan": 0
+    },
+    "last_receipt_minus_deadline_ns": {
+      "rgb": 15294589,
+      "depth": -84460992,
+      "scan": -83959982
+    },
+    "recorded_end_minus_deadline_ns": 15520229,
+    "loop_finished_minus_deadline_ns": 15520229
+  },
+  "2": {
+    "raw_sha256": "34451c66e9f44ab091e40e578ce45cbf1a29bfa63f2a1e7e0fab7fff88b53e67",
+    "observer_sha256": "f5fe5b19b739939c33d0faffd1123fde9b12cdd9bccd64afe38c5be5fb2b2a75",
+    "retained_samples_at_or_after_deadline": {
+      "rgb": 0,
+      "depth": 0,
+      "scan": 0
+    },
+    "last_receipt_minus_deadline_ns": {
+      "rgb": -88407477,
+      "depth": -87415826,
+      "scan": -86922752
+    },
+    "recorded_end_minus_deadline_ns": 0,
+    "loop_finished_minus_deadline_ns": 344038
+  }
+}

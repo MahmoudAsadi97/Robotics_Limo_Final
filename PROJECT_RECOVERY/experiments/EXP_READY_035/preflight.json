@@ -1,0 +1,1 @@
+{"passed": true, "checks": {"camera": true, "free": true, "controllers_idle": true, "services_idle": true, "host": true, "branch": true, "origin": true}, "usb_port": "1-3.2", "device": "Dabai DC1: Dabai DC1", "utc": "2026-12-14T10:53:08.488623+00:00"}

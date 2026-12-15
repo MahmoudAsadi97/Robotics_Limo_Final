@@ -1,0 +1,72 @@
+{
+  "physical_acquisition_passed": true,
+  "geometry_status": "geometry_inconclusive",
+  "stable_joint_scans": 0,
+  "scan_count": 52,
+  "duration_s": 5.0,
+  "mean_receipt_hz": 10.238959326243615,
+  "max_age_ms": 102.099452,
+  "max_receipt_gap_ms": 100.915594,
+  "front_feature_rows": 3,
+  "left_feature_rows": 1,
+  "beam_outcomes": {
+    "l": 4923,
+    "v": 8753
+  },
+  "front_ray": {
+    "beam_index": 131,
+    "actual_angle_deg": -0.06992977123926485,
+    "valid": 44,
+    "total": 52,
+    "median_m": 1.0800000429153442,
+    "min_m": 1.0759999752044678,
+    "max_m": 1.0829999446868896,
+    "tape_interval_m": [
+      0.95,
+      1.0
+    ],
+    "median_minus_tape_interval_m": [
+      0.08000004291534424,
+      0.13000004291534428
+    ]
+  },
+  "left_ray": {
+    "beam_index": 238,
+    "actual_angle_deg": 89.72027904393117,
+    "valid": 49,
+    "total": 52,
+    "median_m": 0.5,
+    "min_m": 0.4950000047683716,
+    "max_m": 0.503000020980835,
+    "tape_interval_m": [
+      0.35,
+      0.4
+    ],
+    "median_minus_tape_interval_m": [
+      0.09999999999999998,
+      0.15000000000000002
+    ]
+  },
+  "exploratory_temporal_median": {
+    "rule": "Per-beam median only when more than half of scans returned a valid range. One composite profile across the five stationary seconds. Kept separate from the per-scan acceptance result.",
+    "front_surface": {
+      "supported": false,
+      "reason": "front_flank_contrast_unverified"
+    },
+    "left_surface": {
+      "supported": true,
+      "distance_m": 0.5007611254349609,
+      "normal_error_deg": 1.4746689063025968,
+      "arc_deg": [
+        75.4545449331097,
+        104.82517398480097
+      ],
+      "wall_beams": 36,
+      "residual_p90_m": 0.002656415480729424
+    }
+  },
+  "checksum_log_lines": 1,
+  "sdk_stop_reported": true,
+  "wrapper_elapsed_s": 12.173287729001459,
+  "wheel_commands": 0
+}

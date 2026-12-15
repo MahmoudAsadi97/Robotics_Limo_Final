@@ -1,0 +1,11 @@
+/usr/lib/python3/dist-packages/requests/__init__.py:89: RequestsDependencyWarning: urllib3 (2.2.1) or chardet (3.0.4) doesn't match a supported version!
+  warnings.warn("urllib3 ({}) or chardet ({}) doesn't match a supported "
+/usr/local/lib/python3.8/dist-packages/transformers/utils/hub.py:124: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+/usr/local/lib/python3.8/dist-packages/torch/nn/modules/transformer.py:286: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(f"enable_nested_tensor is True, but self.use_nested_tensor is False because {why_not_sparsity_fast_path}")
+/usr/local/lib/python3.8/dist-packages/torch/nn/modules/transformer.py:685: UserWarning: 1Torch was not compiled with flash attention. (Triggered internally at /opt/pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:263.)
+  return torch._transformer_encoder_layer_fwd(
+/usr/local/lib/python3.8/dist-packages/torch/nn/modules/transformer.py:685: UserWarning: 1Torch was not compiled with memory efficient attention. (Triggered internally at /opt/pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:319.)
+  return torch._transformer_encoder_layer_fwd(
+{"runtime": "torch", "model_sha256": "654fa4f4c26f01f1c99451c1d1ed3ef9f2a470f065cf1c3681b73673963f8a48", "model_bytes": 453508920, "scope": "device-resident RGB and cached FP32 instruction embedding to GPU actions", "reference_sha256": "95875a7011f8b7718bcc2d5407767b9025009a133285f522eedd67fa44c23ac6", "cases": 8, "max_linear_error_m_s": 8.442997932434082e-05, "max_angular_error_rad_s": 0.00010859966278076172, "matches_fp32": 8, "bearing_matches": 4, "runs": 80, "warmup": 16, "latency_mean_ms": 31.396231387500002, "latency_median_ms": 31.317432, "latency_p90_ms": 32.4214096, "latency_p95_ms": 32.8155253, "latency_p99_ms": 35.9344736, "latency_std_ms": 1.1257954221138213, "hz": 31.85095649403759}

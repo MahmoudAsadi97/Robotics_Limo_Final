@@ -1,0 +1,6 @@
+log matched_scans removed preserved_external boundary_errors forward_checks
+20261215-195548-limo-b77799285db6.log 96 3529 22768 0 {'front_unobserved': 69, 'side_unobserved': 32}
+20261215-195845-limo-d60547dbe3a7.log 97 3566 22140 0 {'side_unobserved': 43, 'front_unobserved': 59}
+20261215-195910-limo-09a1babd3abd.log 97 3665 22312 0 {'front_unobserved': 73, 'side_unobserved': 29}
+Navigation group ['PushLaunchConfigurations', 'PushEnvironment', 'SetRemap', 'SetRemap', 'Node', 'Node', 'Node', 'Node', 'Node', 'ExecuteProcess', 'Node', 'Node', 'Node', 'PopEnvironment', 'PopLaunchConfigurations']
+Checked both launch configurations in isolation. No graph executed.

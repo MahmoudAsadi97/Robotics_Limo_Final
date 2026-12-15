@@ -1,0 +1,11 @@
+{
+  "frozen_utc": "2026-12-11T11:33:34.713242+00:00",
+  "source_sha256": {
+    "proposal.md": "7094181d71e9427607fb656b8e9c44bb2eaf7c863ccdff760b8796d255328742",
+    "criteria.md": "ae1d259218ff7c6aa729bac1afee2671a9a7279f8a0036cc67e4c4de72c5847c",
+    "analyze.py": "2f615406fd0142e895b42120fe6b71b11d0d91705979ced51a3041d6bae46722",
+    "test_analyze.py": "414a5e74868e4ab601f03b84055fb760d4e2751f53009b99f7b7f411b6aa6722",
+    "fixture/scoring-tests.txt": "8f19566d71842560c22ee9bea07908daf97c569fbe307ccc33202283a8ec7102",
+    "fixture/verification.json": "a6a380f1603ceb793541499bab26080d0ae092842e5d0e55be87fa6e54e78e81"
+  }
+}

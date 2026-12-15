@@ -1,0 +1,200 @@
+{
+  "config": "blobs/sha256/ba683c62c16e853ba6bd3fce0d8a1d0bbda43ef8a0ee53dab5e98bc6bef1a4fa",
+  "tags": [
+    "limo-lab:jazzy-cam"
+  ],
+  "files": {
+    "opt/ros/jazzy/lib/python3.12/site-packages/ros2bag/verb/record.py": {
+      "sha256": "328efa6b8963612a5cca6988d4d0d4f2065686daea6e8d7f574ee7edb865e74a",
+      "relevant_lines": [
+        {
+          "line": 1,
+          "text": "# Copyright 2018 Open Source Robotics Foundation, Inc."
+        },
+        {
+          "line": 31,
+          "text": "from rosbag2_py import get_default_storage_id"
+        },
+        {
+          "line": 44,
+          "text": "default_storage_id = get_default_storage_id()"
+        },
+        {
+          "line": 65,
+          "text": "# Topic filter arguments"
+        },
+        {
+          "line": 68,
+          "text": "'topics_positional', type=str, default=[], metavar='[Topic ...]', nargs='*',"
+        },
+        {
+          "line": 71,
+          "text": "'--topics', type=str, default=[], metavar='Topic', nargs='+',"
+        },
+        {
+          "line": 77,
+          "text": "'--topic-types', nargs='+', default=[], metavar='TopicType',"
+        },
+        {
+          "line": 78,
+          "text": "help='Space-delimited list of topic types to record.')"
+        },
+        {
+          "line": 81,
+          "text": "help='Record all topics and services (Exclude hidden topic).')"
+        },
+        {
+          "line": 84,
+          "text": "help='Record all topics (Exclude hidden topic).')"
+        },
+        {
+          "line": 96,
+          "text": "'--all, --all-topics, --all-services, --topics, --services or --regex.')"
+        },
+        {
+          "line": 98,
+          "text": "'--exclude-topic-types', type=str, default=[], metavar='ExcludeTopicTypes', nargs='+',"
+        },
+        {
+          "line": 99,
+          "text": "help='Space-delimited list of topic types not being recorded. '"
+        },
+        {
+          "line": 100,
+          "text": "'Works on top of --all, --all-topics, --topics or --regex.')"
+        },
+        {
+          "line": 102,
+          "text": "'--exclude-topics', type=str, metavar='Topic', nargs='+',"
+        },
+        {
+          "line": 104,
+          "text": "'Works on top of --all, --all-topics, --topics or --regex.')"
+        },
+        {
+          "line": 122,
+          "text": "help='Disables topic auto discovery during recording: only topics present at '"
+        },
+        {
+          "line": 167,
+          "text": "help='Use simulation time for message timestamps by subscribing to the /clock topic. '"
+        },
+        {
+          "line": 223,
+          "text": "# At least one options out of --all, --all-topics, --all-services, --services, --topics,"
+        },
+        {
+          "line": 224,
+          "text": "# --topic-types or --regex must be used"
+        },
+        {
+          "line": 235,
+          "text": "print(print_warn('Positional \"topics\" argument deprecated. '"
+        },
+        {
+          "line": 236,
+          "text": "'Please use optional \"--topics\" argument instead.'), flush=True)"
+        },
+        {
+          "line": 241,
+          "text": "'--all-services, --services, --topics, --topic-types or --regex')"
+        },
+        {
+          "line": 247,
+          "text": "'--all-topics, --topic-types, --all-services or --regex')"
+        },
+        {
+          "line": 252,
+          "text": "'--topic-types or --regex')"
+        },
+        {
+          "line": 256,
+          "text": "return print_error('--exclude-topic-types argument requires either --all, '"
+        },
+        {
+          "line": 267,
+          "text": "print(print_warn('--all or --all-topics will override --topics'), flush=True)"
+        },
+        {
+          "line": 279,
+          "text": "'The /clock topic needs to be discovered to record with sim time.')"
+        },
+        {
+          "line": 337,
+          "text": "storage_preset_profile=args.storage_preset_profile,"
+        },
+        {
+          "line": 346,
+          "text": "record_options.topics = args.topics"
+        },
+        {
+          "line": 348,
+          "text": "# Convert service name to service event topic name"
+        }
+      ]
+    },
+    "opt/ros/jazzy/share/ament_index/resource_index/rosbag2_storage__pluginlib__plugin/rosbag2_storage_mcap": {
+      "sha256": "b5f52bd49c16f5f28f1a0739d8255b65807b6850628e3f2ffa48decb528924cd",
+      "relevant_lines": [
+        {
+          "line": 1,
+          "text": "share/rosbag2_storage_mcap/plugin_description.xml"
+        }
+      ]
+    },
+    "opt/ros/jazzy/share/rosbag2_storage_mcap/package.xml": {
+      "sha256": "acc82409b691c18a57207587c0bc41c01a78a66254205988686c818ffc33e6ab",
+      "relevant_lines": [
+        {
+          "line": 4,
+          "text": "<name>rosbag2_storage_mcap</name>"
+        },
+        {
+          "line": 5,
+          "text": "<version>0.26.11</version>"
+        },
+        {
+          "line": 6,
+          "text": "<description>rosbag2 storage plugin using the MCAP file format</description>"
+        },
+        {
+          "line": 15,
+          "text": "<depend>ament_index_cpp</depend>"
+        },
+        {
+          "line": 16,
+          "text": "<depend>mcap_vendor</depend>"
+        },
+        {
+          "line": 17,
+          "text": "<depend>pluginlib</depend>"
+        },
+        {
+          "line": 18,
+          "text": "<depend>rcutils</depend>"
+        },
+        {
+          "line": 19,
+          "text": "<depend>rosbag2_storage</depend>"
+        },
+        {
+          "line": 20,
+          "text": "<depend>yaml_cpp_vendor</depend>"
+        }
+      ]
+    },
+    "opt/ros/jazzy/share/rosbag2_storage_mcap/plugin_description.xml": {
+      "sha256": "730777685571f9f21412b7fe6b3f3cba21bd1427203547351dd167edaf882353",
+      "relevant_lines": [
+        {
+          "line": 1,
+          "text": "<library path=\"rosbag2_storage_mcap\">"
+        },
+        {
+          "line": 7,
+          "text": "<description>rosbag2 storage plugin using the MCAP file format</description>"
+        }
+      ]
+    }
+  }
+}

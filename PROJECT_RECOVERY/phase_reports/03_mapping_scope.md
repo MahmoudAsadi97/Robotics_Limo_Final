@@ -1,0 +1,7 @@
+# Phase 3 · Mapping scope review
+
+**COMPLETED for selection and historical review.** Official task is a visible object on a short indoor approach. The team task sheet leaves full SLAM/exploration optional. Reviewed arena PGM/YAML maps, waypoint coordinates, SLAM/Nav2 YAML, patrol action code and prior report media. These resources describe the old arena; a current map and pose would require an independently surveyed environment and approved physical validation.
+
+Keep odometry, TF and spatial clearance in the core. Defer active SLAM, saved-map waypoint following and patrol. This decision removes an unnecessary dependency from the language-to-action comparison. No mapping code was duplicated, no old map was localized on this robot, and no new map quality or accuracy was measured. If a later course needs a map, Tofa should specify map origin, resolution, TF consistency and localization error acceptance, then obtain a separate test approval. Historical evidence and conflicts are recorded in [reference inventory](../REFERENCE_INVENTORY.md).
+
+**11 December follow-up.** Mahmoud explicitly requested mapping for final integration. The [025 rehearsal](../experiments/EXP_INTEGRATION_025/procedure.md) now exercises slam_toolbox and exports a measured synthetic-room grid. Physical room mapping and localization have a separate acceptance stage in the [integration plan](../FINAL_INTEGRATION.md).

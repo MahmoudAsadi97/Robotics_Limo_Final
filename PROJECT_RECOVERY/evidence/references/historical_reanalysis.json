@@ -1,0 +1,78 @@
+{
+  "historical_detector_runs": [
+    {
+      "run": "jetson-timing-20261208T123959121834Z.zip",
+      "samples": 600,
+      "mean_ms": 3.752921,
+      "p95_ms": 4.003779,
+      "reciprocal_mean_hz": 266.45912,
+      "scope": "Batch-one enqueue through stream synchronization, resident tensors; one engine and process"
+    },
+    {
+      "run": "jetson-timing-20261208T132437141232Z.zip",
+      "samples": 600,
+      "mean_ms": 3.787661,
+      "p95_ms": 4.050674,
+      "reciprocal_mean_hz": 264.015156,
+      "scope": "Batch-one enqueue through stream synchronization, resident tensors; one engine and process"
+    }
+  ],
+  "historical_stationary_cup_samples": [
+    {
+      "scene": "cup-20261209-231221/cup-absent",
+      "target": "absent",
+      "rgb_scan_skew_ms": 11.10908,
+      "valid_ranges": 231,
+      "beams": 263
+    },
+    {
+      "scene": "cup-20261209-231221/cup-center",
+      "target": "center",
+      "rgb_scan_skew_ms": 11.720048,
+      "valid_ranges": 229,
+      "beams": 263
+    },
+    {
+      "scene": "cup-20261209-231221/cup-left",
+      "target": "left",
+      "rgb_scan_skew_ms": 9.200024,
+      "valid_ranges": 225,
+      "beams": 263
+    },
+    {
+      "scene": "cup-20261209-231221/cup-right",
+      "target": "right",
+      "rgb_scan_skew_ms": 4.60288,
+      "valid_ranges": 237,
+      "beams": 263
+    },
+    {
+      "scene": "cup-close-20261209-233845/center",
+      "target": "center",
+      "rgb_scan_skew_ms": 22.091048,
+      "valid_ranges": 229,
+      "beams": 263
+    },
+    {
+      "scene": "cup-near-20261209-233347/near-center",
+      "target": "center",
+      "rgb_scan_skew_ms": 2.441056,
+      "valid_ranges": 228,
+      "beams": 263
+    },
+    {
+      "scene": "cup-visible-20261209-234024/center",
+      "target": "center",
+      "rgb_scan_skew_ms": 8.617952,
+      "valid_ranges": 229,
+      "beams": 263
+    },
+    {
+      "scene": "cup-visible-20261209-234054/center",
+      "target": "center",
+      "rgb_scan_skew_ms": 32.273096,
+      "valid_ranges": 230,
+      "beams": 263
+    }
+  ]
+}

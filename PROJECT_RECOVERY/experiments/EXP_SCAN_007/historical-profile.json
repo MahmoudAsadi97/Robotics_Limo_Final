@@ -1,0 +1,24 @@
+{
+  "host_historic": "limo003367",
+  "source": "/home/agilex/limo_jazzy/test/Labo_ROS_Test_Prototype/robot_launch.log",
+  "source_sha256": "b0032e8e156a42e216090f54ba2a7d87efa379a0eeff46a605aa53ac9cb282c3",
+  "selected_lines": {
+    "1": "[INFO] [launch]: All log files can be found below /home/lab/.ros/log/2026-10-30-10-13-35-402333-limo003367-49",
+    "17": "[ydlidar_ros2_driver_node-4] [2026-10-30 10:13:35][info] SDK Version: 1.2.20",
+    "37": "[ydlidar_ros2_driver_node-4] [2026-10-30 10:13:36][info] Current Lidar Model Code 151",
+    "39": "[ydlidar_ros2_driver_node-4] Firmware version: 1.2",
+    "40": "[ydlidar_ros2_driver_node-4] Hardware version: 1",
+    "41": "[ydlidar_ros2_driver_node-4] Model: Tmini Plus",
+    "51": "[ydlidar_ros2_driver_node-4] [2026-10-30 10:13:39][info] Successed to start the lidar, elapsed time 2623 ms",
+    "52": "[ydlidar_ros2_driver_node-4] [2026-10-30 10:13:39][info] Scan Frequency: 10.00Hz",
+    "54": "[ydlidar_ros2_driver_node-4] [2026-10-30 10:13:39][info] Sample Rate: 4.00K",
+    "55": "[ydlidar_ros2_driver_node-4] [2026-10-30 10:13:39][info] Successed to check the lidar, elapsed time 0 ms",
+    "56": "[ydlidar_ros2_driver_node-4] [2026-10-30 10:13:39][info] Lidar has started!",
+    "57": "[ydlidar_ros2_driver_node-4] [2026-10-30 10:13:39][error] Checksum error 0x5FA4 != 0x6F6A"
+  },
+  "classroom_yaml": "/home/agilex/limo_jazzy/docker/limo_lab/config/ydlidar.yaml",
+  "classroom_sha256": "ece32a7a2373db8c99592c46d9d40e9a04469230078b349ff5b5996df642d085",
+  "current_experiment": "EXP_SCAN_007",
+  "current_samples": 0,
+  "model_identity_scope": "historical driver report dated 2026-10-30, not read from the scanner in EXP_SCAN_007"
+}

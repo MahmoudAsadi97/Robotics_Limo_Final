@@ -1,0 +1,7 @@
+Offline chassis check · sha256:02e330184201eb334bfb20b6838e957ff10736dbf30a24d4d21c9b5dc4e19ceb
+5d7d0a6e5d3e013ac5949458e2abd803e28d66f37889f8339d266a69aff2fa83  /home/student/limo-map-params.JROG26XV/install/limo_base/lib/limo_base/limo_base
+263985032685125169e7032ec9b95f63d2ef9881a3a4382e8ff8ea905feb10bb  /home/student/limo-map-params.JROG26XV/guard.yaml
+{"odom_tf": "odom -> base_link", "transforms": 3, "imu_samples": 3, "imu_frame": "imu_link"}
+[INFO] [1797252541.108217373] [gyro_odom]: heading from the gyro
+{"chain": "odom_fused -> odom -> base_link", "fused_samples": 3}
+{"test": "isolated PTY", "odom_samples": 174, "simulated_x_m": 0.04776828289031983, "requested_m_s": 0.18, "limited_m_s": 0.1, "zero_packet_after_s": 0.5530468039996776, "hardware_verified": false}

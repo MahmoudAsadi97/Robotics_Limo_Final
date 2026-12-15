@@ -1,0 +1,19 @@
+{
+  "fixture": "640x480 RGB8; each pixel [96,128,160]",
+  "input_sha256": "2da54760682ea41dca14a871998c4c5307943c914cdca111f25531d0f57738f9",
+  "in_memory_invalid_lengths_before_inference": {
+    "0": "expected exactly 921600 RGB8 bytes and EOF; received 0",
+    "921599": "expected exactly 921600 RGB8 bytes and EOF; received 921599",
+    "921601": "expected exactly 921600 RGB8 bytes and EOF; received 921601"
+  },
+  "source_sha256": {
+    "PROJECT_RECOVERY/experiments/EXP_VLA_006/compute.py": "104e302dc213ba06ec734f708395e577f5da49dee5cffdaffaa3edd316dda7c5",
+    "PROJECT_RECOVERY/experiments/EXP_VLA_006/run_compute.sh": "025336337803aefd56c97a58d825d268cce13e9ebd44cbf00686060fb0fbff0e",
+    "code/edge_benchmark/lelan_baseline.py": "5211c486976677e6875deef3bf7ef846974f8acffc248a4c2c3138a05afd58de",
+    "code/edge_benchmark/lelan_hybrid.py": "6e54bab7b1c285756690c0f38a7c60e6919d1f8ba3850ef7b82b41aa60be548a",
+    "code/edge_benchmark/lelan_text.py": "467421c33de2a2e7671bba8687d41d1ba24de834e1b5b0fd11f23026e2e231d7",
+    "code/edge_benchmark/lelan_trt.py": "0691037423ee86ca0adaae1391832b9ee5ed9a338aa41d430a3b9a50a7f0d0ad",
+    "code/edge_benchmark/lelan_edge.py": "f4159946acd72a437c60dcf2dbb822833ad8c1e710a7bf167e5149157dd3282e",
+    "code/edge_benchmark/bench.py": "cbf85c20a62e432d1d9693edbc0f5719bff9d51f6733a7c61fd02040dc3f0a09"
+  }
+}

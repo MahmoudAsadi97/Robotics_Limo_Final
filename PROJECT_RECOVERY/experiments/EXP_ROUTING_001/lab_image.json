@@ -1,0 +1,1190 @@
+{
+  "config": "blobs/sha256/ba683c62c16e853ba6bd3fce0d8a1d0bbda43ef8a0ee53dab5e98bc6bef1a4fa",
+  "tags": [
+    "limo-lab:jazzy-cam"
+  ],
+  "files": {
+    "usr/lib/os-release": {
+      "sha256": "87458b3b1f1ca0e5c693ade771de7007c3783bdc692fa6b39eb6414bf2af2763",
+      "relevant_lines": [
+        {
+          "line": 1,
+          "text": "PRETTY_NAME=\"Ubuntu 24.04.5 LTS\""
+        }
+      ]
+    },
+    "ros_entrypoint.sh": {
+      "sha256": "32c3f27954ff2cf727598ed74c2b5dbfe2ebed40bd9e44a2e7113a527999a6ec",
+      "relevant_lines": [
+        {
+          "line": 5,
+          "text": "source \"/opt/ros/$ROS_DISTRO/setup.bash\" --"
+        },
+        {
+          "line": 6,
+          "text": "exec \"$@\""
+        }
+      ]
+    },
+    "opt/ros/jazzy/share/tf2_ros/package.xml": {
+      "sha256": "4eada4cd940ae3d5d9ea4f37ac1c69bec8651b24adcee377391cd9b3b88209bc",
+      "relevant_lines": [
+        {
+          "line": 2,
+          "text": "<name>tf2_ros</name>"
+        },
+        {
+          "line": 3,
+          "text": "<version>0.36.23</version>"
+        },
+        {
+          "line": 21,
+          "text": "<depend>builtin_interfaces</depend>"
+        },
+        {
+          "line": 22,
+          "text": "<depend>geometry_msgs</depend>"
+        },
+        {
+          "line": 23,
+          "text": "<depend>message_filters</depend>"
+        },
+        {
+          "line": 24,
+          "text": "<depend>rcl_interfaces</depend>"
+        },
+        {
+          "line": 25,
+          "text": "<depend>rclcpp</depend>"
+        },
+        {
+          "line": 26,
+          "text": "<depend>rclcpp_action</depend>"
+        },
+        {
+          "line": 27,
+          "text": "<depend>rclcpp_components</depend>"
+        },
+        {
+          "line": 28,
+          "text": "<depend>tf2</depend>"
+        },
+        {
+          "line": 29,
+          "text": "<depend>tf2_msgs</depend>"
+        }
+      ]
+    },
+    "opt/limo_ws/src/limo_ros2/limo_base/src/limo_base_node.cpp": {
+      "sha256": "3754f4a526e3d61de8531ae67d1fd17ad1e803e20868f481ef5198c991a34448",
+      "relevant_lines": [
+        {
+          "line": 5,
+          "text": "* Redistribution and use in source and binary forms, with or without"
+        },
+        {
+          "line": 8,
+          "text": "* 1. Redistributions of source code must retain the above copyright notice, this"
+        },
+        {
+          "line": 31,
+          "text": "using namespace AgileX;"
+        }
+      ]
+    },
+    "opt/limo_ws/src/limo_ros2/limo_base/src/limo_driver.cpp": {
+      "sha256": "0b23bfbb368356f55150a9cbb1b2a80ae28ea925b979f3c5e9bd5a0b6b11d8ed",
+      "relevant_lines": [
+        {
+          "line": 5,
+          "text": "* Redistribution and use in source and binary forms, with or without"
+        },
+        {
+          "line": 8,
+          "text": "* 1. Redistributions of source code must retain the above copyright notice, this"
+        },
+        {
+          "line": 35,
+          "text": "namespace AgileX {"
+        },
+        {
+          "line": 56,
+          "text": "std::cout << \"- port name: \" << port_name << std::endl;"
+        },
+        {
+          "line": 59,
+          "text": "std::cout << \"- odom topic name: \" << pub_odom_tf_ << std::endl;"
+        },
+        {
+          "line": 72,
+          "text": "motion_cmd_sub_= this->create_subscription<geometry_msgs::msg::Twist>("
+        },
+        {
+          "line": 73,
+          "text": "\"/cmd_vel\",10,std::bind(&LimoDriver::twistCmdCallback,this,std::placeholders::_1));"
+        },
+        {
+          "line": 78,
+          "text": "// motion_cmd_sub_ = nh.subscribe<geometry_msgs::Twist>(\"/cmd_vel\", 5, &LimoDriver::twistCmdCallback, this);"
+        },
+        {
+          "line": 80,
+          "text": "// connect to the serial port"
+        },
+        {
+          "line": 86,
+          "text": "RCLCPP_INFO(this->get_logger(),\"Open the serial port:'%s'\",port_name.c_str());"
+        },
+        {
+          "line": 102,
+          "text": "//         RCLCPP_INFO(this->get_logger(),\"Open the serial port:'%s'\",port_name.c_str());"
+        },
+        {
+          "line": 121,
+          "text": "RCLCPP_INFO(this->get_logger(),\"connet the serial port:'%s'\",dev_name.c_str());"
+        },
+        {
+          "line": 124,
+          "text": "if (port_->openPort() == 0) {"
+        },
+        {
+          "line": 125,
+          "text": "// RCLCPP_INFO(this->get_logger(),\"connet the serial port:1\");"
+        },
+        {
+          "line": 132,
+          "text": "// RCLCPP_INFO(this->get_logger(),\"connet the serial port success :\");"
+        },
+        {
+          "line": 144,
+          "text": "// RCLCPP_INFO(this->get_logger(),\"connet the serial port:2\");"
+        },
+        {
+          "line": 146,
+          "text": "// RCLCPP_INFO(this->get_logger(),\"connet the serial port:3\");"
+        },
+        {
+          "line": 150,
+          "text": "// RCLCPP_INFO(this->get_logger(),\"connet the serial port:'%s'\",port_->readByte(&rx_data));"
+        },
+        {
+          "line": 153,
+          "text": "// RCLCPP_INFO(this->get_logger(),\"connet the serial port:4\");"
+        },
+        {
+          "line": 156,
+          "text": "// RCLCPP_INFO(this->get_logger(),\"connet the serial port success readData:\");"
+        },
+        {
+          "line": 163,
+          "text": "// RCLCPP_INFO(this->get_logger(),\"connet the serial port state:'%d'\",state);"
+        },
+        {
+          "line": 383,
+          "text": "sendFrame(frame);"
+        },
+        {
+          "line": 387,
+          "text": "void LimoDriver::setMotionCommand(double linear_vel, double angular_vel,"
+        },
+        {
+          "line": 404,
+          "text": "sendFrame(frame);"
+        },
+        {
+          "line": 405,
+          "text": "//RCLCPP_INFO(this->get_logger(),\"setMotionCommand :\");"
+        },
+        {
+          "line": 408,
+          "text": "void LimoDriver::sendFrame(const LimoFrame& frame) {"
+        },
+        {
+          "line": 421,
+          "text": "port_->writeData(data, frame_len);"
+        },
+        {
+          "line": 423,
+          "text": "void LimoDriver::twistCmdCallback(const geometry_msgs::msg::Twist::SharedPtr msg)"
+        },
+        {
+          "line": 427,
+          "text": "setMotionCommand(msg->linear.x, msg->angular.z, 0, 0);"
+        },
+        {
+          "line": 455,
+          "text": "setMotionCommand(msg->linear.x, 0, 0, steering_angle);"
+        },
+        {
+          "line": 459,
+          "text": "setMotionCommand(msg->linear.x, msg->angular.z, msg->linear.y, 0);"
+        },
+        {
+          "line": 463,
+          "text": "// ROS_INFO(\"motion mode not supported in receive cmd_vel\");waring"
+        },
+        {
+          "line": 474,
+          "text": "imu_msg.header.frame_id = \"imu_link\";"
+        },
+        {
+          "line": 519,
+          "text": "imu_publisher_->publish(imu_msg);"
+        },
+        {
+          "line": 524,
+          "text": "imu_tf.header.frame_id = base_frame_;"
+        },
+        {
+          "line": 604,
+          "text": "tf_msg.header.frame_id = odom_frame_;"
+        },
+        {
+          "line": 620,
+          "text": "odom_msg.header.frame_id = odom_frame_;"
+        },
+        {
+          "line": 639,
+          "text": "odom_publisher_->publish(odom_msg);"
+        },
+        {
+          "line": 653,
+          "text": "status_publisher_->publish(status_msg);"
+        }
+      ]
+    },
+    "opt/limo_ws/src/limo_ros2/limo_base/src/serial_port.cpp": {
+      "sha256": "0c016b9172c05511d1bd6e2141f97536d599c50d44fd24e328e9f55ea83565f6",
+      "relevant_lines": [
+        {
+          "line": 5,
+          "text": "* Redistribution and use in source and binary forms, with or without"
+        },
+        {
+          "line": 8,
+          "text": "* 1. Redistributions of source code must retain the above copyright notice, this"
+        },
+        {
+          "line": 31,
+          "text": "#include \"limo_base/serial_port.h\""
+        },
+        {
+          "line": 34,
+          "text": "namespace AgileX {"
+        },
+        {
+          "line": 36,
+          "text": "int SerialPort::openPort() {"
+        }
+      ]
+    },
+    "opt/limo_ws/src/limo_ros2/limo_base/src/tf_pub.cpp": {
+      "sha256": "2dadace5e5f0c97057300dffd85cb6695fe396ffe3251803e2c1383d4f3e6d10",
+      "relevant_lines": [
+        {
+          "line": 40,
+          "text": "t.header.frame_id = \"base_link\";"
+        }
+      ]
+    },
+    "opt/limo_ws/src/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp": {
+      "sha256": "69c5fe06f56a698a4b756f58cef1a51c501863dd6b0344de6b4251d4c71bca69",
+      "relevant_lines": [
+        {
+          "line": 44,
+          "text": "node->declare_parameter(\"port\", str_optvalue);"
+        },
+        {
+          "line": 45,
+          "text": "node->get_parameter(\"port\", str_optvalue);"
+        },
+        {
+          "line": 46,
+          "text": "///lidar port"
+        },
+        {
+          "line": 55,
+          "text": "std::string frame_id = \"laser_frame\";"
+        },
+        {
+          "line": 56,
+          "text": "node->declare_parameter(\"frame_id\", frame_id);"
+        },
+        {
+          "line": 57,
+          "text": "node->get_parameter(\"frame_id\", frame_id);"
+        },
+        {
+          "line": 60,
+          "text": "/// lidar baudrate"
+        },
+        {
+          "line": 62,
+          "text": "node->declare_parameter(\"baudrate\", optval);"
+        },
+        {
+          "line": 63,
+          "text": "node->get_parameter(\"baudrate\", optval);"
+        },
+        {
+          "line": 109,
+          "text": "node->declare_parameter(\"auto_reconnect\", b_optvalue);"
+        },
+        {
+          "line": 110,
+          "text": "node->get_parameter(\"auto_reconnect\", b_optvalue);"
+        },
+        {
+          "line": 180,
+          "text": "ret = laser.turnOn();"
+        },
+        {
+          "line": 195,
+          "text": "return laser.turnOff();"
+        },
+        {
+          "line": 205,
+          "text": "return laser.turnOn();"
+        },
+        {
+          "line": 223,
+          "text": "scan_msg->header.frame_id = frame_id;"
+        },
+        {
+          "line": 265,
+          "text": "laser_pub->publish(*scan_msg);"
+        },
+        {
+          "line": 266,
+          "text": "pc_pub->publish(*pc_msg);"
+        },
+        {
+          "line": 280,
+          "text": "laser.turnOff();"
+        }
+      ]
+    },
+    "opt/limo_ws/src/limo_lab/config/cmd_vel_guard.yaml": {
+      "sha256": "316bf3b303ab84e1c7be939d52320a8d37ce2d4ea034799f37f19e223226a513",
+      "relevant_lines": [
+        {
+          "line": 1,
+          "text": "cmd_vel_guard:"
+        },
+        {
+          "line": 3,
+          "text": "max_linear: 0.4     # m/s"
+        },
+        {
+          "line": 4,
+          "text": "max_angular: 1.5    # rad/s"
+        },
+        {
+          "line": 5,
+          "text": "timeout: 0.5        # s without /cmd_vel -> stop"
+        }
+      ]
+    },
+    "opt/limo_ws/src/limo_lab/limo_lab/cmd_vel_guard.py": {
+      "sha256": "f7071ab6dcbde0fc506997b9889931e465661c15dae45888e293476d4c92b001",
+      "relevant_lines": [
+        {
+          "line": 1,
+          "text": "\"\"\"Safety layer between the students' /cmd_vel and the Limo base (/cmd_vel_safe)."
+        },
+        {
+          "line": 4,
+          "text": "- sends zero velocity when no /cmd_vel arrived for `timeout` seconds"
+        },
+        {
+          "line": 15,
+          "text": "class CmdVelGuard(Node):"
+        },
+        {
+          "line": 18,
+          "text": "super().__init__('cmd_vel_guard')"
+        },
+        {
+          "line": 19,
+          "text": "self.max_linear = self.declare_parameter('max_linear', 0.4).value"
+        },
+        {
+          "line": 20,
+          "text": "self.max_angular = self.declare_parameter('max_angular', 1.5).value"
+        },
+        {
+          "line": 21,
+          "text": "self.timeout = self.declare_parameter('timeout', 0.5).value"
+        },
+        {
+          "line": 28,
+          "text": "self._pub = self.create_publisher(Twist, '/cmd_vel_safe', 10)"
+        },
+        {
+          "line": 29,
+          "text": "self.create_subscription(Twist, '/cmd_vel', self._on_cmd, 10)"
+        },
+        {
+          "line": 30,
+          "text": "self.create_timer(1.0 / rate, self._on_timer)"
+        },
+        {
+          "line": 32,
+          "text": "f'guarding /cmd_vel -> /cmd_vel_safe (max {self.max_linear} m/s, '"
+        },
+        {
+          "line": 33,
+          "text": "f'{self.max_angular} rad/s, timeout {self.timeout} s)')"
+        },
+        {
+          "line": 35,
+          "text": "def _on_cmd(self, msg: Twist):"
+        },
+        {
+          "line": 42,
+          "text": "(self.get_clock().now() - self._last_time).nanoseconds * 1e-9 < self.timeout)"
+        },
+        {
+          "line": 44,
+          "text": "out.linear.x = clamp(self._last_cmd.linear.x, self.max_linear)"
+        },
+        {
+          "line": 45,
+          "text": "out.linear.y = clamp(self._last_cmd.linear.y, self.max_linear)"
+        },
+        {
+          "line": 46,
+          "text": "out.angular.z = clamp(self._last_cmd.angular.z, self.max_angular)"
+        },
+        {
+          "line": 49,
+          "text": "self.get_logger().info('no /cmd_vel for %.1f s: stopping robot' % self.timeout)"
+        },
+        {
+          "line": 51,
+          "text": "self._pub.publish(out)"
+        },
+        {
+          "line": 56,
+          "text": "node = CmdVelGuard()"
+        }
+      ]
+    },
+    "opt/limo_ws/install/lib/python3.12/site-packages/limo_lab/cmd_vel_guard.py": {
+      "sha256": "f7071ab6dcbde0fc506997b9889931e465661c15dae45888e293476d4c92b001",
+      "relevant_lines": [
+        {
+          "line": 1,
+          "text": "\"\"\"Safety layer between the students' /cmd_vel and the Limo base (/cmd_vel_safe)."
+        },
+        {
+          "line": 4,
+          "text": "- sends zero velocity when no /cmd_vel arrived for `timeout` seconds"
+        },
+        {
+          "line": 15,
+          "text": "class CmdVelGuard(Node):"
+        },
+        {
+          "line": 18,
+          "text": "super().__init__('cmd_vel_guard')"
+        },
+        {
+          "line": 19,
+          "text": "self.max_linear = self.declare_parameter('max_linear', 0.4).value"
+        },
+        {
+          "line": 20,
+          "text": "self.max_angular = self.declare_parameter('max_angular', 1.5).value"
+        },
+        {
+          "line": 21,
+          "text": "self.timeout = self.declare_parameter('timeout', 0.5).value"
+        },
+        {
+          "line": 28,
+          "text": "self._pub = self.create_publisher(Twist, '/cmd_vel_safe', 10)"
+        },
+        {
+          "line": 29,
+          "text": "self.create_subscription(Twist, '/cmd_vel', self._on_cmd, 10)"
+        },
+        {
+          "line": 30,
+          "text": "self.create_timer(1.0 / rate, self._on_timer)"
+        },
+        {
+          "line": 32,
+          "text": "f'guarding /cmd_vel -> /cmd_vel_safe (max {self.max_linear} m/s, '"
+        },
+        {
+          "line": 33,
+          "text": "f'{self.max_angular} rad/s, timeout {self.timeout} s)')"
+        },
+        {
+          "line": 35,
+          "text": "def _on_cmd(self, msg: Twist):"
+        },
+        {
+          "line": 42,
+          "text": "(self.get_clock().now() - self._last_time).nanoseconds * 1e-9 < self.timeout)"
+        },
+        {
+          "line": 44,
+          "text": "out.linear.x = clamp(self._last_cmd.linear.x, self.max_linear)"
+        },
+        {
+          "line": 45,
+          "text": "out.linear.y = clamp(self._last_cmd.linear.y, self.max_linear)"
+        },
+        {
+          "line": 46,
+          "text": "out.angular.z = clamp(self._last_cmd.angular.z, self.max_angular)"
+        },
+        {
+          "line": 49,
+          "text": "self.get_logger().info('no /cmd_vel for %.1f s: stopping robot' % self.timeout)"
+        },
+        {
+          "line": 51,
+          "text": "self._pub.publish(out)"
+        },
+        {
+          "line": 56,
+          "text": "node = CmdVelGuard()"
+        }
+      ]
+    },
+    "opt/limo_ws/install/share/limo_base/launch/limo_base.launch.py": {
+      "sha256": "f23de085f785a6404e9a0ad48da34903db0f6b13aab8bf7f0c4f1e3606064f7a",
+      "relevant_lines": [
+        {
+          "line": 5,
+          "text": "from ament_index_python.packages import get_package_share_directory"
+        },
+        {
+          "line": 7,
+          "text": "from launch.actions import DeclareLaunchArgument, ExecuteProcess"
+        },
+        {
+          "line": 13,
+          "text": "port_name_arg = DeclareLaunchArgument('port_name', default_value='ttyUSB1',"
+        },
+        {
+          "line": 15,
+          "text": "odom_frame_arg = DeclareLaunchArgument('odom_frame', default_value='odom',"
+        },
+        {
+          "line": 17,
+          "text": "base_link_frame_arg = DeclareLaunchArgument('base_frame', default_value='base_link',"
+        },
+        {
+          "line": 19,
+          "text": "odom_topic_arg = DeclareLaunchArgument('odom_topic_name', default_value='odom',"
+        },
+        {
+          "line": 20,
+          "text": "description='Odometry topic name')"
+        },
+        {
+          "line": 21,
+          "text": "#sim_control_rate_arg = DeclareLaunchArgument('control_rate', default_value='50',"
+        },
+        {
+          "line": 23,
+          "text": "# pub_odom_tf_arg = DeclareLaunchArgument('pub_odom_tf', default_value='false',"
+        },
+        {
+          "line": 31,
+          "text": "remapping = ["
+        },
+        {
+          "line": 35,
+          "text": "package='limo_base',"
+        },
+        {
+          "line": 36,
+          "text": "executable='limo_base',  #foxy executable='limo_base',"
+        },
+        {
+          "line": 48,
+          "text": "remappings=remapping"
+        },
+        {
+          "line": 52,
+          "text": "#DeclareLaunchArgument('pub_odom_tf',default_value=pub_odom_tf_arg_,description='TF'),"
+        }
+      ]
+    },
+    "opt/limo_ws/install/share/limo_base/launch/open_ydlidar_launch.py": {
+      "sha256": "6c8098c39d538c7443e09ff9045707867772ad7e9f95d978a1e45b732a8c3549",
+      "relevant_lines": [
+        {
+          "line": 15,
+          "text": "from ament_index_python.packages import get_package_share_directory"
+        },
+        {
+          "line": 20,
+          "text": "from launch.actions import DeclareLaunchArgument"
+        },
+        {
+          "line": 29,
+          "text": "share_dir = get_package_share_directory('limo_bringup')"
+        },
+        {
+          "line": 33,
+          "text": "params_declare = DeclareLaunchArgument("
+        },
+        {
+          "line": 39,
+          "text": "package='ydlidar_ros2_driver',"
+        },
+        {
+          "line": 40,
+          "text": "node_executable='ydlidar_ros2_driver_node',"
+        },
+        {
+          "line": 48,
+          "text": "package='tf2_ros',"
+        },
+        {
+          "line": 49,
+          "text": "node_executable='static_transform_publisher',"
+        }
+      ]
+    },
+    "opt/limo_ws/install/share/limo_base/launch/start_limo.launch.py": {
+      "sha256": "5070dd22a9afe295e4355719f3b201e49f5d553d3873830c382019f26857e533",
+      "relevant_lines": [
+        {
+          "line": 5,
+          "text": "# from ament_index_python.packages import get_package_share_directory"
+        },
+        {
+          "line": 7,
+          "text": "# from launch.actions import DeclareLaunchArgument, ExecuteProcess"
+        }
+      ]
+    },
+    "opt/limo_ws/install/share/limo_base/package.xml": {
+      "sha256": "cde8b62f94f17d8b6de53e575a71bc7317ccfbce940aafd77e3e904929c1e2c0",
+      "relevant_lines": [
+        {
+          "line": 4,
+          "text": "<name>limo_base</name>"
+        },
+        {
+          "line": 5,
+          "text": "<version>0.0.1</version>"
+        },
+        {
+          "line": 12,
+          "text": "<depend>rclcpp</depend>"
+        },
+        {
+          "line": 13,
+          "text": "<depend>std_msgs</depend>"
+        },
+        {
+          "line": 14,
+          "text": "<depend>tf2</depend>"
+        },
+        {
+          "line": 15,
+          "text": "<depend>tf2_ros</depend>"
+        },
+        {
+          "line": 16,
+          "text": "<depend>nav_msgs</depend>"
+        },
+        {
+          "line": 18,
+          "text": "<exec_depend>limo_msgs</exec_depend>"
+        },
+        {
+          "line": 22,
+          "text": "<exec_depend>geometry_msgs</exec_depend>"
+        },
+        {
+          "line": 23,
+          "text": "<exec_depend>rclpy</exec_depend>"
+        },
+        {
+          "line": 24,
+          "text": "<exec_depend>tf_transformations</exec_depend>"
+        },
+        {
+          "line": 25,
+          "text": "<exec_depend>turtlesim</exec_depend>"
+        }
+      ]
+    },
+    "opt/limo_ws/install/share/limo_base/src/limo_base_node.cpp": {
+      "sha256": "3754f4a526e3d61de8531ae67d1fd17ad1e803e20868f481ef5198c991a34448",
+      "relevant_lines": [
+        {
+          "line": 5,
+          "text": "* Redistribution and use in source and binary forms, with or without"
+        },
+        {
+          "line": 8,
+          "text": "* 1. Redistributions of source code must retain the above copyright notice, this"
+        },
+        {
+          "line": 31,
+          "text": "using namespace AgileX;"
+        }
+      ]
+    },
+    "opt/limo_ws/install/share/limo_base/src/limo_driver.cpp": {
+      "sha256": "0b23bfbb368356f55150a9cbb1b2a80ae28ea925b979f3c5e9bd5a0b6b11d8ed",
+      "relevant_lines": [
+        {
+          "line": 5,
+          "text": "* Redistribution and use in source and binary forms, with or without"
+        },
+        {
+          "line": 8,
+          "text": "* 1. Redistributions of source code must retain the above copyright notice, this"
+        },
+        {
+          "line": 35,
+          "text": "namespace AgileX {"
+        },
+        {
+          "line": 56,
+          "text": "std::cout << \"- port name: \" << port_name << std::endl;"
+        },
+        {
+          "line": 59,
+          "text": "std::cout << \"- odom topic name: \" << pub_odom_tf_ << std::endl;"
+        },
+        {
+          "line": 72,
+          "text": "motion_cmd_sub_= this->create_subscription<geometry_msgs::msg::Twist>("
+        },
+        {
+          "line": 73,
+          "text": "\"/cmd_vel\",10,std::bind(&LimoDriver::twistCmdCallback,this,std::placeholders::_1));"
+        },
+        {
+          "line": 78,
+          "text": "// motion_cmd_sub_ = nh.subscribe<geometry_msgs::Twist>(\"/cmd_vel\", 5, &LimoDriver::twistCmdCallback, this);"
+        },
+        {
+          "line": 80,
+          "text": "// connect to the serial port"
+        },
+        {
+          "line": 86,
+          "text": "RCLCPP_INFO(this->get_logger(),\"Open the serial port:'%s'\",port_name.c_str());"
+        },
+        {
+          "line": 102,
+          "text": "//         RCLCPP_INFO(this->get_logger(),\"Open the serial port:'%s'\",port_name.c_str());"
+        },
+        {
+          "line": 121,
+          "text": "RCLCPP_INFO(this->get_logger(),\"connet the serial port:'%s'\",dev_name.c_str());"
+        },
+        {
+          "line": 124,
+          "text": "if (port_->openPort() == 0) {"
+        },
+        {
+          "line": 125,
+          "text": "// RCLCPP_INFO(this->get_logger(),\"connet the serial port:1\");"
+        },
+        {
+          "line": 132,
+          "text": "// RCLCPP_INFO(this->get_logger(),\"connet the serial port success :\");"
+        },
+        {
+          "line": 144,
+          "text": "// RCLCPP_INFO(this->get_logger(),\"connet the serial port:2\");"
+        },
+        {
+          "line": 146,
+          "text": "// RCLCPP_INFO(this->get_logger(),\"connet the serial port:3\");"
+        },
+        {
+          "line": 150,
+          "text": "// RCLCPP_INFO(this->get_logger(),\"connet the serial port:'%s'\",port_->readByte(&rx_data));"
+        },
+        {
+          "line": 153,
+          "text": "// RCLCPP_INFO(this->get_logger(),\"connet the serial port:4\");"
+        },
+        {
+          "line": 156,
+          "text": "// RCLCPP_INFO(this->get_logger(),\"connet the serial port success readData:\");"
+        },
+        {
+          "line": 163,
+          "text": "// RCLCPP_INFO(this->get_logger(),\"connet the serial port state:'%d'\",state);"
+        },
+        {
+          "line": 383,
+          "text": "sendFrame(frame);"
+        },
+        {
+          "line": 387,
+          "text": "void LimoDriver::setMotionCommand(double linear_vel, double angular_vel,"
+        },
+        {
+          "line": 404,
+          "text": "sendFrame(frame);"
+        },
+        {
+          "line": 405,
+          "text": "//RCLCPP_INFO(this->get_logger(),\"setMotionCommand :\");"
+        },
+        {
+          "line": 408,
+          "text": "void LimoDriver::sendFrame(const LimoFrame& frame) {"
+        },
+        {
+          "line": 421,
+          "text": "port_->writeData(data, frame_len);"
+        },
+        {
+          "line": 423,
+          "text": "void LimoDriver::twistCmdCallback(const geometry_msgs::msg::Twist::SharedPtr msg)"
+        },
+        {
+          "line": 427,
+          "text": "setMotionCommand(msg->linear.x, msg->angular.z, 0, 0);"
+        },
+        {
+          "line": 455,
+          "text": "setMotionCommand(msg->linear.x, 0, 0, steering_angle);"
+        },
+        {
+          "line": 459,
+          "text": "setMotionCommand(msg->linear.x, msg->angular.z, msg->linear.y, 0);"
+        },
+        {
+          "line": 463,
+          "text": "// ROS_INFO(\"motion mode not supported in receive cmd_vel\");waring"
+        },
+        {
+          "line": 474,
+          "text": "imu_msg.header.frame_id = \"imu_link\";"
+        },
+        {
+          "line": 519,
+          "text": "imu_publisher_->publish(imu_msg);"
+        },
+        {
+          "line": 524,
+          "text": "imu_tf.header.frame_id = base_frame_;"
+        },
+        {
+          "line": 604,
+          "text": "tf_msg.header.frame_id = odom_frame_;"
+        },
+        {
+          "line": 620,
+          "text": "odom_msg.header.frame_id = odom_frame_;"
+        },
+        {
+          "line": 639,
+          "text": "odom_publisher_->publish(odom_msg);"
+        },
+        {
+          "line": 653,
+          "text": "status_publisher_->publish(status_msg);"
+        }
+      ]
+    },
+    "opt/limo_ws/install/share/limo_base/src/serial_port.cpp": {
+      "sha256": "0c016b9172c05511d1bd6e2141f97536d599c50d44fd24e328e9f55ea83565f6",
+      "relevant_lines": [
+        {
+          "line": 5,
+          "text": "* Redistribution and use in source and binary forms, with or without"
+        },
+        {
+          "line": 8,
+          "text": "* 1. Redistributions of source code must retain the above copyright notice, this"
+        },
+        {
+          "line": 31,
+          "text": "#include \"limo_base/serial_port.h\""
+        },
+        {
+          "line": 34,
+          "text": "namespace AgileX {"
+        },
+        {
+          "line": 36,
+          "text": "int SerialPort::openPort() {"
+        }
+      ]
+    },
+    "opt/limo_ws/install/share/limo_base/src/tf_pub.cpp": {
+      "sha256": "2dadace5e5f0c97057300dffd85cb6695fe396ffe3251803e2c1383d4f3e6d10",
+      "relevant_lines": [
+        {
+          "line": 40,
+          "text": "t.header.frame_id = \"base_link\";"
+        }
+      ]
+    },
+    "opt/limo_ws/install/share/limo_lab/config/cmd_vel_guard.yaml": {
+      "sha256": "316bf3b303ab84e1c7be939d52320a8d37ce2d4ea034799f37f19e223226a513",
+      "relevant_lines": [
+        {
+          "line": 1,
+          "text": "cmd_vel_guard:"
+        },
+        {
+          "line": 3,
+          "text": "max_linear: 0.4     # m/s"
+        },
+        {
+          "line": 4,
+          "text": "max_angular: 1.5    # rad/s"
+        },
+        {
+          "line": 5,
+          "text": "timeout: 0.5        # s without /cmd_vel -> stop"
+        }
+      ]
+    },
+    "opt/limo_ws/install/share/limo_lab/config/ydlidar.yaml": {
+      "sha256": "ece32a7a2373db8c99592c46d9d40e9a04469230078b349ff5b5996df642d085",
+      "relevant_lines": [
+        {
+          "line": 4,
+          "text": "port: /dev/ydlidar"
+        },
+        {
+          "line": 5,
+          "text": "frame_id: laser_link"
+        },
+        {
+          "line": 7,
+          "text": "baudrate: 230400"
+        },
+        {
+          "line": 16,
+          "text": "auto_reconnect: true"
+        }
+      ]
+    },
+    "opt/limo_ws/install/share/limo_lab/launch/robot.launch.py": {
+      "sha256": "7d11792a4c92959907e8949ff9810b00c69a1e0c3df0da84d116f917956921d3",
+      "relevant_lines": [
+        {
+          "line": 4,
+          "text": "from ament_index_python.packages import get_package_share_directory"
+        },
+        {
+          "line": 6,
+          "text": "from launch.actions import DeclareLaunchArgument"
+        },
+        {
+          "line": 14,
+          "text": "lab_dir = get_package_share_directory('limo_lab')"
+        },
+        {
+          "line": 15,
+          "text": "xacro_file = os.path.join(get_package_share_directory('limo_description'),"
+        },
+        {
+          "line": 24,
+          "text": "DeclareLaunchArgument('port_name', default_value='ttyTHS0',"
+        },
+        {
+          "line": 25,
+          "text": "description='serial port of the Limo base (Limo Pro / Orin Nano: ttyTHS0)'),"
+        },
+        {
+          "line": 26,
+          "text": "DeclareLaunchArgument('lidar', default_value='true', description='start the YDLidar driver'),"
+        },
+        {
+          "line": 28,
+          "text": "Node(package='robot_state_publisher', executable='robot_state_publisher',"
+        },
+        {
+          "line": 31,
+          "text": "Node(package='joint_state_publisher', executable='joint_state_publisher'),"
+        },
+        {
+          "line": 34,
+          "text": "Node(package='limo_base', executable='limo_base', output='screen', emulate_tty=True,"
+        },
+        {
+          "line": 41,
+          "text": "remappings=[('/cmd_vel', '/cmd_vel_safe')]),"
+        },
+        {
+          "line": 43,
+          "text": "Node(package='ydlidar_ros2_driver', executable='ydlidar_ros2_driver_node',"
+        },
+        {
+          "line": 48,
+          "text": "Node(package='limo_lab', executable='cmd_vel_guard', output='screen',"
+        },
+        {
+          "line": 49,
+          "text": "parameters=[os.path.join(lab_dir, 'config', 'cmd_vel_guard.yaml')]),"
+        }
+      ]
+    },
+    "opt/limo_ws/install/share/limo_lab/package.xml": {
+      "sha256": "3868840b1f0240dc9dddba8911aca4c872ba057ba73932143211689595dba814",
+      "relevant_lines": [
+        {
+          "line": 4,
+          "text": "<name>limo_lab</name>"
+        },
+        {
+          "line": 5,
+          "text": "<version>0.1.0</version>"
+        },
+        {
+          "line": 10,
+          "text": "<exec_depend>rclpy</exec_depend>"
+        },
+        {
+          "line": 11,
+          "text": "<exec_depend>geometry_msgs</exec_depend>"
+        },
+        {
+          "line": 12,
+          "text": "<exec_depend>limo_base</exec_depend>"
+        },
+        {
+          "line": 13,
+          "text": "<exec_depend>limo_description</exec_depend>"
+        },
+        {
+          "line": 14,
+          "text": "<exec_depend>ydlidar_ros2_driver</exec_depend>"
+        },
+        {
+          "line": 15,
+          "text": "<exec_depend>robot_state_publisher</exec_depend>"
+        },
+        {
+          "line": 16,
+          "text": "<exec_depend>joint_state_publisher</exec_depend>"
+        },
+        {
+          "line": 17,
+          "text": "<exec_depend>xacro</exec_depend>"
+        }
+      ]
+    },
+    "opt/limo_ws/install/share/ydlidar_ros2_driver/package.xml": {
+      "sha256": "039bb4b2f5e5a98257135ef8425bfcf2cb2d82cbd46eae5743da4fe1ca99eb43",
+      "relevant_lines": [
+        {
+          "line": 4,
+          "text": "<name>ydlidar_ros2_driver</name>"
+        },
+        {
+          "line": 5,
+          "text": "<version>1.0.2</version>"
+        },
+        {
+          "line": 20,
+          "text": "<exec_depend>rclcpp</exec_depend>"
+        },
+        {
+          "line": 21,
+          "text": "<exec_depend>sensor_msgs</exec_depend>"
+        },
+        {
+          "line": 22,
+          "text": "<exec_depend>visualization_msgs</exec_depend>"
+        },
+        {
+          "line": 23,
+          "text": "<exec_depend>geometry_msgs</exec_depend>"
+        },
+        {
+          "line": 24,
+          "text": "<exec_depend>std_srvs</exec_depend>"
+        }
+      ]
+    },
+    "opt/ros/jazzy/share/usb_cam/package.xml": {
+      "sha256": "10928f7921d772336fced871ff21ae25d0ed8de043303c044658d93e9e6161c3",
+      "relevant_lines": [
+        {
+          "line": 4,
+          "text": "<name>usb_cam</name>"
+        },
+        {
+          "line": 5,
+          "text": "<version>0.8.1</version>"
+        },
+        {
+          "line": 29,
+          "text": "<depend>cv_bridge</depend>"
+        },
+        {
+          "line": 30,
+          "text": "<depend>std_msgs</depend>"
+        },
+        {
+          "line": 31,
+          "text": "<depend>std_srvs</depend>"
+        },
+        {
+          "line": 32,
+          "text": "<depend>sensor_msgs</depend>"
+        },
+        {
+          "line": 33,
+          "text": "<depend>camera_info_manager</depend>"
+        },
+        {
+          "line": 34,
+          "text": "<depend>builtin_interfaces</depend>"
+        },
+        {
+          "line": 35,
+          "text": "<depend>image_transport</depend>"
+        },
+        {
+          "line": 36,
+          "text": "<depend>image_transport_plugins</depend>"
+        },
+        {
+          "line": 37,
+          "text": "<depend>v4l-utils</depend>"
+        },
+        {
+          "line": 40,
+          "text": "<depend>ffmpeg</depend>"
+        }
+      ]
+    },
+    "opt/limo_ws/install/share/limo_lab/launch/camera.launch.py": {
+      "sha256": "65701ee3fee3cd07580b7a2b0eda6045e5221726aee4ef645d4400bb0d9a1ebd",
+      "relevant_lines": [
+        {
+          "line": 6,
+          "text": "package=\"usb_cam\", executable=\"usb_cam_node_exe\","
+        },
+        {
+          "line": 7,
+          "text": "name=\"color\", namespace=\"camera\","
+        },
+        {
+          "line": 12,
+          "text": "\"camera_name\": \"dabai_color\"}],"
+        },
+        {
+          "line": 13,
+          "text": "remappings=[(\"image_raw\", \"/camera/color/image_raw\"),"
+        }
+      ]
+    }
+  }
+}

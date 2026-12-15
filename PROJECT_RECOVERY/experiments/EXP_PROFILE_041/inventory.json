@@ -1,0 +1,16 @@
+{
+  "host": "limo003520",
+  "label": "LM-003520",
+  "namespace": "limo_pro_3520",
+  "lab_domain": 14,
+  "jazzy_domain": 42,
+  "base": "/dev/ttyTHS0",
+  "image": "sha256:02e330184201eb334bfb20b6838e957ff10736dbf30a24d4d21c9b5dc4e19ceb",
+  "launcher_modes": [
+    "hallway"
+  ],
+  "base_present": true,
+  "lidar": "/dev/ttyUSB0",
+  "camera_present": true,
+  "motion_verified": false
+}

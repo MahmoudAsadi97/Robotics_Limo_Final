@@ -1,0 +1,509 @@
+{
+  "warmup_cycles": 2,
+  "timed_cycles": 10,
+  "by_cache": {
+    "hit": {
+      "calls": 40,
+      "latency_mean_ms": 12.210955675,
+      "latency_median_ms": 12.5912535,
+      "latency_p90_ms": 12.8970411,
+      "latency_p95_ms": 13.19061605,
+      "latency_p99_ms": 14.22462335,
+      "latency_std_ms": 0.808490206854554,
+      "hz": 81.8936720937692
+    },
+    "miss": {
+      "calls": 40,
+      "latency_mean_ms": 34.857604,
+      "latency_median_ms": 35.1775965,
+      "latency_p90_ms": 35.6297798,
+      "latency_p95_ms": 35.7500758,
+      "latency_p99_ms": 36.040138410000004,
+      "latency_std_ms": 0.7373090983073177,
+      "hz": 28.688145060113712
+    }
+  },
+  "raw": [
+    {
+      "cycle": 0,
+      "case": 0,
+      "cache_hit": false,
+      "latency_ms": 34.237928
+    },
+    {
+      "cycle": 0,
+      "case": 1,
+      "cache_hit": true,
+      "latency_ms": 12.027184
+    },
+    {
+      "cycle": 0,
+      "case": 2,
+      "cache_hit": false,
+      "latency_ms": 34.260905
+    },
+    {
+      "cycle": 0,
+      "case": 3,
+      "cache_hit": true,
+      "latency_ms": 11.550558
+    },
+    {
+      "cycle": 0,
+      "case": 4,
+      "cache_hit": false,
+      "latency_ms": 35.695073
+    },
+    {
+      "cycle": 0,
+      "case": 5,
+      "cache_hit": true,
+      "latency_ms": 12.766092
+    },
+    {
+      "cycle": 0,
+      "case": 6,
+      "cache_hit": false,
+      "latency_ms": 35.509081
+    },
+    {
+      "cycle": 0,
+      "case": 7,
+      "cache_hit": true,
+      "latency_ms": 12.626471
+    },
+    {
+      "cycle": 1,
+      "case": 0,
+      "cache_hit": false,
+      "latency_ms": 34.086306
+    },
+    {
+      "cycle": 1,
+      "case": 1,
+      "cache_hit": true,
+      "latency_ms": 11.452217
+    },
+    {
+      "cycle": 1,
+      "case": 2,
+      "cache_hit": false,
+      "latency_ms": 33.968382
+    },
+    {
+      "cycle": 1,
+      "case": 3,
+      "cache_hit": true,
+      "latency_ms": 11.239218
+    },
+    {
+      "cycle": 1,
+      "case": 4,
+      "cache_hit": false,
+      "latency_ms": 35.520762
+    },
+    {
+      "cycle": 1,
+      "case": 5,
+      "cache_hit": true,
+      "latency_ms": 12.8484
+    },
+    {
+      "cycle": 1,
+      "case": 6,
+      "cache_hit": false,
+      "latency_ms": 35.540154
+    },
+    {
+      "cycle": 1,
+      "case": 7,
+      "cache_hit": true,
+      "latency_ms": 12.806158
+    },
+    {
+      "cycle": 2,
+      "case": 0,
+      "cache_hit": false,
+      "latency_ms": 34.584246
+    },
+    {
+      "cycle": 2,
+      "case": 1,
+      "cache_hit": true,
+      "latency_ms": 11.421017
+    },
+    {
+      "cycle": 2,
+      "case": 2,
+      "cache_hit": false,
+      "latency_ms": 34.077986
+    },
+    {
+      "cycle": 2,
+      "case": 3,
+      "cache_hit": true,
+      "latency_ms": 11.473722
+    },
+    {
+      "cycle": 2,
+      "case": 4,
+      "cache_hit": false,
+      "latency_ms": 35.518073
+    },
+    {
+      "cycle": 2,
+      "case": 5,
+      "cache_hit": true,
+      "latency_ms": 12.895537
+    },
+    {
+      "cycle": 2,
+      "case": 6,
+      "cache_hit": false,
+      "latency_ms": 35.622525
+    },
+    {
+      "cycle": 2,
+      "case": 7,
+      "cache_hit": true,
+      "latency_ms": 12.910578
+    },
+    {
+      "cycle": 3,
+      "case": 0,
+      "cache_hit": false,
+      "latency_ms": 34.471345
+    },
+    {
+      "cycle": 3,
+      "case": 1,
+      "cache_hit": true,
+      "latency_ms": 14.610932
+    },
+    {
+      "cycle": 3,
+      "case": 2,
+      "cache_hit": false,
+      "latency_ms": 35.107082
+    },
+    {
+      "cycle": 3,
+      "case": 3,
+      "cache_hit": true,
+      "latency_ms": 11.671202
+    },
+    {
+      "cycle": 3,
+      "case": 4,
+      "cache_hit": false,
+      "latency_ms": 35.838118
+    },
+    {
+      "cycle": 3,
+      "case": 5,
+      "cache_hit": true,
+      "latency_ms": 13.620397
+    },
+    {
+      "cycle": 3,
+      "case": 6,
+      "cache_hit": false,
+      "latency_ms": 36.169299
+    },
+    {
+      "cycle": 3,
+      "case": 7,
+      "cache_hit": true,
+      "latency_ms": 12.682377
+    },
+    {
+      "cycle": 4,
+      "case": 0,
+      "cache_hit": false,
+      "latency_ms": 33.94182
+    },
+    {
+      "cycle": 4,
+      "case": 1,
+      "cache_hit": true,
+      "latency_ms": 11.341685
+    },
+    {
+      "cycle": 4,
+      "case": 2,
+      "cache_hit": false,
+      "latency_ms": 33.996671
+    },
+    {
+      "cycle": 4,
+      "case": 3,
+      "cache_hit": true,
+      "latency_ms": 11.286323
+    },
+    {
+      "cycle": 4,
+      "case": 4,
+      "cache_hit": false,
+      "latency_ms": 35.351699
+    },
+    {
+      "cycle": 4,
+      "case": 5,
+      "cache_hit": true,
+      "latency_ms": 12.860656
+    },
+    {
+      "cycle": 4,
+      "case": 6,
+      "cache_hit": false,
+      "latency_ms": 35.248111
+    },
+    {
+      "cycle": 4,
+      "case": 7,
+      "cache_hit": true,
+      "latency_ms": 12.594598
+    },
+    {
+      "cycle": 5,
+      "case": 0,
+      "cache_hit": false,
+      "latency_ms": 33.696979
+    },
+    {
+      "cycle": 5,
+      "case": 1,
+      "cache_hit": true,
+      "latency_ms": 11.802375
+    },
+    {
+      "cycle": 5,
+      "case": 2,
+      "cache_hit": false,
+      "latency_ms": 34.198375
+    },
+    {
+      "cycle": 5,
+      "case": 3,
+      "cache_hit": true,
+      "latency_ms": 11.514044
+    },
+    {
+      "cycle": 5,
+      "case": 4,
+      "cache_hit": false,
+      "latency_ms": 35.318386
+    },
+    {
+      "cycle": 5,
+      "case": 5,
+      "cache_hit": true,
+      "latency_ms": 13.167996
+    },
+    {
+      "cycle": 5,
+      "case": 6,
+      "cache_hit": false,
+      "latency_ms": 35.575835
+    },
+    {
+      "cycle": 5,
+      "case": 7,
+      "cache_hit": true,
+      "latency_ms": 12.799949
+    },
+    {
+      "cycle": 6,
+      "case": 0,
+      "cache_hit": false,
+      "latency_ms": 34.314539
+    },
+    {
+      "cycle": 6,
+      "case": 1,
+      "cache_hit": true,
+      "latency_ms": 11.252018
+    },
+    {
+      "cycle": 6,
+      "case": 2,
+      "cache_hit": false,
+      "latency_ms": 34.002207
+    },
+    {
+      "cycle": 6,
+      "case": 3,
+      "cache_hit": true,
+      "latency_ms": 11.267442
+    },
+    {
+      "cycle": 6,
+      "case": 4,
+      "cache_hit": false,
+      "latency_ms": 35.46908
+    },
+    {
+      "cycle": 6,
+      "case": 5,
+      "cache_hit": true,
+      "latency_ms": 12.596486
+    },
+    {
+      "cycle": 6,
+      "case": 6,
+      "cache_hit": false,
+      "latency_ms": 35.501241
+    },
+    {
+      "cycle": 6,
+      "case": 7,
+      "cache_hit": true,
+      "latency_ms": 12.791374
+    },
+    {
+      "cycle": 7,
+      "case": 0,
+      "cache_hit": false,
+      "latency_ms": 33.970846
+    },
+    {
+      "cycle": 7,
+      "case": 1,
+      "cache_hit": true,
+      "latency_ms": 11.274547
+    },
+    {
+      "cycle": 7,
+      "case": 2,
+      "cache_hit": false,
+      "latency_ms": 33.943581
+    },
+    {
+      "cycle": 7,
+      "case": 3,
+      "cache_hit": true,
+      "latency_ms": 11.473339
+    },
+    {
+      "cycle": 7,
+      "case": 4,
+      "cache_hit": false,
+      "latency_ms": 35.52841
+    },
+    {
+      "cycle": 7,
+      "case": 5,
+      "cache_hit": true,
+      "latency_ms": 12.648968
+    },
+    {
+      "cycle": 7,
+      "case": 6,
+      "cache_hit": false,
+      "latency_ms": 35.467096
+    },
+    {
+      "cycle": 7,
+      "case": 7,
+      "cache_hit": true,
+      "latency_ms": 12.834286
+    },
+    {
+      "cycle": 8,
+      "case": 0,
+      "cache_hit": false,
+      "latency_ms": 34.149893
+    },
+    {
+      "cycle": 8,
+      "case": 1,
+      "cache_hit": true,
+      "latency_ms": 11.244914
+    },
+    {
+      "cycle": 8,
+      "case": 2,
+      "cache_hit": false,
+      "latency_ms": 33.962909
+    },
+    {
+      "cycle": 8,
+      "case": 3,
+      "cache_hit": true,
+      "latency_ms": 11.445209
+    },
+    {
+      "cycle": 8,
+      "case": 4,
+      "cache_hit": false,
+      "latency_ms": 35.414102
+    },
+    {
+      "cycle": 8,
+      "case": 5,
+      "cache_hit": true,
+      "latency_ms": 12.775213
+    },
+    {
+      "cycle": 8,
+      "case": 6,
+      "cache_hit": false,
+      "latency_ms": 35.745442
+    },
+    {
+      "cycle": 8,
+      "case": 7,
+      "cache_hit": true,
+      "latency_ms": 12.77454
+    },
+    {
+      "cycle": 9,
+      "case": 0,
+      "cache_hit": false,
+      "latency_ms": 33.795574
+    },
+    {
+      "cycle": 9,
+      "case": 1,
+      "cache_hit": true,
+      "latency_ms": 11.264562
+    },
+    {
+      "cycle": 9,
+      "case": 2,
+      "cache_hit": false,
+      "latency_ms": 34.640407
+    },
+    {
+      "cycle": 9,
+      "case": 3,
+      "cache_hit": true,
+      "latency_ms": 11.438041
+    },
+    {
+      "cycle": 9,
+      "case": 4,
+      "cache_hit": false,
+      "latency_ms": 35.510745
+    },
+    {
+      "cycle": 9,
+      "case": 5,
+      "cache_hit": true,
+      "latency_ms": 12.799693
+    },
+    {
+      "cycle": 9,
+      "case": 6,
+      "cache_hit": false,
+      "latency_ms": 35.352947
+    },
+    {
+      "cycle": 9,
+      "case": 7,
+      "cache_hit": true,
+      "latency_ms": 12.587909
+    }
+  ],
+  "scope": "decoded RGB and raw prompt to validated CPU action horizon"
+}

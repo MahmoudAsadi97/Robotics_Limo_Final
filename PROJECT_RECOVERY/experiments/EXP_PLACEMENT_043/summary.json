@@ -1,0 +1,83 @@
+{
+  "source": "a2dbac3b25caa72fb4ab81b6d9b2935ac1e22b12",
+  "model": {
+    "ready": true,
+    "engine": "b88716868d4f844a212f624918411236cbceb55ad6af5ff882ff468c0bce9bc6",
+    "revision": "cbc355fb364588351c5d51c7f74465e8e7ec6f72"
+  },
+  "sha256": "afe51c8a3dafc61809fc50bed79e8695f8bb1127b0a1fec2257037f5113e6e9c",
+  "samples": 425,
+  "window_s": [
+    23.797531843185425,
+    81.4438169002533
+  ],
+  "matches": 226,
+  "match_span_s": [
+    39.58213400840759,
+    69.80726981163025
+  ],
+  "median_age_ms": 133,
+  "over_250_ms": 2,
+  "raw_hits": {
+    "a black box": 0,
+    "a black rectangular carrying case": 226
+  },
+  "windows": [
+    {
+      "seconds": [
+        0,
+        35
+      ],
+      "frames": 78,
+      "hits": 0,
+      "depths": 0,
+      "median_range_m": null,
+      "median_score": null
+    },
+    {
+      "seconds": [
+        35,
+        42
+      ],
+      "frames": 52,
+      "hits": 19,
+      "depths": 19,
+      "median_range_m": 1.42,
+      "median_score": 0.482
+    },
+    {
+      "seconds": [
+        42,
+        66
+      ],
+      "frames": 179,
+      "hits": 179,
+      "depths": 179,
+      "median_range_m": 1.42,
+      "median_score": 0.469
+    },
+    {
+      "seconds": [
+        66,
+        70
+      ],
+      "frames": 30,
+      "hits": 28,
+      "depths": 28,
+      "median_range_m": 1.42,
+      "median_score": 0.46875
+    },
+    {
+      "seconds": [
+        70,
+        300
+      ],
+      "frames": 86,
+      "hits": 0,
+      "depths": 0,
+      "median_range_m": null,
+      "median_score": null
+    }
+  ],
+  "released": true
+}

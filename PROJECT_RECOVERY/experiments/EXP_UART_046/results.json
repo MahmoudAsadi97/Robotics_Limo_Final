@@ -1,0 +1,37 @@
+{
+  "samples": 2615,
+  "sha256": "cc64e49fcdca11814cd3b018aa0be3e7d2a9ec78eb3688107c9a3f9b515226f9",
+  "0x211": {
+    "hz": 1.998,
+    "max_gap_ms": 500.72,
+    "unique": 1
+  },
+  "volts": [
+    12.6
+  ],
+  "0x221": {
+    "hz": 49.95,
+    "max_gap_ms": 20.914,
+    "unique": 1
+  },
+  "0x311": {
+    "hz": 49.95,
+    "max_gap_ms": 20.914,
+    "unique": 1
+  },
+  "0x321": {
+    "hz": 99.899,
+    "max_gap_ms": 11.574,
+    "unique": 338
+  },
+  "0x322": {
+    "hz": 99.899,
+    "max_gap_ms": 11.574,
+    "unique": 59
+  },
+  "0x323": {
+    "hz": 99.899,
+    "max_gap_ms": 11.574,
+    "unique": 19
+  }
+}

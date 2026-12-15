@@ -1,0 +1,28 @@
+{
+  "id": "EXP_EDGE_20261211_ONNX",
+  "phase": 9,
+  "host": "limo003367",
+  "date": "2026-12-11",
+  "branch": "Mahmoud_Dev",
+  "base_commit": "48ab43bbb8f70ca0be0a05a1e7a314a69bafd3e7",
+  "physical": false,
+  "platform": "Jetson Orin Nano",
+  "cuda": "11.4",
+  "tensorrt": "8.5.2.2",
+  "power_profile": "15W",
+  "source_checkpoint_sha256": "654fa4f4c26f01f1c99451c1d1ed3ef9f2a470f065cf1c3681b73673963f8a48",
+  "engine_sha256": "a96727c4667b6ec8c1fc2c0f84d75ed788def1e5e6bb90e19ca1a282fe1d91d0",
+  "onnx_sha256": "1800aa293668f50211acf41a88efa8cd8c81b1b3733d18107ff974476f02022a",
+  "opset": 16,
+  "engine_bytes": 54315010,
+  "onnx_bytes": 90320604,
+  "source_sha256": {
+    "lelan_baseline.py": "5211c486976677e6875deef3bf7ef846974f8acffc248a4c2c3138a05afd58de",
+    "lelan_edge.py": "f4159946acd72a437c60dcf2dbb822833ad8c1e710a7bf167e5149157dd3282e",
+    "lelan_hybrid.py": "cfe9a9b39724dd933af80badc33246f0667995fd27c3bf0c26775863eae55d9f",
+    "lelan_trt.py": "ea8e9f4e61853bdbe5d1468833b39ff55a8ea629065911ab1e5bfbd3d9736f92",
+    "compare_lelan_blocks.py": "36b5ea8df53b49439e4f3472b1c73ff1fd9a7588092a019d63bb326d3e6bd6c9",
+    "export_lelan_policy.py": "40fe2206016940d40b449538dab0cc54924a8c83e5244270f1b0cda9e8fbf4a8",
+    "bench.py": "cbf85c20a62e432d1d9693edbc0f5719bff9d51f6733a7c61fd02040dc3f0a09"
+  }
+}

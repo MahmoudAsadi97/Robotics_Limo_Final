@@ -1,0 +1,7 @@
+route-_1zl1j8n {'center': -1, 'occupied': 5, 'free': 84, 'unknown': 80} -> {'center': -1, 'occupied': 2, 'free': 87, 'unknown': 80} unknown wholly behind chassis 39 planned False
+route-jv8j9dh1 {'center': 100, 'occupied': 4, 'free': 97, 'unknown': 68} -> {'center': 0, 'occupied': 0, 'free': 101, 'unknown': 68} unknown wholly behind chassis 39 planned True
+route-3zmcs812 {'center': 100, 'occupied': 5, 'free': 85, 'unknown': 79} -> {'center': 0, 'occupied': 2, 'free': 88, 'unknown': 79} unknown wholly behind chassis 39 planned True
+route-x7tk_m7k {'center': -1, 'occupied': 0, 'free': 85, 'unknown': 84} -> {'center': -1, 'occupied': 0, 'free': 85, 'unknown': 84} unknown wholly behind chassis 39 planned True
+route-_xle3_3w {'center': 100, 'occupied': 3, 'free': 97, 'unknown': 69} -> {'center': 0, 'occupied': 1, 'free': 99, 'unknown': 69} unknown wholly behind chassis 26 planned True
+route-wtiw2fnz {'center': -1, 'occupied': 0, 'free': 97, 'unknown': 72} -> {'center': -1, 'occupied': 0, 'free': 97, 'unknown': 72} unknown wholly behind chassis 26 planned False
+254 recorded scan windows, 109220 slots, 9238 interior returns excluded from comparison, 57898 exterior returns preserved

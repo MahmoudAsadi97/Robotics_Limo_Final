@@ -1,0 +1,66 @@
+{
+  "captures": [
+    {
+      "log": "20261215-195548-limo-b77799285db6.log",
+      "slots": {
+        "430": 101
+      },
+      "scans": 101,
+      "stale": 0,
+      "rear_arc_deg": 94.83,
+      "turn_veto": 101,
+      "front_gap_count": 69,
+      "front_max_gap_median_deg": 5.03,
+      "min_front_m": 1.401,
+      "rear_beyond_40cm": 1,
+      "max_rear_beyond_40cm_per_scan": 1,
+      "rear_nearest_mm": [
+        30,
+        57
+      ]
+    },
+    {
+      "log": "20261215-195845-limo-d60547dbe3a7.log",
+      "slots": {
+        "408": 57,
+        "406": 45
+      },
+      "scans": 102,
+      "stale": 0,
+      "rear_arc_deg": 95.53,
+      "turn_veto": 102,
+      "front_gap_count": 59,
+      "front_max_gap_median_deg": 5.31,
+      "min_front_m": 1.401,
+      "rear_beyond_40cm": 2,
+      "max_rear_beyond_40cm_per_scan": 1,
+      "rear_nearest_mm": [
+        30,
+        54
+      ]
+    },
+    {
+      "log": "20261215-195910-limo-09a1babd3abd.log",
+      "slots": {
+        "430": 102
+      },
+      "scans": 102,
+      "stale": 0,
+      "rear_arc_deg": 95.66,
+      "turn_veto": 102,
+      "front_gap_count": 73,
+      "front_max_gap_median_deg": 5.03,
+      "min_front_m": 1.399,
+      "rear_beyond_40cm": 1,
+      "max_rear_beyond_40cm_per_scan": 1,
+      "rear_nearest_mm": [
+        30,
+        58
+      ]
+    }
+  ],
+  "common_side_bins": 30,
+  "side_median_spread_mm": 4.0,
+  "side_max_spread_mm": 2391.0,
+  "motion_authorized": false
+}

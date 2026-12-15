@@ -1,0 +1,1 @@
+{"experiment":"EXP_RGB_005","mode":"capture-approved","frames_dequeued":1,"width":640,"height":480,"fourcc":"MJPG","fps":30,"bytes":20912,"receipt_unix_ns":1796987132158470083,"jpeg_sha256":"1ac6337630fc733dce4a18c38152c0852714681857dbad1251829172c171672f","rgb_bytes":921600,"rgb8_sha256":"d996d69fe034a256074ea642ac0c2d802dc1c08e20b3129e8eeb7de12c6558a8"}

@@ -1,0 +1,13 @@
+test_both_surfaces_with_and_without_reference (__main__.GeometryTests) ... ok
+test_continuous_frontal_wall_and_missing_flanks (__main__.GeometryTests) ... ok
+test_driver_rounding_of_last_beam (__main__.GeometryTests) ... ok
+test_ring_and_isolated_returns (__main__.GeometryTests) ... ok
+test_slanted_surfaces_and_offset_box (__main__.GeometryTests) ... ok
+test_stability_and_malformed_scans (__main__.GeometryTests) ... ok
+test_unobserved_wall_and_wrong_side (__main__.GeometryTests) ... ok
+test_unreflective_box_is_unknown_and_left_is_still_scored (__main__.GeometryTests) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.051s
+
+OK

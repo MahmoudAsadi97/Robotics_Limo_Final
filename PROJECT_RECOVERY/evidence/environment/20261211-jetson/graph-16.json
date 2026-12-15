@@ -1,0 +1,68 @@
+{
+  "captured_utc": "2026-12-11T09:34:19.369080+00:00",
+  "discovery_seconds": 3,
+  "discovery_server_configured": false,
+  "domain_id_env": "16",
+  "hostname": "limo003367",
+  "localhost_only_env": "1",
+  "middleware": "rmw_fastrtps_cpp",
+  "other_nodes": [],
+  "roles": {
+    "depth": {
+      "status": "unconfigured",
+      "topic": null,
+      "type": "sensor_msgs/msg/Image"
+    },
+    "guarded_velocity": {
+      "status": "unconfigured",
+      "topic": null,
+      "type": "geometry_msgs/msg/Twist"
+    },
+    "imu": {
+      "status": "unconfigured",
+      "topic": null,
+      "type": "sensor_msgs/msg/Imu"
+    },
+    "odometry": {
+      "status": "unconfigured",
+      "topic": null,
+      "type": "nav_msgs/msg/Odometry"
+    },
+    "requested_velocity": {
+      "status": "unconfigured",
+      "topic": null,
+      "type": "geometry_msgs/msg/Twist"
+    },
+    "rgb": {
+      "status": "unconfigured",
+      "topic": null,
+      "type": "sensor_msgs/msg/Image"
+    },
+    "scan": {
+      "status": "unconfigured",
+      "topic": null,
+      "type": "sensor_msgs/msg/LaserScan"
+    },
+    "tf": {
+      "status": "unconfigured",
+      "topic": null,
+      "type": "tf2_msgs/msg/TFMessage"
+    },
+    "tf_static": {
+      "status": "unconfigured",
+      "topic": null,
+      "type": "tf2_msgs/msg/TFMessage"
+    }
+  },
+  "ros_distro": "foxy",
+  "status": "observed",
+  "topics": {
+    "/parameter_events": {
+      "publishers": [],
+      "subscribers": [],
+      "types": [
+        "rcl_interfaces/msg/ParameterEvent"
+      ]
+    }
+  }
+}

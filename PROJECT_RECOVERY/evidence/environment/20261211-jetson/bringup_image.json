@@ -1,0 +1,146 @@
+{
+  "config": "blobs/sha256/75078d6ed68c0018eae1059954509fb9ee7721e0c8497e16b244a1c5d7f69401",
+  "tags": [
+    "ros2-jazzy-limo:20260929"
+  ],
+  "files": {
+    "usr/lib/os-release": {
+      "sha256": "87458b3b1f1ca0e5c693ade771de7007c3783bdc692fa6b39eb6414bf2af2763",
+      "relevant_lines": [
+        {
+          "line": 1,
+          "text": "PRETTY_NAME=\"Ubuntu 24.04.5 LTS\""
+        }
+      ]
+    },
+    "opt/limo_ws/install/share/limo_jazzy_bringup/launch/base.launch.py": {
+      "sha256": "4ecd90db9b80a8e8cd0a766f9ca343979ffb96a60dc598875bffb564b1cfd436",
+      "relevant_lines": [
+        {
+          "line": 4,
+          "text": "/cmd_vel), so PushRosNamespace can't move them; they're remapped explicitly instead."
+        },
+        {
+          "line": 5,
+          "text": "Odometry drives <namespace>/base_footprint (REP-105, ground level); description.launch.py"
+        },
+        {
+          "line": 12,
+          "text": "from ament_index_python.packages import get_package_share_directory"
+        },
+        {
+          "line": 19,
+          "text": "ABSOLUTE_TOPICS = ['odom', 'imu', 'limo_status', 'cmd_vel']"
+        },
+        {
+          "line": 26,
+          "text": "get_package_share_directory('limo_base'), 'launch', 'limo_base.launch.py')"
+        }
+      ]
+    },
+    "opt/limo_ws/install/share/limo_jazzy_bringup/launch/camera.launch.py": {
+      "sha256": "38ae6ee632e24edd82c37fa34e9e7108fdb6212a726ec4fbc2d21f8e60543a16",
+      "relevant_lines": [
+        {
+          "line": 3,
+          "text": "The vendor dabai.launch.py already pushes a `camera_name` namespace (limo_camera), so"
+        },
+        {
+          "line": 15,
+          "text": "from ament_index_python.packages import get_package_share_directory"
+        },
+        {
+          "line": 28,
+          "text": "dabai_launch = os.path.join(get_package_share_directory('orbbec_camera'), 'launch', 'dabai.launch.py')"
+        }
+      ]
+    },
+    "opt/limo_ws/install/share/limo_jazzy_bringup/launch/description.launch.py": {
+      "sha256": "047792630430596217b5e257f11f44c6323ad8abf31b3d6f43ca55130a09a5c5",
+      "relevant_lines": [
+        {
+          "line": 5,
+          "text": "real frames are <namespace>/laser_frame (lidar.launch.py) and limo_camera_link (the"
+        },
+        {
+          "line": 18,
+          "text": "from ament_index_python.packages import get_package_share_directory"
+        },
+        {
+          "line": 29,
+          "text": "share = get_package_share_directory('limo_description')"
+        },
+        {
+          "line": 72,
+          "text": "package='robot_state_publisher',"
+        },
+        {
+          "line": 73,
+          "text": "executable='robot_state_publisher',"
+        },
+        {
+          "line": 80,
+          "text": "package='joint_state_publisher',"
+        },
+        {
+          "line": 81,
+          "text": "executable='joint_state_publisher',"
+        }
+      ]
+    },
+    "opt/limo_ws/install/share/limo_jazzy_bringup/launch/lidar.launch.py": {
+      "sha256": "514fe852c95b6f96a48f1ef2e4f9619076e351b5a2c0e28e18a211a91ac49a1a",
+      "relevant_lines": [
+        {
+          "line": 7,
+          "text": "uses the vendor's 2 cm offset from open_ydlidar_launch.py."
+        },
+        {
+          "line": 12,
+          "text": "from ament_index_python.packages import get_package_share_directory"
+        },
+        {
+          "line": 21,
+          "text": "params = os.path.join(get_package_share_directory('limo_bringup'), 'param', 'ydlidar.yaml')"
+        },
+        {
+          "line": 27,
+          "text": "package='ydlidar_ros2_driver',"
+        },
+        {
+          "line": 28,
+          "text": "executable='ydlidar_ros2_driver_node',"
+        },
+        {
+          "line": 35,
+          "text": "package='tf2_ros',"
+        },
+        {
+          "line": 36,
+          "text": "executable='static_transform_publisher',"
+        }
+      ]
+    },
+    "opt/limo_ws/install/share/limo_jazzy_bringup/launch/slam.launch.py": {
+      "sha256": "8b741a4fb4f04684209ffa0d690b085fa3fd4ec8a0695ed5ee0819f4ee586226",
+      "relevant_lines": [
+        {
+          "line": 13,
+          "text": "from ament_index_python.packages import get_package_share_directory"
+        },
+        {
+          "line": 40,
+          "text": "package='slam_toolbox',"
+        },
+        {
+          "line": 41,
+          "text": "executable='async_slam_toolbox_node' if mode == 'mapping' else 'localization_slam_toolbox_node',"
+        },
+        {
+          "line": 44,
+          "text": "parameters=[os.path.join(get_package_share_directory('limo_jazzy_bringup'), 'config', 'slam_toolbox.yaml'), params],"
+        }
+      ]
+    }
+  }
+}

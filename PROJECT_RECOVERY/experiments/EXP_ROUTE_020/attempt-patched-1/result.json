@@ -1,0 +1,146 @@
+{
+  "experiment": "EXP_ROUTE_020",
+  "physical_access": false,
+  "passed": false,
+  "cases": [
+    {
+      "name": "fresh_checked_forward_and_negative_yaw",
+      "checked_stamp_ns": 1796992300515215020,
+      "guard_components": [
+        0.1,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.05
+      ],
+      "guard_publish_monotonic_ns": 13403781428195,
+      "observed_monotonic_ns": 13403838954956,
+      "observed_hex": "550e01110064ffce000000000031",
+      "expected_hex": "550e01110064ffce000000000031"
+    },
+    {
+      "name": "replayed_source_writes_zero",
+      "checked_stamp_ns": 1796992300515215020,
+      "guard_components": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "guard_publish_monotonic_ns": 13403839981582,
+      "observed_monotonic_ns": 13403840180981,
+      "observed_hex": "550e011100000000000000000000",
+      "expected_hex": "550e011100000000000000000000"
+    },
+    {
+      "name": "fresh_recovery_writes_motion",
+      "checked_stamp_ns": 1796992300578537559,
+      "guard_components": [
+        0.1,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.05
+      ],
+      "guard_publish_monotonic_ns": 13403843412161,
+      "observed_monotonic_ns": 13403843597191,
+      "observed_hex": "550e01110064ffce000000000031",
+      "expected_hex": "550e01110064ffce000000000031"
+    },
+    {
+      "name": "invalid_scan_writes_zero",
+      "checked_stamp_ns": 0,
+      "guard_components": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "guard_publish_monotonic_ns": 13403844882386,
+      "observed_monotonic_ns": 13403848572494,
+      "observed_hex": "550e011100000000000000000000",
+      "expected_hex": "550e011100000000000000000000"
+    },
+    {
+      "name": "fresh_motion_immediately_before_SIGINT",
+      "checked_stamp_ns": 1796992300590767473,
+      "guard_components": [
+        0.1,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.05
+      ],
+      "guard_publish_monotonic_ns": 13403855453749,
+      "observed_monotonic_ns": 13403856977768,
+      "observed_hex": "550e01110064ffce000000000031",
+      "expected_hex": "550e01110064ffce000000000031"
+    }
+  ],
+  "pty": {
+    "slave": "/dev/pts/0",
+    "alias": "/dev/fixture/tty_replay",
+    "rdev": 34816,
+    "network_interfaces": [
+      "lo"
+    ],
+    "runtime": "runc",
+    "gpu": false
+  },
+  "inputs": {
+    "/opt/limo_ws/install/lib/limo_base/limo_base": "8095ac10c0b140f029c86d79094b41d31aa84771e72c702dba1df4567ca0cf5e",
+    "/scans.json": "1e032d7111aaf6c008e165fb9ec603bac54cb065ab4bbfa9a94bdfb44a86fe82",
+    "/opt/limo_ws/src/limo_ros2/limo_base/src/limo_driver.cpp": "0b23bfbb368356f55150a9cbb1b2a80ae28ea925b979f3c5e9bd5a0b6b11d8ed"
+  },
+  "overlay_sha256": "9db66afc484fce1ad9449938cfdf946618e5019d8ee3cdd1ef39d227fbd18361",
+  "sources": {
+    "/tmp/route.py": "9dc8cf3f4b7a7e6c9e6846b33978dcfdd7902060187bb8b74e777e64d6f3f131",
+    "/fixture015.py": "59dc028c83a6d4bf379b862d56ac4f1dd34a72fba2d58a53450dfa396070778a",
+    "/original.py": "d6790bedba299720f7fe0902ea03be4b9530e3171e189ffca44376a575b30a2c",
+    "/scan_interlock.py": "c7544dee67cff0057d23a97a08afba63338a6fec4aecad78b06d7b1a7ae255f8",
+    "/stamped_scan_interlock.py": "141c855cd6d6d8289c5fee5f1e9816fd54bf40c615b40da4811738695c26b4e7"
+  },
+  "graph_initial": {
+    "publishers": [
+      "stamped_guard"
+    ],
+    "subscribers": [
+      "limo_base"
+    ]
+  },
+  "configured_mode_frame": "550e042101000000000000000001",
+  "emulated_status_frame": "550e021100010078000000000079",
+  "decoded_mode": 0,
+  "decoded_control": 1,
+  "graph_final": {
+    "publishers": [
+      "stamped_guard"
+    ],
+    "subscribers": [
+      "limo_base"
+    ]
+  },
+  "serial_before_shutdown": [
+    "550e042101000000000000000001",
+    "550e011100000000000000000000",
+    "550e011100000000000000000000",
+    "550e01110064ffce000000000031",
+    "550e011100000000000000000000",
+    "550e01110064ffce000000000031",
+    "550e011100000000000000000000",
+    "550e01110064ffce000000000031"
+  ],
+  "driver_exit": -6,
+  "extra_frames_read_during_shutdown": [
+    "550e011100000000000000000000"
+  ],
+  "shutdown_elapsed_ms": 415.048794,
+  "orderly_shutdown_passed": false
+}

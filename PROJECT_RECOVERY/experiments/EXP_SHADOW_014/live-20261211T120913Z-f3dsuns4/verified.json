@@ -1,0 +1,34 @@
+[
+  {
+    "directory": "live-20261211T120913Z-f3dsuns4",
+    "total_scans": 52,
+    "available_scans": 17,
+    "replay_gate": {
+      "decision": "stop",
+      "reason": "emergency_stop_or_unknown",
+      "evaluated_m_s": 0.0,
+      "evaluated_rad_s": 0.0
+    },
+    "camera_sequence": 0,
+    "camera_dequeue_age_ms": 264.124252,
+    "inference_ms": 26.4214,
+    "frame_age_at_decision_ms": 414.357162,
+    "scan_minus_frame_ms": 29.479423,
+    "scan_age_at_decision_ms": [
+      384.874747,
+      384.880731
+    ],
+    "time_limits_met": false,
+    "vetoes": [
+      "camera_observation_stale_or_future",
+      "scan_stale_or_future",
+      "target_unverified",
+      "drive_source_authority_unverified",
+      "emergency_stop_state_unknown",
+      "turn_sweep_unobserved"
+    ],
+    "output_pairs": 24,
+    "publications": 0,
+    "decision_sha256": "f7be8503213876e9f9777c57c04093fa84b34a54a4e9322db7fdeb61e8e97fe2"
+  }
+]

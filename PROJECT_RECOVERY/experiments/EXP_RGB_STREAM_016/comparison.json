@@ -1,0 +1,1351 @@
+{
+  "context": "stationary metadata only; 70 ms is the existing 014 selection threshold",
+  "profiles": [
+    {
+      "attempt": "live-20261211T121827Z-vga30-v8g_y8oz",
+      "profile": "vga30",
+      "multiple_fresh_soe_buffers": true,
+      "finite_age_frames": 148,
+      "age_le_70ms": 147,
+      "terminal_marker_and_age_le_70ms": 15,
+      "receive_hz": 29.901702102582913,
+      "median_age_ms": 32.068826,
+      "first_source_age_ms": 264.089893,
+      "second_receipt_from_streamon_return_ms": 300.344985,
+      "usb_alternates": [
+        0,
+        3
+      ],
+      "urb_counter_delta": 1320,
+      "buffers": [
+        {
+          "sequence": 0,
+          "age_ms": 264.089893,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 2,
+          "age_ms": 32.251028,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 3,
+          "age_ms": 36.267079,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 4,
+          "age_ms": 32.036779,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 5,
+          "age_ms": 32.239435,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 6,
+          "age_ms": 32.033943,
+          "kernel_error": false,
+          "terminal_jpeg_markers": true
+        },
+        {
+          "sequence": 7,
+          "age_ms": 32.24064,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 8,
+          "age_ms": 32.251059,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 9,
+          "age_ms": 32.06208,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 10,
+          "age_ms": 32.059402,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 11,
+          "age_ms": 32.053013,
+          "kernel_error": false,
+          "terminal_jpeg_markers": true
+        },
+        {
+          "sequence": 12,
+          "age_ms": 32.044679,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 13,
+          "age_ms": 32.07229,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 14,
+          "age_ms": 32.065525,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 15,
+          "age_ms": 32.233661,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 16,
+          "age_ms": 32.069362,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 17,
+          "age_ms": 36.041436,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 18,
+          "age_ms": 32.067047,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 19,
+          "age_ms": 32.250432,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 20,
+          "age_ms": 32.028188,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 21,
+          "age_ms": 32.055982,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 22,
+          "age_ms": 32.054817,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 23,
+          "age_ms": 32.040356,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 24,
+          "age_ms": 32.060454,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 25,
+          "age_ms": 32.25732,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 26,
+          "age_ms": 32.035515,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 27,
+          "age_ms": 32.057014,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 28,
+          "age_ms": 36.065849,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 29,
+          "age_ms": 32.101541,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 30,
+          "age_ms": 32.16653,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 31,
+          "age_ms": 35.957272,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 32,
+          "age_ms": 32.160598,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 33,
+          "age_ms": 32.054632,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 34,
+          "age_ms": 32.299576,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 35,
+          "age_ms": 32.034642,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 36,
+          "age_ms": 32.026814,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 37,
+          "age_ms": 32.021704,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 38,
+          "age_ms": 32.056667,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 39,
+          "age_ms": 32.244692,
+          "kernel_error": false,
+          "terminal_jpeg_markers": true
+        },
+        {
+          "sequence": 40,
+          "age_ms": 32.229886,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 41,
+          "age_ms": 32.153494,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 42,
+          "age_ms": 36.150963,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 43,
+          "age_ms": 32.051584,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 44,
+          "age_ms": 32.058827,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 45,
+          "age_ms": 32.245091,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 46,
+          "age_ms": 32.24615,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 47,
+          "age_ms": 32.057187,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 48,
+          "age_ms": 32.228836,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 49,
+          "age_ms": 32.093994,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 50,
+          "age_ms": 32.029236,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 51,
+          "age_ms": 32.243612,
+          "kernel_error": false,
+          "terminal_jpeg_markers": true
+        },
+        {
+          "sequence": 52,
+          "age_ms": 32.249319,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 53,
+          "age_ms": 32.056956,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 54,
+          "age_ms": 32.309798,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 55,
+          "age_ms": 32.003458,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 56,
+          "age_ms": 36.202913,
+          "kernel_error": false,
+          "terminal_jpeg_markers": true
+        },
+        {
+          "sequence": 57,
+          "age_ms": 31.939407,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 58,
+          "age_ms": 32.051786,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 59,
+          "age_ms": 32.073412,
+          "kernel_error": false,
+          "terminal_jpeg_markers": true
+        },
+        {
+          "sequence": 60,
+          "age_ms": 32.062191,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 61,
+          "age_ms": 32.073882,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 62,
+          "age_ms": 32.067308,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 63,
+          "age_ms": 32.071351,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 64,
+          "age_ms": 32.078323,
+          "kernel_error": false,
+          "terminal_jpeg_markers": true
+        },
+        {
+          "sequence": 65,
+          "age_ms": 32.068421,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 66,
+          "age_ms": 32.276494,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 67,
+          "age_ms": 36.079763,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 68,
+          "age_ms": 32.047524,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 69,
+          "age_ms": 32.057935,
+          "kernel_error": false,
+          "terminal_jpeg_markers": true
+        },
+        {
+          "sequence": 70,
+          "age_ms": 36.050962,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 71,
+          "age_ms": 32.048941,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 72,
+          "age_ms": 32.280599,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 73,
+          "age_ms": 32.078019,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 74,
+          "age_ms": 32.120128,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 75,
+          "age_ms": 32.094771,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 76,
+          "age_ms": 32.0611,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 77,
+          "age_ms": 32.094912,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 78,
+          "age_ms": 32.028185,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 79,
+          "age_ms": 32.07606,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 80,
+          "age_ms": 32.055479,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 81,
+          "age_ms": 36.046234,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 82,
+          "age_ms": 32.052485,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 83,
+          "age_ms": 32.059632,
+          "kernel_error": false,
+          "terminal_jpeg_markers": true
+        },
+        {
+          "sequence": 84,
+          "age_ms": 32.039594,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 85,
+          "age_ms": 32.077854,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 86,
+          "age_ms": 32.076361,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 87,
+          "age_ms": 32.062035,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 88,
+          "age_ms": 32.052182,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 89,
+          "age_ms": 32.161781,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 90,
+          "age_ms": 32.208425,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 91,
+          "age_ms": 32.067983,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 92,
+          "age_ms": 32.056298,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 93,
+          "age_ms": 32.078502,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 94,
+          "age_ms": 32.063256,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 95,
+          "age_ms": 36.056986,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 96,
+          "age_ms": 32.053077,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 97,
+          "age_ms": 32.063185,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 98,
+          "age_ms": 32.075075,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 99,
+          "age_ms": 32.072198,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 100,
+          "age_ms": 32.054281,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 101,
+          "age_ms": 32.05482,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 102,
+          "age_ms": 32.056103,
+          "kernel_error": false,
+          "terminal_jpeg_markers": true
+        },
+        {
+          "sequence": 103,
+          "age_ms": 32.063146,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 104,
+          "age_ms": 32.111551,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 105,
+          "age_ms": 32.04468,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 106,
+          "age_ms": 36.081236,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 107,
+          "age_ms": 32.261285,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 108,
+          "age_ms": 32.144396,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 109,
+          "age_ms": 32.106589,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 110,
+          "age_ms": 32.097417,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 111,
+          "age_ms": 32.239001,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 112,
+          "age_ms": 32.046221,
+          "kernel_error": false,
+          "terminal_jpeg_markers": true
+        },
+        {
+          "sequence": 113,
+          "age_ms": 32.079353,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 114,
+          "age_ms": 32.115117,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 115,
+          "age_ms": 32.057655,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 116,
+          "age_ms": 32.059897,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 117,
+          "age_ms": 32.103398,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 118,
+          "age_ms": 32.072184,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 119,
+          "age_ms": 32.092075,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 120,
+          "age_ms": 36.267252,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 121,
+          "age_ms": 32.084793,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 122,
+          "age_ms": 32.086925,
+          "kernel_error": false,
+          "terminal_jpeg_markers": true
+        },
+        {
+          "sequence": 123,
+          "age_ms": 32.054814,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 124,
+          "age_ms": 32.048297,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 125,
+          "age_ms": 32.074677,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 126,
+          "age_ms": 32.052071,
+          "kernel_error": false,
+          "terminal_jpeg_markers": true
+        },
+        {
+          "sequence": 127,
+          "age_ms": 32.079483,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 128,
+          "age_ms": 32.059494,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 129,
+          "age_ms": 32.065152,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 130,
+          "age_ms": 32.062276,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 131,
+          "age_ms": 32.069231,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 132,
+          "age_ms": 32.051442,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 133,
+          "age_ms": 32.070654,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 134,
+          "age_ms": 36.068825,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 135,
+          "age_ms": 32.071156,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 136,
+          "age_ms": 32.026183,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 137,
+          "age_ms": 32.055106,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 138,
+          "age_ms": 32.055189,
+          "kernel_error": false,
+          "terminal_jpeg_markers": true
+        },
+        {
+          "sequence": 139,
+          "age_ms": 32.055288,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 140,
+          "age_ms": 32.042891,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 141,
+          "age_ms": 32.04775,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 142,
+          "age_ms": 32.045313,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 143,
+          "age_ms": 32.060045,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 144,
+          "age_ms": 32.043432,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 145,
+          "age_ms": 36.080844,
+          "kernel_error": false,
+          "terminal_jpeg_markers": true
+        },
+        {
+          "sequence": 146,
+          "age_ms": 32.049807,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 147,
+          "age_ms": 32.021465,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 148,
+          "age_ms": 32.027996,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        }
+      ]
+    },
+    {
+      "attempt": "live-20261211T121856Z-vga15-mfs7o0j5",
+      "profile": "vga15",
+      "multiple_fresh_soe_buffers": true,
+      "finite_age_frames": 70,
+      "age_le_70ms": 69,
+      "terminal_marker_and_age_le_70ms": 13,
+      "receive_hz": 14.961174882780556,
+      "median_age_ms": 64.08725799999999,
+      "first_source_age_ms": 532.283786,
+      "second_receipt_from_streamon_return_ms": 600.113223,
+      "usb_alternates": [
+        0,
+        2
+      ],
+      "urb_counter_delta": 1320,
+      "buffers": [
+        {
+          "sequence": 0,
+          "age_ms": 532.283786,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 2,
+          "age_ms": 64.060368,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 3,
+          "age_ms": 64.031693,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 4,
+          "age_ms": 68.065018,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 5,
+          "age_ms": 64.072223,
+          "kernel_error": false,
+          "terminal_jpeg_markers": true
+        },
+        {
+          "sequence": 6,
+          "age_ms": 64.022636,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 7,
+          "age_ms": 64.044841,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 8,
+          "age_ms": 68.115552,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 9,
+          "age_ms": 64.056284,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 10,
+          "age_ms": 64.125706,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 11,
+          "age_ms": 68.020445,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 12,
+          "age_ms": 64.079011,
+          "kernel_error": false,
+          "terminal_jpeg_markers": true
+        },
+        {
+          "sequence": 13,
+          "age_ms": 64.02624,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 14,
+          "age_ms": 64.226315,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 15,
+          "age_ms": 68.303914,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 16,
+          "age_ms": 64.218398,
+          "kernel_error": false,
+          "terminal_jpeg_markers": true
+        },
+        {
+          "sequence": 17,
+          "age_ms": 64.241202,
+          "kernel_error": false,
+          "terminal_jpeg_markers": true
+        },
+        {
+          "sequence": 18,
+          "age_ms": 64.082682,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 19,
+          "age_ms": 64.242045,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 20,
+          "age_ms": 64.261876,
+          "kernel_error": false,
+          "terminal_jpeg_markers": true
+        },
+        {
+          "sequence": 21,
+          "age_ms": 64.048739,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 22,
+          "age_ms": 68.235013,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 23,
+          "age_ms": 64.295964,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 24,
+          "age_ms": 64.041258,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 25,
+          "age_ms": 64.263431,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 26,
+          "age_ms": 64.070183,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 27,
+          "age_ms": 64.069243,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 28,
+          "age_ms": 64.237118,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 29,
+          "age_ms": 68.088318,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 30,
+          "age_ms": 64.043003,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 31,
+          "age_ms": 64.066793,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 32,
+          "age_ms": 64.096423,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 33,
+          "age_ms": 68.036603,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 34,
+          "age_ms": 64.079161,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 35,
+          "age_ms": 64.074063,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 36,
+          "age_ms": 68.02574,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 37,
+          "age_ms": 64.063058,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 38,
+          "age_ms": 64.030423,
+          "kernel_error": false,
+          "terminal_jpeg_markers": true
+        },
+        {
+          "sequence": 39,
+          "age_ms": 64.132352,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 40,
+          "age_ms": 67.966083,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 41,
+          "age_ms": 64.078393,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 42,
+          "age_ms": 64.041294,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 43,
+          "age_ms": 68.054075,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 44,
+          "age_ms": 64.063753,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 45,
+          "age_ms": 64.079912,
+          "kernel_error": false,
+          "terminal_jpeg_markers": true
+        },
+        {
+          "sequence": 46,
+          "age_ms": 64.251971,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 47,
+          "age_ms": 67.854666,
+          "kernel_error": false,
+          "terminal_jpeg_markers": true
+        },
+        {
+          "sequence": 48,
+          "age_ms": 64.066513,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 49,
+          "age_ms": 64.063039,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 50,
+          "age_ms": 64.087285,
+          "kernel_error": false,
+          "terminal_jpeg_markers": true
+        },
+        {
+          "sequence": 51,
+          "age_ms": 64.055698,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 52,
+          "age_ms": 64.032704,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 53,
+          "age_ms": 64.087231,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 54,
+          "age_ms": 68.0269,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 55,
+          "age_ms": 64.060826,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 56,
+          "age_ms": 64.075745,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 57,
+          "age_ms": 64.039829,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 58,
+          "age_ms": 68.090356,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 59,
+          "age_ms": 64.192902,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 60,
+          "age_ms": 64.064816,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 61,
+          "age_ms": 68.048757,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 62,
+          "age_ms": 64.130677,
+          "kernel_error": false,
+          "terminal_jpeg_markers": true
+        },
+        {
+          "sequence": 63,
+          "age_ms": 64.292841,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 64,
+          "age_ms": 64.044288,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 65,
+          "age_ms": 68.06191,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 66,
+          "age_ms": 64.274915,
+          "kernel_error": false,
+          "terminal_jpeg_markers": true
+        },
+        {
+          "sequence": 67,
+          "age_ms": 64.034691,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 68,
+          "age_ms": 68.071433,
+          "kernel_error": false,
+          "terminal_jpeg_markers": true
+        },
+        {
+          "sequence": 69,
+          "age_ms": 64.16385,
+          "kernel_error": false,
+          "terminal_jpeg_markers": false
+        },
+        {
+          "sequence": 70,
+          "age_ms": 64.075053,
+          "kernel_error": false,
+          "terminal_jpeg_markers": true
+        }
+      ]
+    }
+  ]
+}

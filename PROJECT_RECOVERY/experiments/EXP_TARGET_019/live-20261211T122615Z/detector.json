@@ -1,0 +1,48 @@
+{
+  "event": "chair_detections",
+  "mode": "capture-approved",
+  "model_sha256": "43449de95b7c7ccf81203966c61f482c57e9c3e40982603af84bd728e08be5bc",
+  "provider": [
+    "CPUExecutionProvider"
+  ],
+  "onnxruntime": "1.16.3",
+  "opencv": "4.8.1",
+  "input_rgb_sha256": "5b514a0adda1c37643b11d39bba91e9d2a3925d72114854f08e5437ab07f1ca5",
+  "output": {
+    "model_rows": 2100,
+    "pre_nms_rows_at_020": 1,
+    "nms_iou": 0.5,
+    "boxes_at_or_above_020": [
+      {
+        "row": 1759,
+        "score": 0.290632963180542,
+        "xyxy_px": [
+          574.0393676757812,
+          104.08279418945312,
+          639.3705444335938,
+          255.7657470703125
+        ],
+        "horizontal_third": "right"
+      }
+    ],
+    "counts": {
+      "0.20": 1,
+      "0.35": 0,
+      "0.50": 0,
+      "0.65": 0,
+      "0.80": 0
+    },
+    "primary_threshold": 0.5,
+    "class_id": 56,
+    "class_name": "chair"
+  },
+  "rgb_read_complete_monotonic_ns": 13092299388337,
+  "started_monotonic_ns": 13092300609881,
+  "finished_monotonic_ns": 13092382124999,
+  "timing_ms": {
+    "preprocess": 5.11233,
+    "inference": 66.579582,
+    "decode_nms": 9.823206,
+    "component_total": 81.515118
+  }
+}

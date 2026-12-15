@@ -1,0 +1,7 @@
+..................Detector Model ready after session deadline
+..Model ready. Starting 10-second stationary test.
+...............................
+----------------------------------------------------------------------
+Ran 51 tests in 0.802s
+
+OK

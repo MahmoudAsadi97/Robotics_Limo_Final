@@ -1,0 +1,76 @@
+[INFO] [1796989580.174347062] [collision_monitor]: 
+	collision_monitor lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796989580.346261126] [collision_monitor]: Configuring
+[INFO] [1796989580.353805495] [collision_monitor]: [scan]: Creating Scan
+[INFO] [1796989580.357099118] [collision_monitor]: [depth_low]: Creating PointCloud
+[INFO] [1796989580.358505665] [collision_monitor]: [stop_zone]: Creating Polygon
+[INFO] [1796989580.358565283] [collision_monitor]: [stop_zone]: Creating VelocityPolygon
+[INFO] [1796989580.360733073] [collision_monitor]: [slowdown_zone]: Creating Polygon
+[INFO] [1796989580.360788019] [collision_monitor]: [slowdown_zone]: Creating VelocityPolygon
+[INFO] [1796989580.361954494] [collision_monitor]: [low_stop_zone]: Creating Polygon
+[INFO] [1796989580.362000383] [collision_monitor]: [low_stop_zone]: Creating VelocityPolygon
+[INFO] [1796989580.383641935] [collision_monitor]: Activating
+[INFO] [1796989580.383883544] [collision_monitor]: Creating bond (collision_monitor) to lifecycle manager.
+[INFO] [1796989589.712967890] [collision_monitor]: Robot to slowdown for 40.000000 percents due to slowdown_zone polygon
+[INFO] [1796989591.017491722] [collision_monitor]: Robot to stop due to stop_zone polygon
+[INFO] [1796989592.322945247] [collision_monitor]: Robot to continue normal operation
+[WARN] [1796989596.945452316] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 2.000766 seconds. Ignoring the source.
+[WARN] [1796989596.945611842] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[WARN] [1796989596.999181747] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 2.054493 seconds. Ignoring the source.
+[WARN] [1796989597.048615630] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 2.050427 seconds. Ignoring the source.
+[WARN] [1796989597.098523387] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 2.048599 seconds. Ignoring the source.
+[WARN] [1796989597.148446472] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 2.098523 seconds. Ignoring the source.
+[WARN] [1796989597.198292018] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 2.042517 seconds. Ignoring the source.
+[WARN] [1796989597.248406790] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 2.092635 seconds. Ignoring the source.
+[WARN] [1796989597.298320338] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 2.042090 seconds. Ignoring the source.
+[WARN] [1796989597.348397893] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 2.092167 seconds. Ignoring the source.
+[WARN] [1796989597.398623613] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 2.043070 seconds. Ignoring the source.
+[WARN] [1796989597.448475943] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 2.092922 seconds. Ignoring the source.
+[WARN] [1796989597.498283632] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 2.042597 seconds. Ignoring the source.
+[WARN] [1796989597.548325153] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 2.092639 seconds. Ignoring the source.
+[WARN] [1796989597.598276431] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 2.047470 seconds. Ignoring the source.
+[WARN] [1796989597.648442725] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 2.097636 seconds. Ignoring the source.
+[WARN] [1796989597.698512087] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 2.047863 seconds. Ignoring the source.
+[WARN] [1796989597.748517703] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 2.097869 seconds. Ignoring the source.
+[WARN] [1796989597.798526615] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 2.047691 seconds. Ignoring the source.
+[WARN] [1796989597.848436804] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 2.097603 seconds. Ignoring the source.
+[WARN] [1796989597.899045130] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 2.049244 seconds. Ignoring the source.
+[INFO] [1796989597.953340693] [collision_monitor]: Robot to continue normal operation
+[WARN] [1796989600.914491002] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 1.047268 seconds. Ignoring the source.
+[WARN] [1796989600.914648000] [collision_monitor]: Robot to stop due to invalid source. Either due to data not published yet, or to lack of new data received within the sensor timeout, or if impossible to transform data to base frame
+[WARN] [1796989600.964597325] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 1.097374 seconds. Ignoring the source.
+[WARN] [1796989601.014759938] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 1.147537 seconds. Ignoring the source.
+[WARN] [1796989601.064619789] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 1.197396 seconds. Ignoring the source.
+[WARN] [1796989601.115023050] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 1.247799 seconds. Ignoring the source.
+[WARN] [1796989601.164785073] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 1.297561 seconds. Ignoring the source.
+[WARN] [1796989601.214466901] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 1.347243 seconds. Ignoring the source.
+[WARN] [1796989601.264964598] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 1.397741 seconds. Ignoring the source.
+[WARN] [1796989601.314757534] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 1.447529 seconds. Ignoring the source.
+[WARN] [1796989601.365081592] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 1.497853 seconds. Ignoring the source.
+[WARN] [1796989601.414662200] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 1.547434 seconds. Ignoring the source.
+[WARN] [1796989601.465183611] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 1.597954 seconds. Ignoring the source.
+[WARN] [1796989601.514698808] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 1.647474 seconds. Ignoring the source.
+[WARN] [1796989601.564793451] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 1.697570 seconds. Ignoring the source.
+[WARN] [1796989601.614584946] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 1.747360 seconds. Ignoring the source.
+[WARN] [1796989601.664515423] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 1.797291 seconds. Ignoring the source.
+[WARN] [1796989601.714841242] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 1.847616 seconds. Ignoring the source.
+[WARN] [1796989601.765090770] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 1.897866 seconds. Ignoring the source.
+[WARN] [1796989601.814658226] [collision_monitor]: [scan]: Latest source and current collision monitor node timestamps differ on 1.947434 seconds. Ignoring the source.
+[INFO] [1796989601.869983138] [collision_monitor]: Robot to continue normal operation
+[INFO] [1796989604.154029267] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [1796989604.154361919] [collision_monitor]: Running Nav2 LifecycleNode rcl preshutdown (collision_monitor)
+[INFO] [1796989604.154561030] [collision_monitor]: Deactivating
+[INFO] [1796989604.154632425] [collision_monitor]: Destroying bond (collision_monitor) to lifecycle manager.
+[INFO] [1796989604.164937341] [collision_monitor]: Cleaning up
+[INFO] [1796989604.165027040] [collision_monitor]: [stop_zone]: Destroying VelocityPolygon
+[INFO] [1796989604.165072418] [collision_monitor]: [stop_zone]: Destroying Polygon
+[INFO] [1796989604.165146789] [collision_monitor]: [slowdown_zone]: Destroying VelocityPolygon
+[INFO] [1796989604.165186630] [collision_monitor]: [slowdown_zone]: Destroying Polygon
+[INFO] [1796989604.165217255] [collision_monitor]: [low_stop_zone]: Destroying VelocityPolygon
+[INFO] [1796989604.165240520] [collision_monitor]: [low_stop_zone]: Destroying Polygon
+[INFO] [1796989604.165268777] [collision_monitor]: [scan]: Destroying Scan
+[INFO] [1796989604.165309770] [collision_monitor]: [depth_low]: Destroying PointCloud
+[INFO] [1796989604.167692641] [collision_monitor]: Destroying bond (collision_monitor) to lifecycle manager.
+[INFO] [1796989604.175655264] [collision_monitor]: Destroying

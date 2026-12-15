@@ -1,0 +1,60 @@
+{
+  "acquisition": {
+    "source": "local_reference_image"
+  },
+  "detector": {
+    "rgb_sha256": "4817a8a10f9917f8b62bb73573badd473f0161ed6d68502c69455c59259128b6",
+    "engine_sha256": "e5df2135db5ec32f8ed804d9a5f8ee9e287bc94c5bca5edfb71ed945f88b9eac",
+    "hf_revision": "cbc355fb364588351c5d51c7f74465e8e7ec6f72",
+    "queries": [
+      "a black box",
+      "a black rectangular carrying case",
+      "a chair",
+      "a computer monitor"
+    ],
+    "detections": [
+      {
+        "query": "a black box",
+        "score": 0.1888306587934494,
+        "box": [
+          136.71875,
+          336.796875,
+          220.46875,
+          416.015625
+        ],
+        "dark_fraction": 0.56125
+      },
+      {
+        "query": "a black rectangular carrying case",
+        "score": 0.06606131047010422,
+        "box": [
+          138.671875,
+          338.4375,
+          211.40625,
+          414.84375
+        ],
+        "dark_fraction": 0.5601617795753286
+      }
+    ],
+    "candidates": [
+      {
+        "query": "a black box",
+        "score": 0.1888306587934494,
+        "box": [
+          136.71875,
+          336.796875,
+          220.46875,
+          416.015625
+        ],
+        "dark_fraction": 0.56125
+      }
+    ],
+    "status": "single_candidate"
+  },
+  "box_identity": {
+    "id": 26,
+    "status": "missing",
+    "seen_ids": []
+  },
+  "command_publications": 0
+}

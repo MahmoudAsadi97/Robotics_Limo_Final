@@ -1,0 +1,13 @@
+{"isolation": "verified", "mode": "fixture", "scanner": null, "effective_uid": 1001, "local_deadline_s": 30}
+[INFO] [1796988102.811083654] [stationary_scan_008.ydlidar_ros2_driver_node]: [YDLIDAR INFO] Current ROS Driver Version: 1.0.1
+
+[2026-12-11 11:21:42][info] SDK initializing
+[2026-12-11 11:21:42][info] SDK has been initialized
+[2026-12-11 11:21:42][info] SDK Version: 1.2.20
+[0;31m[2026-12-11 11:21:42][error] Error, cannot bind to the specified [serial port:/dev/ydlidar] and [baudrate:230400]
+[0m[0;31m[2026-12-11 11:21:42][error] Error initializing in check connection.
+[0m[ERROR] [1796988102.812127210] [stationary_scan_008.ydlidar_ros2_driver_node]: Unknown error
+
+[INFO] [1796988102.824790848] [stationary_scan_008.ydlidar_ros2_driver_node]: [YDLIDAR INFO] Now YDLIDAR is stopping .......
+[INFO] [1796988102.855565033] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+

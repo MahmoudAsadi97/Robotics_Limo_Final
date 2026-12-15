@@ -1,0 +1,19 @@
+{
+  "graph_contract": "matched",
+  "scope": {
+    "hostname": "simulated-limo",
+    "domain_id_env": "16",
+    "middleware": "rmw_fastrtps_cpp",
+    "localhost_only_env": null,
+    "discovery_server_configured": true
+  },
+  "issues": [],
+  "physical_authorization": false,
+  "unverified": [
+    "discovery completeness and node identity",
+    "arbitration, lock and zero-only writer behavior",
+    "fresh LiDAR, transform and active collision monitor",
+    "base/controller timeout after guard, process or link loss",
+    "propulsion isolation, physical stop and braking"
+  ]
+}

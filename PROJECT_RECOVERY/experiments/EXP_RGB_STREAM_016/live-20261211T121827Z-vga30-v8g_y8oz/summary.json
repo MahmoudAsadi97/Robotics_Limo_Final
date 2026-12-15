@@ -1,0 +1,49 @@
+{
+  "buffers": 148,
+  "monotonic_soe": 148,
+  "valid_mjpeg_marker_count": 15,
+  "sequence_first": 0,
+  "sequence_last": 148,
+  "sequence_gaps": 1,
+  "receive_hz": 29.901702102582913,
+  "source_age_ms": {
+    "min": 31.939407,
+    "median": 32.068826,
+    "max": 264.089893
+  },
+  "fresh_soe_candidates_within_200ms": 15,
+  "source_age_below_250ms": 147,
+  "profile": "vga30",
+  "wrapper_exit": 0,
+  "elapsed_s": 6.22226725299879,
+  "profile_event": {
+    "event": "profile",
+    "requested": [
+      640,
+      480,
+      30
+    ],
+    "width": 640,
+    "height": 480,
+    "fourcc_u32": 1196444237,
+    "interval": [
+      1,
+      30
+    ],
+    "sizeimage": 614989
+  },
+  "cleanup": {
+    "event": "closed",
+    "ok": true,
+    "reason": "window_complete",
+    "buffers_read": 148,
+    "end_monotonic_ns": 12616970794522
+  },
+  "visible_device_release": true,
+  "alternate_settings": [
+    0,
+    3
+  ],
+  "urb_first": 3742,
+  "urb_last": 5062
+}

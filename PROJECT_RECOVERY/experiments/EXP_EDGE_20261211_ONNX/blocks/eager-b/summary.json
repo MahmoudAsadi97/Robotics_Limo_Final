@@ -1,0 +1,21 @@
+{
+  "runtime": "torch",
+  "model_sha256": "654fa4f4c26f01f1c99451c1d1ed3ef9f2a470f065cf1c3681b73673963f8a48",
+  "model_bytes": 453508920,
+  "scope": "device-resident RGB and cached FP32 instruction embedding to GPU actions",
+  "reference_sha256": "95875a7011f8b7718bcc2d5407767b9025009a133285f522eedd67fa44c23ac6",
+  "cases": 8,
+  "max_linear_error_m_s": 8.442997932434082e-05,
+  "max_angular_error_rad_s": 0.00010859966278076172,
+  "matches_fp32": 8,
+  "bearing_matches": 4,
+  "runs": 80,
+  "warmup": 16,
+  "latency_mean_ms": 29.7814869625,
+  "latency_median_ms": 29.715336,
+  "latency_p90_ms": 30.553212,
+  "latency_p95_ms": 30.7364795,
+  "latency_p99_ms": 31.577469309999994,
+  "latency_std_ms": 0.6188280225229472,
+  "hz": 33.57790701515916
+}

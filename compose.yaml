@@ -1,0 +1,231 @@
+# limo.sh validates hardware before launching each service. No base device is exposed.
+x-service: &service
+  init: true
+  profiles: ["managed"]
+  restart: "no"
+  runtime: runc
+  pull_policy: never
+  read_only: true
+  user: "${LIMO_USER:?use limo.sh}"
+  network_mode: host
+  ipc: private
+  cap_drop: [ALL]
+  security_opt: ["no-new-privileges"]
+  tmpfs: ["/tmp:rw,noexec,nosuid,nodev,size=96m"]
+  logging: {driver: none}
+  cpus: 2
+  pids_limit: 128
+  entrypoint: ["/usr/bin/timeout"]
+  environment: &ros
+    HOME: /tmp
+    ROS_LOG_DIR: /tmp/roslog
+    ROS_DOMAIN_ID: "94"
+    ROS_LOCALHOST_ONLY: "1"
+    FASTDDS_BUILTIN_TRANSPORTS: UDPv4
+    PYTHONDONTWRITEBYTECODE: "1"
+services:
+  relay:
+    <<: *service
+    image: ros2-jazzy-limo:20260929
+    mem_limit: 500m
+    environment:
+      <<: *ros
+      RMW_IMPLEMENTATION: rmw_cyclonedds_cpp
+      LIMO_EXPORT_MODE: hallway
+    volumes:
+      - "${LIMO_RELAY:-/nonexistent}:/io:ro"
+      - ./testing/integration/course_export.py:/export.py:ro
+      - ./testing/integration/sensor_tf.py:/sensor_tf.py:ro
+      - ./testing/integration/mounts:/mounts:ro
+      - ./testing/integration/course_telemetry.py:/course_telemetry.py:ro
+  camera:
+    working_dir: /tmp
+    <<: *service
+    image: ros2-jazzy-limo:20260929
+    mem_limit: 1g
+    pids_limit: 170
+    stop_signal: SIGINT
+    group_add: ["${LIMO_VIDEO_GID:-0}"]
+    devices:
+      - "${LIMO_RGB:-/nonexistent}:${LIMO_RGB:-/nonexistent}:rw"
+      - "${LIMO_DEPTH:-/nonexistent2}:${LIMO_DEPTH:-/nonexistent2}:rw"
+      - /dev/video0:/dev/video0:rw
+      - /dev/video1:/dev/video1:rw
+  lidar:
+    <<: *service
+    image: limo-lab:jazzy-cam
+    mem_limit: 700m
+    group_add: ["${LIMO_SCAN_GID:-0}"]
+    devices: ["${LIMO_SCANNER:-/nonexistent}:/dev/ydlidar:rw"]
+    volumes: ["${LIMO_SCAN_CONFIG:-/nonexistent}:/scan.yaml:ro"]
+  vision:
+    <<: *service
+    image: dustynv/nanoowl:r35.4.1
+    network_mode: none
+    runtime: nvidia
+    hostname: lelan-report-only
+    stdin_open: true
+    mem_limit: 3900m
+    memswap_limit: 3900m
+    group_add: ["${LIMO_GPU_GID:-0}"]
+    environment:
+      HOME: /tmp
+      TRANSFORMERS_CACHE: /cache
+      HF_HUB_OFFLINE: "1"
+      PYTHONPATH: /opt/nanoowl
+      TRANSFORMERS_OFFLINE: "1"
+      CUDA_CACHE_DISABLE: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+    volumes:
+      - "${LIMO_ASSETS:-/nonexistent}/hf-cache:/cache:ro"
+      - "${LIMO_ASSETS:-/nonexistent}/owl_image_encoder_patch32.engine:/engine.plan:ro"
+      - ./PROJECT_RECOVERY/experiments/EXP_VLA_006/compute.py:/worker/compute.py:ro
+      - ./testing/integration/scene_probe.py:/worker/scene_probe.py:ro
+  touch-stop: &touch
+    <<: *service
+    image: limo-lab:jazzy-cam
+    mem_limit: 320m
+    environment:
+      <<: *ros
+      ROS_DOMAIN_ID: "93"
+    group_add: ["${LIMO_TOUCH_GID:-0}"]
+    devices: ["${LIMO_TOUCH:-/nonexistent}:/dev/limo-touch:r"]
+    volumes:
+      - ./testing/integration/touch_stop.py:/touch_stop.py:ro
+  touch-check:
+    <<: *touch
+    network_mode: none
+    environment:
+      <<: *ros
+      ROS_DOMAIN_ID: "95"
+  safety-link:
+    <<: *service
+    image: limo-lab:jazzy-cam
+    network_mode: none
+    cpus: 4
+    mem_limit: 1900m
+    pids_limit: 360
+    group_add: ["${LIMO_TOUCH_GID:-0}"]
+    devices: ["${LIMO_TOUCH:-/nonexistent}:/dev/limo-touch:r"]
+    environment:
+      HOME: /tmp
+      ROS_LOG_DIR: /tmp/roslog
+      ROS_DOMAIN_ID: "95"
+      ROS_AUTOMATIC_DISCOVERY_RANGE: LOCALHOST
+      LIMO_STOP_SOURCE: limo_touch_stop
+      FASTDDS_BUILTIN_TRANSPORTS: UDPv4
+      PYTHONDONTWRITEBYTECODE: "1"
+      OPENBLAS_NUM_THREADS: "1"
+    volumes:
+      - "${LIMO_STACK:-/nonexistent}:/course:ro"
+      - ./testing/integration:/project/testing/integration:ro
+      - ./testing/replay:/project/testing/replay:ro
+      - ./PROJECT_RECOVERY/config/safety.example.json:/project/PROJECT_RECOVERY/config/safety.example.json:ro
+      - "${LIMO_LINK:-/nonexistent}:/supervisor:ro"
+    command:
+      - -s
+      - INT
+      - -k
+      - "4"
+      - "55"
+      - /bin/bash
+      - -ec
+      - >-
+        source /opt/ros/jazzy/setup.bash;
+        source /opt/limo_ws/install/local_setup.bash;
+        source /course/install/local_setup.bash;
+        exec python3 -Bu /project/testing/integration/link_runtime.py
+  route-link:
+    <<: *service
+    image: limo-lab:jazzy-cam
+    network_mode: none
+    cpus: 4
+    mem_limit: 2300m
+    pids_limit: 360
+    environment:
+      HOME: /tmp
+      ROS_LOG_DIR: /tmp/roslog
+      ROS_DOMAIN_ID: "95"
+      ROS_AUTOMATIC_DISCOVERY_RANGE: LOCALHOST
+      FASTDDS_BUILTIN_TRANSPORTS: UDPv4
+      PYTHONDONTWRITEBYTECODE: "1"
+      OPENBLAS_NUM_THREADS: "1"
+    volumes:
+      - "${LIMO_STACK:-/nonexistent}:/course:ro"
+      - ./testing/integration:/project/testing/integration:ro
+      - ./testing/replay:/project/testing/replay:ro
+      - ./PROJECT_RECOVERY/config/safety.example.json:/project/PROJECT_RECOVERY/config/safety.example.json:ro
+      - "${LIMO_LINK:-/nonexistent}:/supervisor:ro"
+    command:
+      - -s
+      - INT
+      - -k
+      - "4"
+      - "55"
+      - /bin/bash
+      - -ec
+      - >-
+        source /opt/ros/jazzy/setup.bash;
+        source /opt/limo_ws/install/local_setup.bash;
+        source /course/install/local_setup.bash;
+        exec python3 -Bu /project/testing/integration/route_runtime.py
+  safety-test:
+    <<: *service
+    image: limo-lab:jazzy-cam
+    network_mode: none
+    cpus: 3
+    mem_limit: 2g
+    pids_limit: 300
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,nodev,size=96m
+      - "/dev/fixture:rw,noexec,nosuid,nodev,size=64k,uid=${LIMO_UID:-0},gid=${LIMO_GID:-0},mode=0700"
+    environment:
+      BENCH_MODE: safety
+      HOME: /tmp
+      ROS_LOG_DIR: /tmp/roslog
+      ROS_DOMAIN_ID: "96"
+      ROS_AUTOMATIC_DISCOVERY_RANGE: LOCALHOST
+      PYTHONDONTWRITEBYTECODE: "1"
+    volumes:
+      - "${LIMO_STACK:-/nonexistent}/install:/course/install:ro"
+      - "${LIMO_STACK:-/nonexistent}/guard.yaml:/guard.yaml:ro"
+      - ./testing/integration/chassis_check.py:/check.py:ro
+      - ./testing/integration/chassis_nodes.py:/chassis_nodes.py:ro
+      - ./testing/integration/safety_check.py:/safety_check.py:ro
+    command: ["-k","3","60","/bin/bash","-ec","source /opt/ros/jazzy/setup.bash; source /opt/limo_ws/install/local_setup.bash; source /course/install/local_setup.bash; exec python3 -u /check.py"]
+  rehearsal:
+    <<: *service
+    image: limo-lab:jazzy-cam
+    network_mode: none
+    mem_limit: 1g
+    pids_limit: 160
+    environment:
+      <<: *ros
+      ROS_DOMAIN_ID: "97"
+    volumes:
+      - ./testing/integration:/project/testing/integration:ro
+      - ./testing/replay:/project/testing/replay:ro
+      - ./PROJECT_RECOVERY/config/safety.example.json:/project/PROJECT_RECOVERY/config/safety.example.json:ro
+  navigation-test:
+    <<: *service
+    image: limo-lab:jazzy-cam
+    network_mode: none
+    cpus: 4
+    mem_limit: 2800m
+    pids_limit: 550
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,nodev,size=160m
+      - "/dev/fixture:rw,noexec,nosuid,nodev,size=64k,uid=${LIMO_UID:-0},gid=${LIMO_GID:-0},mode=0700"
+    environment:
+      HOME: /tmp
+      ROS_LOG_DIR: /tmp/roslog
+      ROS_DOMAIN_ID: "98"
+      ROS_AUTOMATIC_DISCOVERY_RANGE: LOCALHOST
+      PYTHONDONTWRITEBYTECODE: "1"
+      OPENBLAS_NUM_THREADS: "1"
+    volumes:
+      - "${LIMO_STACK:-/nonexistent}:/course:ro"
+      - ./testing/integration:/project/testing/integration:ro
+      - ./testing/replay:/project/testing/replay:ro
+      - ./PROJECT_RECOVERY/config/safety.example.json:/project/PROJECT_RECOVERY/config/safety.example.json:ro
+      - "${LIMO_BENCH:-/nonexistent}:/supervisor:ro"

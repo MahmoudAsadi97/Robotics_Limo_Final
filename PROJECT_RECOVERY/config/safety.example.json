@@ -1,0 +1,12 @@
+{
+  "expected_scan_frame": "laser_link",
+  "speed_cap_m_s": 0.10,
+  "turn_cap_rad_s": 0.30,
+  "stop_range_m": 0.40,
+  "slow_range_m": 0.60,
+  "slow_ratio": 0.40,
+  "front_half_angle_deg": 30.0,
+  "max_unobserved_gap_deg": 5.0,
+  "max_age_s": 0.25,
+  "max_rgb_scan_skew_s": 0.05
+}

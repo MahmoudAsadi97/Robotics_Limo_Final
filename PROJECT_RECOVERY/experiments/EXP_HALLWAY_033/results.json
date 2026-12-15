@@ -1,0 +1,58 @@
+{
+  "revision": "934d5b6c8355373e58b5cf9bdec5be809cc59568",
+  "host": "limo003520",
+  "started": 1797244223.8193545,
+  "model": {
+    "ready": true,
+    "engine": "b88716868d4f844a212f624918411236cbceb55ad6af5ff882ff468c0bce9bc6",
+    "revision": "cbc355fb364588351c5d51c7f74465e8e7ec6f72"
+  },
+  "window_seconds": [
+    150,
+    210
+  ],
+  "anchor_xyxy": [
+    255.625,
+    199.5703125,
+    312.1875,
+    243.046875
+  ],
+  "minimum_iou": 0.5,
+  "samples": 448,
+  "first_ns": 1797244373911312896,
+  "last_ns": 1797244433696485120,
+  "window_sha256": "e78b95ace7427636bf507c4081967e9471efd75ae27333c54cd19414bc2531a3",
+  "median_score": 0.3361,
+  "median_round_trip_ms": 79.0,
+  "p95_round_trip_ms": 82,
+  "thresholds": [
+    {
+      "cut": 0.1,
+      "same_region": 448,
+      "elsewhere": 443
+    },
+    {
+      "cut": 0.25,
+      "same_region": 413,
+      "elsewhere": 7
+    },
+    {
+      "cut": 0.3,
+      "same_region": 326,
+      "elsewhere": 0
+    },
+    {
+      "cut": 0.31,
+      "same_region": 291,
+      "elsewhere": 0
+    },
+    {
+      "cut": 0.35,
+      "same_region": 188,
+      "elsewhere": 0
+    }
+  ],
+  "screenshot_matches": [
+    "1797244405339750912"
+  ]
+}

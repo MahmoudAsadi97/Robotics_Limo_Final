@@ -1,0 +1,51 @@
+{
+  "experiment": "EXP_GUI_013",
+  "passed": true,
+  "checks": {
+    "approval": true,
+    "rehearsal": true,
+    "host": true,
+    "workspace": true,
+    "image": true,
+    "disk": true,
+    "camera": true,
+    "owners": true,
+    "controllers": true
+  },
+  "host": "limo003367",
+  "git_head": "2c283be2e0b202f9082fa290ce66c932dfc38791",
+  "branch": "Mahmoud_Dev",
+  "origin": "https://github.com/mahmoud-oscar-tofa/limo_nav.git",
+  "image": "sha256:75078d6ed68c0018eae1059954509fb9ee7721e0c8497e16b244a1c5d7f69401",
+  "camera": {
+    "identity_ok": true,
+    "visible_owners_clear": true,
+    "usb_vid_pid": [
+      "2bc5",
+      "0557"
+    ],
+    "camera_name": "Dabai DC1: Dabai DC1",
+    "camera_index": "0",
+    "usb_port": "1-3.2",
+    "targets": [
+      "/dev/video0",
+      "/dev/video1",
+      "/dev/bus/usb/001/005",
+      "/dev/ttyTHS0"
+    ],
+    "owner_pids": "",
+    "owner_diagnostics": "",
+    "fuser_exit": 1,
+    "conflicting_containers": []
+  },
+  "matching_processes": [],
+  "active_services": "",
+  "free_bytes": 18936721408,
+  "rehearsal": {
+    "verification_sha256": "bedc4262197f746b105b0c87c1cc2931ad284352ed5ba3fd88242ec968260883",
+    "receipt_sha256": "efe618dda1171cf79633b4706e667af518840286f91b699edaddca72e5c75c5a",
+    "camera_fixture_sha256": "f990e5213f539eea6e196b906e0c9aeed524a982a91c30d7132d2af7e2ac0070"
+  },
+  "approval_sha256": "ba4d435b7689826a6a92096810ab2e3c19169be00d09c019fe8af3a8300a80a3",
+  "checked_utc": "2026-12-11T12:01:22.013153+00:00"
+}

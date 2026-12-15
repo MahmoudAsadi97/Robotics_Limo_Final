@@ -1,0 +1,22 @@
+{"stage": "verify_isolation", "monotonic_ns": 1797840739248}
+{"stage": "build_native_probe", "monotonic_ns": 1797857699614}
+{"stage": "native_probe", "monotonic_ns": 1798241376900}
+{"stage":"open_nonblocking","monotonic_ns":1798245826148}
+{"stage":"query_capabilities","monotonic_ns":1798312962921}
+{"stage":"set_format","monotonic_ns":1798313003754}
+{"stage":"set_rate","monotonic_ns":1798318940586}
+{"stage":"request_buffers","monotonic_ns":1798324441792}
+{"stage":"query_buffer","monotonic_ns":1798325051437}
+{"stage":"queue_buffer","monotonic_ns":1798325164976}
+{"stage":"query_buffer","monotonic_ns":1798325188080}
+{"stage":"queue_buffer","monotonic_ns":1798325246193}
+{"stage":"query_buffer","monotonic_ns":1798325260434}
+{"stage":"queue_buffer","monotonic_ns":1798325314291}
+{"stage":"stream_on","monotonic_ns":1798325325747}
+{"stage":"poll_frame_max_4000ms","monotonic_ns":1798508676414}
+{"stage":"dequeue_one_frame","monotonic_ns":1798776914381}
+{"stage":"decode_mjpeg","monotonic_ns":1798781131624}
+{"stage":"frame_digest_completed","monotonic_ns":1798789543005}
+{"stage":"stream_off","monotonic_ns":1798789575550}
+{"stage":"closed","monotonic_ns":1798887146130}
+{"experiment":"EXP_VLA_006","mode":"capture-approved","width":640,"height":480,"fourcc":"MJPG","rgb_encoding":"RGB8","rgb_bytes":921600,"jpeg_bytes":25064,"receipt_unix_ns":1797242719611687821,"jpeg_sha256":"7ac59bd7e8ee921362e641d1c0d9cdb94e68fad1e364c86958b9e2788870f584","rgb8_sha256":"774ab511566476e0754de7100b9a191636081a11b4e175d498593464aa1db869"}

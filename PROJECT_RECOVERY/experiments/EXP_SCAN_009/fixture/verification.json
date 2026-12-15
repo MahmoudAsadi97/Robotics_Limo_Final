@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "checks": {
+    "pass": true,
+    "no_device": true,
+    "profile": true,
+    "graph": true,
+    "teardown": true
+  },
+  "source_sha256": {
+    "PROJECT_RECOVERY/experiments/EXP_SCAN_009/run.sh": "457ea21b63465671bf11979524a44d3c9c34c418488d15f92d68e2540b2528bd",
+    "PROJECT_RECOVERY/experiments/EXP_SCAN_009/observe.py": "6e504bdaebb4ff8d9262f7c1fd9cf10f2e6e5472b6822e1c1593f495bba3b923",
+    "PROJECT_RECOVERY/experiments/EXP_SCAN_009/host_precheck.py": "7f107bc4d22637b93826dc1b9fc72503a2046f9e8480ec4a05742eaddf4ccfd1",
+    "PROJECT_RECOVERY/experiments/EXP_SCAN_008/observe.py": "07e80c75cb269c35296be6cc45af1c5edf5b8b95110cbf8050918662425b89af",
+    "PROJECT_RECOVERY/experiments/EXP_SCAN_008/host_precheck.py": "0e8a90d28976d0e822dd8005ec1234ecb7a7c32d29d233e9379031e1460498ca",
+    "PROJECT_RECOVERY/experiments/EXP_SCAN_007/observe.py": "083a454c4fb316d8daa5db3046a46362cf611e6de43991a73342a944c431effc",
+    "PROJECT_RECOVERY/experiments/EXP_SCAN_007/isolation.py": "34cd95a2a7702e53ec06da1339a2010f9ad04b34d8d605bfbe8bd9f1f00eb2a5",
+    "PROJECT_RECOVERY/experiments/EXP_SCAN_007/host_precheck.py": "3e4599888131bac46a61f300b72a24073c1b995e7279403e5383d48ff2795e40",
+    "PROJECT_RECOVERY/scripts/sensor_health.py": "f5fe5b19b739939c33d0faffd1123fde9b12cdd9bccd64afe38c5be5fb2b2a75"
+  }
+}

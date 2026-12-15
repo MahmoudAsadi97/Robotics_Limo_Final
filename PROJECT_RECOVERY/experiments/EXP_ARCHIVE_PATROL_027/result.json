@@ -1,0 +1,39 @@
+{
+  "source": "archived arena_v2 map and patrol waypoints",
+  "pgm_sha256": "4436aff3193f5fb860a2160921c819bc0936decad9e1238afb3b8d8a6e4b122e",
+  "dimensions": [
+    379,
+    216
+  ],
+  "resolution_m": 0.05,
+  "planner": "Navfn A*",
+  "pose_source": "simulated tracking with idealized waypoint headings",
+  "legs": [
+    {
+      "goal": "B",
+      "planned_poses": 85,
+      "endpoint_error_m": 0.055,
+      "traveled_m": 1.968
+    },
+    {
+      "goal": "B_turn",
+      "planned_poses": 2,
+      "endpoint_error_m": 0.058,
+      "traveled_m": 0.03
+    },
+    {
+      "goal": "C",
+      "planned_poses": 53,
+      "endpoint_error_m": 0.055,
+      "traveled_m": 1.168
+    },
+    {
+      "goal": "A",
+      "planned_poses": 34,
+      "endpoint_error_m": 0.056,
+      "traveled_m": 0.749
+    }
+  ],
+  "home_position_error_m": 0.056,
+  "wheel_commands": 0
+}

@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "checks": {
+    "isolated": true,
+    "driver_baud": true,
+    "driver_exit": true,
+    "observer": true,
+    "graph": true
+  },
+  "source_sha256": {
+    "PROJECT_RECOVERY/experiments/EXP_SCAN_007/run.sh": "446d5cd282276d5186fe9446de5d11acc75682f223ad76b2c2fe968211bd61e9",
+    "PROJECT_RECOVERY/experiments/EXP_SCAN_007/isolation.py": "34cd95a2a7702e53ec06da1339a2010f9ad04b34d8d605bfbe8bd9f1f00eb2a5",
+    "PROJECT_RECOVERY/experiments/EXP_SCAN_007/observe.py": "083a454c4fb316d8daa5db3046a46362cf611e6de43991a73342a944c431effc",
+    "PROJECT_RECOVERY/experiments/EXP_SCAN_007/host_precheck.py": "3e4599888131bac46a61f300b72a24073c1b995e7279403e5383d48ff2795e40",
+    "PROJECT_RECOVERY/scripts/sensor_health.py": "f5fe5b19b739939c33d0faffd1123fde9b12cdd9bccd64afe38c5be5fb2b2a75"
+  }
+}

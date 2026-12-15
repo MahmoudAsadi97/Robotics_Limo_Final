@@ -1,0 +1,31 @@
+[WARN] [1797248531.607414564] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[WARN] [1797248531.607465606] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.
+Arguments (pass arguments as '<name>:=<value>'):
+
+    'use_sim_time':
+        true in the simulation
+        (default: 'false')
+
+    'imu_topic':
+        no description given
+        (default: '/imu')
+
+    'autostart':
+        Automatically startup the slamtoolbox. Ignored when use_lifecycle_manager is true.
+        (default: 'true')
+
+    'use_lifecycle_manager':
+        Enable bond connection during node activation
+        (default: 'false')
+
+    'slam_params_file':
+        Full path to the ROS2 parameters file to use for the slam_toolbox node
+        (default: '/opt/ros/jazzy/share/slam_toolbox/config/mapper_params_online_async.yaml')
+
+    'params_file':
+        no description given
+        (default: '/course/install/limo_nav2/share/limo_nav2/config/nav2_params.yaml')
+
+    'cmd_vel':
+        Final velocity output (/cmd_vel to drive without limo_safety)
+        (default: '/nav/nav2_cmd_vel')

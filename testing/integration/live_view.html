@@ -1,0 +1,115 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LIMO live sensors</title>
+<style>body{font:16px system-ui,sans-serif;background:#f5f4ed;color:#172c30;margin:24px}header{display:flex;align-items:baseline;gap:24px}h1{font-size:26px}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:16px}section{background:white;padding:16px;border:1px solid #ccd6d1}h2{font-size:18px;margin:0 0 10px}img{width:100%;max-height:42vh;object-fit:contain}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}small{color:#365650}</style>
+<header><h1>LIMO live sensors</h1><small id="domain"></small></header>
+<p><button id="monitor">Monitor detection and local LiDAR for 2 minutes</button> <span id="feedback" aria-live="polite"></span></p>
+<main id="panels"></main>
+<script>
+const names={camera:'Forward camera',boxoverlay:'Live box detections and range',detection:'Black-box detection',nearest:'Nearest box by camera range',map:'ROS occupancy map',localmap:'Local LiDAR map · 10 m across',scan:'LiDAR · forward up · 4 m radius',odom:'Odometry',plan:'Navigation plan',mission:'Mission state'};
+const actions = {nearest: '/nearest', detection: '/detect', localmap: '/local-map'};
+const labels = {nearest: 'Measure nearest box', detection: 'Detect black box in current frame', localmap: 'Capture local LiDAR map'};
+const cards = {};
+const monitor = document.getElementById('monitor');
+const feedback = document.getElementById('feedback');
+const defaultLabel = monitor.textContent;
+let deadline = 0;
+const nextRequest = {};
+
+function stopMonitor(message) {
+  deadline = 0;
+  monitor.textContent = defaultLabel;
+  feedback.textContent = message;
+}
+monitor.onclick = () => {
+  if (deadline) return stopMonitor('Monitoring stopped. Any capture in progress will finish.');
+  deadline = performance.now() + 120000;
+  nextRequest.detection = nextRequest.localmap = 0;
+  monitor.textContent = 'Stop monitoring';
+  feedback.textContent = 'Refreshing stationary sensor observations in this tab.';
+};
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden && deadline) stopMonitor('Monitoring stopped when the tab was hidden.');
+});
+
+async function requestCapture(role) {
+  const response = await fetch(actions[role], {method: 'POST', headers: {'X-Limo-Action': 'observe'}});
+  if (!response.ok) throw new Error(names[role] + ' (' + response.status + ') ' + response.statusText);
+}
+for (const [id, title] of Object.entries(names)) {
+  const box = document.createElement('section'), heading = document.createElement('h2');
+  const img = document.createElement('img'), status = document.createElement('pre');
+  heading.textContent = title;
+  img.hidden = true;
+  img.alt = title;
+  img.onerror = () => {
+    img.hidden = true;
+    delete img.dataset.rev;
+  };
+  box.append(heading);
+  let button;
+  if (actions[id]) {
+    button = document.createElement('button');
+    button.textContent = labels[id];
+    button.onclick = async () => {
+      button.disabled = true;
+      try { await requestCapture(id); } catch (error) { feedback.textContent = error.message; }
+    };
+    box.append(button);
+  }
+  box.append(img, status);
+  document.getElementById('panels').append(box);
+  cards[id] = {img, status, button};
+}
+
+function display(id, stream, topic) {
+  const {img, status, button} = cards[id];
+  if (button) button.disabled = Boolean(stream?.working || deadline);
+  if (!stream) {
+    img.hidden = true;
+    delete img.dataset.rev;
+    status.textContent = actions[id] ? 'Ready to capture' : (topic?.available.length > 1 ?
+      'Choose a topic with --' + id + '\n' + topic.available.join('\n') : 'Waiting for ' + (topic?.selected || 'publisher'));
+    return;
+  }
+  if (stream.working || stream.error) {
+    const previous = img.hidden ? '' : '\nImage shows the previous completed observation.';
+    status.textContent = (stream.error || 'Capturing…') + previous;
+    return;
+  }
+  const {received, age_s, image_revision, ...fields} = stream;
+  const revision = image_revision ?? received;
+  const stale = ['camera','boxoverlay','scan'].includes(id) && topic?.selected && age_s > 2;
+  status.textContent = (stale ? 'Stream delayed. Showing last frame.\n' : '') +
+    'Last received ' + age_s + ' s ago\n' +
+    Object.entries(fields).map(([k, v]) => k + ': ' + v).join('\n');
+  if (['map','camera','boxoverlay','scan','detection','nearest','localmap'].includes(id) && img.dataset.rev !== String(revision)) {
+    img.src = '/' + id + '?t=' + revision;
+    img.dataset.rev = String(revision);
+    img.hidden = false;
+  }
+}
+
+async function refresh() {
+  try {
+    const response = await fetch('/state', {cache: 'no-store', headers: {'X-Limo-View': 'open'}});
+    if (!response.ok) throw new Error('Viewer HTTP ' + response.status);
+    const state = await response.json();
+    document.getElementById('domain').textContent = 'ROS domain ' + state.domain;
+    if (deadline && performance.now() >= deadline) stopMonitor('Two-minute observation finished.');
+    for (const id of Object.keys(names)) display(id, state.streams[id], state.topics[id]);
+    for (const id of ['detection', 'localmap']) {
+      if (!deadline || document.hidden || state.streams[id]?.working || performance.now() < nextRequest[id]) continue;
+      if (id === 'detection' && (state.topics.boxoverlay?.available.length || state.streams.nearest?.working || !(state.streams.camera?.age_s < 10))) continue;
+      if (id === 'localmap' && state.topics.scan?.available.length) continue;
+      if (nextRequest[id] && state.streams[id]?.error) {
+        stopMonitor(names[id] + ' capture failed. See the panel for details.');
+        break;
+      }
+      nextRequest[id] = performance.now() + 35000;
+      await requestCapture(id);
+    }
+  } catch (error) {
+    stopMonitor(error.message);
+  } finally { setTimeout(refresh, 500); }
+}
+refresh();
+</script></html>

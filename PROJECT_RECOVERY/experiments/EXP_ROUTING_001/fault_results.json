@@ -1,0 +1,79 @@
+{
+  "synthetic": {
+    "nominal_synthetic": {
+      "graph_contract": "matched",
+      "issues": []
+    },
+    "expert_bypasses_filter": {
+      "graph_contract": "mismatch",
+      "issues": [
+        "unexpected, duplicate or missing publisher on /cmd_vel_safe"
+      ]
+    },
+    "policy_bypasses_lidar": {
+      "graph_contract": "mismatch",
+      "issues": [
+        "unexpected, duplicate or missing publisher on /cmd_vel"
+      ]
+    },
+    "laser_publisher_missing": {
+      "graph_contract": "mismatch",
+      "issues": [
+        "unexpected, duplicate or missing publisher on /scan"
+      ]
+    },
+    "guard_publishers_unavailable": {
+      "graph_contract": "mismatch",
+      "issues": [
+        "unavailable endpoints on /cmd_vel_safe"
+      ]
+    },
+    "second_base_input": {
+      "graph_contract": "mismatch",
+      "issues": [
+        "authority node on additional command topic /manual_chassis"
+      ]
+    },
+    "incompatible_scan_reader": {
+      "graph_contract": "mismatch",
+      "issues": [
+        "unverified reliability on /scan from /example/laser to /collision_monitor"
+      ]
+    },
+    "scope_changed": {
+      "graph_contract": "mismatch",
+      "issues": [
+        "discovery scope mismatch: middleware"
+      ]
+    },
+    "unreviewed_writer_to_filter": {
+      "graph_contract": "mismatch",
+      "issues": [
+        "unexpected, duplicate or missing publisher on /cmd_vel_mux"
+      ]
+    }
+  },
+  "historical_localhost_graph": {
+    "path": "PROJECT_RECOVERY/evidence/environment/20261211-jetson/graph-16.json",
+    "sha256": "4e6725eb1185a5a62af500bdd1114cddb2ada198120cdf12ff81411499f4e6ae",
+    "graph_contract": "mismatch",
+    "issues": [
+      "discovery scope mismatch: discovery_server_configured",
+      "discovery scope mismatch: localhost_only_env",
+      "expected one discoverable node /cmd_vel_guard",
+      "expected one discoverable node /cmd_vel_watchdog",
+      "expected one discoverable node /collision_monitor",
+      "expected one discoverable node /example/base",
+      "expected one discoverable node /example/laser",
+      "expected one discoverable node /example/policy",
+      "expected one discoverable node /example/teleop",
+      "expected one discoverable node /twist_mux",
+      "missing topic /cmd_vel",
+      "missing topic /cmd_vel_mux",
+      "missing topic /cmd_vel_safe",
+      "missing topic /nav/teleop_cmd_vel",
+      "missing topic /nav/vla_cmd_vel",
+      "missing topic /scan"
+    ]
+  }
+}

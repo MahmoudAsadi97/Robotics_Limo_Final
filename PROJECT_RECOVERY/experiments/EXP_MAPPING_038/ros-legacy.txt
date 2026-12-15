@@ -1,0 +1,22 @@
+{"event": "home_saved", "wall_utc_ns": 1797247461493471638, "pose": [0.0, 0.0, 0.0]}
+{"event": "sweeping", "wall_utc_ns": 1797247461570090369, "relative_degrees": -45, "step": 1}
+{"event": "sweeping", "wall_utc_ns": 1797247461688888702, "relative_degrees": -45, "step": 2}
+{"event": "sweeping", "wall_utc_ns": 1797247461813240241, "relative_degrees": -45, "step": 3}
+{"event": "sweeping", "wall_utc_ns": 1797247461978412794, "relative_degrees": -45, "step": 4}
+{"event": "sweeping", "wall_utc_ns": 1797247462128107313, "relative_degrees": 45, "step": 1}
+{"event": "sweeping", "wall_utc_ns": 1797247462253425804, "relative_degrees": 45, "step": 2}
+{"event": "sweeping", "wall_utc_ns": 1797247462371790163, "relative_degrees": 45, "step": 3}
+{"event": "sweeping", "wall_utc_ns": 1797247462487650443, "relative_degrees": 45, "step": 4}
+{"event": "confirming_target", "wall_utc_ns": 1797247462608264342, "target_xy": [-1.0682281898914724e-16, -1.7]}
+{"event": "approaching", "wall_utc_ns": 1797247462728830815, "goal": [-2.2948467601658743e-18, -1.0499999999999998, -1.5707963267948968]}
+{"event": "box_reached", "wall_utc_ns": 1797247462853917968, "pose": [-2.2948467601658743e-18, -1.0499999999999998, -1.5707963267948968]}
+{"event": "returning_home", "wall_utc_ns": 1797247462854092248, "goal": [0.0, 0.0, 0.0]}
+{"event": "returned_home", "wall_utc_ns": 1797247462885368804, "pose": [0.0, 0.0, 0.0], "error_m": 0.0}
+{"fixture": "private ROS actions, ideal pose updates", "rotations_rad": [-0.7853981852531433, -0.7853981852531433, -0.7853981852531433, -0.7853981852531433, 0.7853981852531433, 0.7853981852531433, 0.7853981852531433, 0.7853981852531433, -1.5707963705062866], "navigation_goals": [[-2.2948467601658743e-18, -1.0499999999999998, -1.5707963267948968], [0.0, 0.0, 0.0]], "physical_wheel_commands": 0}
+{"event": "home_saved", "wall_utc_ns": 1797247462889075145, "pose": [0.0, 0.0, 0.0]}
+{"event": "sweeping", "wall_utc_ns": 1797247462971096930, "relative_degrees": -45, "step": 1}
+{"event": "stopped", "wall_utc_ns": 1797247463015139365, "remote_estop_requested": true, "action_cancel_acknowledged": true}
+{"fault": "near obstacle during accepted spin", "active_spin_cancelled": true, "remote_stop_received": true}
+{"event": "home_saved", "wall_utc_ns": 1797247463056027900, "pose": [0.0, 0.0, 0.0]}
+{"event": "stopped", "wall_utc_ns": 1797247463068656396, "remote_estop_requested": true, "action_cancel_acknowledged": false}
+{"fault": "lidar_stop", "additional_motion_goals": 0, "remote_stop_received": true}

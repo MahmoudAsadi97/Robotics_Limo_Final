@@ -1,0 +1,12 @@
+# Set topic names from an identified robot's DDS graph in a private local copy.
+# Type defaults describe the expected interface. Confirm a stamped vs unstamped
+# velocity message and each endpoint's identity before selecting the actual route.
+rgb: {topic: null, type: sensor_msgs/msg/Image}
+depth: {topic: null, type: sensor_msgs/msg/Image}
+scan: {topic: null, type: sensor_msgs/msg/LaserScan}
+imu: {topic: null, type: sensor_msgs/msg/Imu}
+odometry: {topic: null, type: nav_msgs/msg/Odometry}
+tf: {topic: null, type: tf2_msgs/msg/TFMessage}
+tf_static: {topic: null, type: tf2_msgs/msg/TFMessage}
+requested_velocity: {topic: null, type: geometry_msgs/msg/Twist}
+guarded_velocity: {topic: null, type: geometry_msgs/msg/Twist}

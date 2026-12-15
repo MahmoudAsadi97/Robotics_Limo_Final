@@ -1,0 +1,40 @@
+{"isolation": "verified", "mode": "capture-approved", "scanner": {"tty": "ttyUSB0", "device": [188, 0], "vid_pid": "10c4:ea60", "usb_port": "1-2.4"}, "effective_uid": 1001, "local_deadline_s": 30}
+[INFO] [1796993801.007560494] [stationary_width_023.ydlidar_ros2_driver_node]: [YDLIDAR INFO] Current ROS Driver Version: 1.0.1
+
+[2026-12-11 12:56:41][info] SDK initializing
+[2026-12-11 12:56:41][info] SDK has been initialized
+[2026-12-11 12:56:41][info] SDK Version: 1.2.20
+[2026-12-11 12:56:41][info] Connect elapsed time 11 ms
+[2026-12-11 12:56:41][info] Lidar successfully connected [/dev/ydlidar:230400]
+[2026-12-11 12:56:41][info] Lidar running correctly! The health status good
+[2026-12-11 12:56:41][info] Current Lidar Model Code 151
+[2026-12-11 12:56:41][info] Baseplate device info
+Firmware version: 1.2
+Hardware version: 1
+Model: Tmini Plus
+Serial: 2025042400090286
+[2026-12-11 12:56:41][info] Current scan frequency: 10.00Hz
+[2026-12-11 12:56:41][info] Current scan frequency: 10.00Hz
+[2026-12-11 12:56:41][info] Check status, Elapsed time 816 ms
+[2026-12-11 12:56:41][info] Lidar init success, elapsed time [828]ms
+[2026-12-11 12:56:43][info] [YDLIDAR] Create thread 0x67FFE000
+[2026-12-11 12:56:44][info] Successed to start the lidar, elapsed time 2618 ms
+[2026-12-11 12:56:44][info] Scan Frequency: 10.00Hz
+[2026-12-11 12:56:44][info] Fixed Size: 430
+[2026-12-11 12:56:44][info] Sample Rate: 4.00K
+[2026-12-11 12:56:44][info] Successed to check the lidar, elapsed time 0 ms
+[2026-12-11 12:56:44][info] Lidar has started!
+[0;31m[2026-12-11 12:56:44][error] Checksum error 0x5A92 != 0x563A
+[0m[0;31m[2026-12-11 12:56:44][error] Checksum error 0x5A92 != 0x563A
+[0m[2026-12-11 12:56:44][info] The intensity has been automatically adjusted to[0]bit
+[0;31m[2026-12-11 12:56:44][error] Checksum error 0x3C97 != 0x6C9B
+[0m[0;31m[2026-12-11 12:56:44][error] Checksum error 0x670F != 0x563A
+[0m[2026-12-11 12:56:44][info] The intensity has been automatically adjusted to[16]bit
+[0;31m[2026-12-11 12:56:44][error] Checksum error 0x9D33 != 0x6C9B
+[0m[0;31m[2026-12-11 12:56:44][error] Checksum error 0xCE64 != 0x563A
+[0m[2026-12-11 12:56:44][info] The intensity has been automatically adjusted to[8]bit
+[0;33m[2026-12-11 12:56:44][warn] [YDLIDAR]: Real points 614 > fixed points 430
+[0m[INFO] [1796993809.464970145] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [1796993809.498550333] [stationary_width_023.ydlidar_ros2_driver_node]: [YDLIDAR INFO] Now YDLIDAR is stopping .......
+[2026-12-11 12:56:49][info] Lidar has stopped!
+

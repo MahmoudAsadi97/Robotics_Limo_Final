@@ -1,0 +1,5 @@
+956cff207aa2e5c94214bd9a8a103f20e47d370722f3a67d65aae09f50d8fb32  nav2.yaml
+263985032685125169e7032ec9b95f63d2ef9881a3a4382e8ff8ea905feb10bb  guard.yaml
+1891bd7e62e644a780790b3b01681f06a99d1bed365bb5bc6c5950e86aa08621  install/limo_mapping/share/limo_mapping/config/mapping.yaml
+f7ff78ea9874a2668660ac7e6213523acad597890f39f6f32da1464b733f38ff  src/limo_nav2/scripts/live_map.py
+ValueError: Prepare a new online mapping overlay with unknown travel disabled

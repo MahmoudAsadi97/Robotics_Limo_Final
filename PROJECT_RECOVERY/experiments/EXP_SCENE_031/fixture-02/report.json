@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "command_publications": 0,
+  "mode": "fixture",
+  "queries": [
+    "a chair",
+    "a bottle",
+    "a backpack",
+    "a computer monitor",
+    "a table",
+    "a cup",
+    "a cardboard box",
+    "a laptop"
+  ],
+  "host": "limo003520",
+  "base": "70f6ad52751cb48a1f231a441df184aecdbfa43a",
+  "sources": {
+    "inspect_scene.py": "a1138a96b116e413e66d058b522970e6ed83a3c5d871c3aed4647656a4e71e40",
+    "scene_probe.py": "b631a94518e4b62ca587227a98f452d9045d39c91dd6c4a520ee2c18c5d580c7",
+    "box_gpu.sh": "ec54d2b4f3f4c6ee713e6a74d1bc9f626f4be320f7e18d24e678dfd2bd30036b",
+    "camera.sh": "6880e8f841e44d87da26ce5fd09308c009694362bbeccb5fdb67eacd29c0cb96"
+  },
+  "gpu_process_s": 21.69597500200007,
+  "result": {
+    "queries": [
+      "a chair",
+      "a bottle",
+      "a backpack",
+      "a computer monitor",
+      "a table",
+      "a cup",
+      "a cardboard box",
+      "a laptop"
+    ],
+    "threshold": 0.1,
+    "proposals": [],
+    "revision": "cbc355fb364588351c5d51c7f74465e8e7ec6f72",
+    "engine": "b88716868d4f844a212f624918411236cbceb55ad6af5ff882ff468c0bce9bc6",
+    "rgb_sha256": "58406e162401bc70212af83b77cda0de8401ba733278c2894048168cc7eed675",
+    "first_query_s": 0.7612239189998036
+  }
+}

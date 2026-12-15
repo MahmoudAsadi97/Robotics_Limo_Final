@@ -1,0 +1,40 @@
+{
+  "samples": 52,
+  "duration_s": 5.0,
+  "mean_receipt_hz": 10.21139993540809,
+  "max_receipt_gap_ms": 101.22276,
+  "age_ms": {
+    "min": 13.37499,
+    "median": 100.3483945,
+    "max": 101.949019
+  },
+  "frame": "laser_link",
+  "azimuth_deg": [
+    -109.99999850756943,
+    109.99999850756943
+  ],
+  "beam_spacing_deg": 0.8391608300483219,
+  "beams_each": 263,
+  "finite_in_range_per_scan": {
+    "min": 92,
+    "median": 161.0,
+    "max": 177
+  },
+  "total_beams": 13676,
+  "total_finite_in_range": 8398,
+  "checksum_error_log_lines": 6,
+  "checksum_error_log_timestamps": [
+    "2026-12-11 11:23:38"
+  ],
+  "intensity_bit_adjustments": [
+    0,
+    16,
+    8
+  ],
+  "sensor_model": "Tmini Plus",
+  "sdk": "1.2.20",
+  "wrapper_duration_s": 12.492080092999458,
+  "driver_reported_stop": true,
+  "visible_device_owners_after": 0,
+  "wheel_commands": 0
+}

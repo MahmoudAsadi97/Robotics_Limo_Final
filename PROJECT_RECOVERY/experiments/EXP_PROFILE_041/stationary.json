@@ -1,0 +1,24 @@
+{
+  "model": {
+    "ready": true,
+    "engine": "b88716868d4f844a212f624918411236cbceb55ad6af5ff882ff468c0bce9bc6",
+    "revision": "cbc355fb364588351c5d51c7f74465e8e7ec6f72"
+  },
+  "frames": 269,
+  "median_age_ms": 140,
+  "over_250ms": 2,
+  "frames_with_candidate": 269,
+  "score_031_by_prompt": {
+    "a black box": 3,
+    "a black rectangular carrying case": 263
+  },
+  "last_periodic_totals": {
+    "/camera/color/image_raw": 343,
+    "/camera/depth/image_raw": 343,
+    "/camera/color/camera_info": 343,
+    "/scan": 456
+  },
+  "checksum_errors": 6,
+  "release": true,
+  "errors": {}
+}

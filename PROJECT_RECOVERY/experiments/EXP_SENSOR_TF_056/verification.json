@@ -1,0 +1,38 @@
+{
+  "tf_check": {
+    "/camera/color/camera_info": 43,
+    "/camera/depth/image_raw": 43,
+    "/camera/color/image_raw": 43,
+    "/scan": 47
+  },
+  "repeat": {
+    "event": "tf_result",
+    "tf_connected": true,
+    "floor_consistent": true,
+    "height_difference_mm": 0.69,
+    "tilt_difference_deg": 0.076,
+    "absolute_mount_verified": false,
+    "motion_authorized": false
+  },
+  "dashboard_reports": 10,
+  "dashboard_final": {
+    "/camera/color/camera_info": 274,
+    "/camera/depth/image_raw": 274,
+    "/camera/color/image_raw": 274,
+    "/scan": 264
+  },
+  "other_blockers": [
+    "lidar_stop",
+    "Local /safety/estop heartbeat missing, nonexclusive, stale or asserted",
+    "RGB-D result missing or older than 250 ms",
+    "Missing, failed or stale inference during the ten-second check",
+    "Full turn clearance failed",
+    "Angular coverage gaps exceed the configured limit",
+    "LM-003520 lacks a commissioned physical course profile",
+    "Measured command-loss stopping and mount calibration unverified"
+  ],
+  "logs": {
+    "20261215-171851-limo-c6d9bb00b7a3.log": "1f9bf4927f10e6bd22b65aee77d13249b59544e6ea009b985fe2c7f32688d3a9",
+    "20261215-172016-limo-3209502fb2d5.log": "5fdfcf20590d37e196edf5d21c01fdd5b9ea8b5b75696264c2d480eca363b67c"
+  }
+}

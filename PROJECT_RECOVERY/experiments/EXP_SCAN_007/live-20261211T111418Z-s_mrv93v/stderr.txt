@@ -1,0 +1,20 @@
+{"isolation": "verified", "mode": "capture-approved", "scanner": {"tty": "ttyUSB0", "device": [188, 0], "vid_pid": "10c4:ea60", "usb_port": "1-2.4"}, "effective_uid": 1001, "local_deadline_s": 30}
+[INFO] [1796987828.699645166] [stationary_scan_007.ydlidar_ros2_driver_node]: [YDLIDAR INFO] Current ROS Driver Version: 1.0.1
+
+YDLidar SDK initializing
+YDLidar SDK has been initialized
+[YDLIDAR]:SDK Version: 1.1.3
+LiDAR successfully connected
+[YDLIDAR]:Lidar running correctly ! The health status: good
+LiDAR init success, Elapsed time 634 ms
+Start to getting intensity flag
+End to getting intensity flag
+[YDlidar] Create thread 0x5FFFE000
+[CYdLidar] Successed to start scan mode, Elapsed time 2062 ms
+timeout count: 1
+timeout count: 2
+timeout count: 1
+[CYdLidar] Failed to turn on the Lidar, because the lidar is [Device Failed].
+[INFO] [1796987837.914084641] [stationary_scan_007.ydlidar_ros2_driver_node]: [YDLIDAR INFO] Now YDLIDAR is stopping .......
+0x5FFFE000 thread has been canceled
+

@@ -1,0 +1,36 @@
+{
+  "proposal": {
+    "filename": "LIMO_NAV_Refined_Project_Proposal-1-2.pdf",
+    "bytes": 45536,
+    "sha256": "1f27212460b54bd291f1035ea3374e8fb8e589c8d7da8ae6461072b99683eb56"
+  },
+  "team": {
+    "filename": "LIMO_NAV_Team_Task_Distribution-1.pdf",
+    "bytes": 3242,
+    "sha256": "d15c6af26155c62f607642ce4bdad554b1e2f95c0633bc30f22a7ac8e1674648"
+  },
+  "backup": {
+    "filename": "LIMO-NAV-full-backup-test_V",
+    "bytes": 149079678,
+    "sha256": "af25ae3b750f9da6dd4d0b7ada341fa30ca8a6a5ecc30f75ba98aef206c894f2",
+    "zip_entries": 6910,
+    "uncompressed_bytes": 255620103,
+    "linked_members": 3
+  },
+  "lab": {
+    "filename": "Labo_ROS_Noah__Mahmoud__Kilian_Anton20261125_111255.zip",
+    "bytes": 346799,
+    "sha256": "2fb0402eba4fe54700fd235d398b859acf9b736603cc1afc313141d378e4aecd",
+    "zip_entries": 44,
+    "uncompressed_bytes": 577218,
+    "linked_members": 0
+  },
+  "assignment": {
+    "filename": "Assignmentcontent_Mahmoud-Asadi-Heris.zip",
+    "bytes": 15436646,
+    "sha256": "46f4209a46a6d16a315e8d2bb21399ab15bc723bc8ec9525caff153733763975",
+    "zip_entries": 13,
+    "uncompressed_bytes": 15617611,
+    "linked_members": 0
+  }
+}

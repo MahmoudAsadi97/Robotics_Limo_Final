@@ -1,0 +1,19 @@
+{
+  "host": "limo003520",
+  "revision": "33d4964ba42ca0993a08f8f7f89e1fddd502d87c",
+  "started": 1797246238.0356133,
+  "log_sha256": "f7540e077b9203a178c8b0313582742bc6c3f84d30d0308a9dae0b8a0f49b429",
+  "frames": 72,
+  "model": {
+    "ready": true,
+    "engine": "b88716868d4f844a212f624918411236cbceb55ad6af5ff882ff468c0bce9bc6",
+    "revision": "cbc355fb364588351c5d51c7f74465e8e7ec6f72"
+  },
+  "precheck": true,
+  "released": true,
+  "ended": 1797246277.868303,
+  "frames_at_display_threshold": 0,
+  "highest_raw_score": 0.2582610249519348,
+  "median_age_ms": 132.0,
+  "over_250ms": 1
+}

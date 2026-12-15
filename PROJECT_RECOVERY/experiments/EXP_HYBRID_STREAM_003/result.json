@@ -1,0 +1,50 @@
+{
+  "source_sha256": "6e54bab7b1c285756690c0f38a7c60e6919d1f8ba3850ef7b82b41aa60be548a",
+  "torch": "2.2.0",
+  "device": "Orin",
+  "text_sha256": "020b4a47d81ed869a183ef3b78c382da3d894fcb18da5cd4477f05223a60cafa",
+  "engine_sha256": "a96727c4667b6ec8c1fc2c0f84d75ed788def1e5e6bb90e19ca1a282fe1d91d0",
+  "cases_sha256": "89536f3aa85b238c3e690d7ec1ea3f1c8db2bf408ae390101b926371ceac1a2d",
+  "distinct_nondefault_streams": 3,
+  "threads": 2,
+  "horizon_shape": [
+    24,
+    2
+  ],
+  "case_indices": [
+    0,
+    4
+  ],
+  "prompts": [
+    "chair",
+    "oven"
+  ],
+  "image_sha256": [
+    "cf670ca35fb16e59ecce82eecf9bf1f60d2ee333be81b61c4ea390be2c7e7b2b",
+    "d5b79e7fa716f85ca86f46e5f518da9b6c5e26414925624d76e6476861aec495"
+  ],
+  "serial_output_sha256": [
+    "afac6fa906e8311647de2fcd69a479b03c403189586e723cc5361cadb322c482",
+    "b10a58c2aaab2bb64a65f436ee1420e00f5887eed0c5a595cc66a4cbf47c9c1c"
+  ],
+  "serial_outputs_max_abs_difference": 0.20055919885635376,
+  "per_call_max_abs_delta_vs_serial": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "passed": true
+}

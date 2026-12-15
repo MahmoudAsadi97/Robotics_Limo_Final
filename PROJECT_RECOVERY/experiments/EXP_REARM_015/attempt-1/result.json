@@ -1,0 +1,232 @@
+{
+  "experiment": "EXP_REARM_015",
+  "mode": "hardware_free_private_dds",
+  "passed": true,
+  "cases": [
+    {
+      "name": "fresh_forward",
+      "original_stamp_ns": 1796991249257789142,
+      "expected_m_s": 0.1,
+      "received": [
+        0.1,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "monitor_responses": 1,
+      "passed": true
+    },
+    {
+      "name": "nav2_slowdown",
+      "original_stamp_ns": 1796991249418138628,
+      "expected_m_s": 0.04,
+      "received": [
+        0.04000000000000001,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "monitor_responses": 1,
+      "passed": true
+    },
+    {
+      "name": "nav2_stop",
+      "original_stamp_ns": 1796991249575877506,
+      "expected_m_s": 0.0,
+      "received": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "monitor_responses": 1,
+      "passed": true
+    },
+    {
+      "name": "pre_fault_nav2_output_delivered_after_rearm",
+      "original_stamp_ns": 1796991249732713764,
+      "expected_m_s": 0.0,
+      "received": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "monitor_responses": 0,
+      "passed": true
+    },
+    {
+      "name": "pre_rearm_intent_delivered_after_rearm",
+      "original_stamp_ns": 1796991249812348635,
+      "expected_m_s": 0.0,
+      "received": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "monitor_responses": 0,
+      "passed": true
+    },
+    {
+      "name": "fresh_after_explicit_rearm",
+      "original_stamp_ns": 1796991249899420275,
+      "expected_m_s": 0.1,
+      "received": [
+        0.1,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "monitor_responses": 1,
+      "passed": true
+    },
+    {
+      "name": "duplicate_nav2_result",
+      "original_stamp_ns": 1796991249899420275,
+      "expected_m_s": 0.0,
+      "received": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "monitor_responses": 0,
+      "passed": true
+    },
+    {
+      "name": "replayed_source",
+      "original_stamp_ns": 1796991249899420275,
+      "expected_m_s": 0.0,
+      "received": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "monitor_responses": 0,
+      "passed": true
+    },
+    {
+      "name": "future_source",
+      "original_stamp_ns": 1796991250909151451,
+      "expected_m_s": 0.0,
+      "received": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "monitor_responses": 0,
+      "passed": true
+    },
+    {
+      "name": "fresh_after_rejections",
+      "original_stamp_ns": 1796991249911292188,
+      "expected_m_s": 0.1,
+      "received": [
+        0.1,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "monitor_responses": 1,
+      "passed": true
+    },
+    {
+      "name": "fresh_after_command_timeout",
+      "original_stamp_ns": 1796991250321302614,
+      "expected_m_s": 0.1,
+      "received": [
+        0.1,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "monitor_responses": 1,
+      "passed": true
+    }
+  ],
+  "source_sha256": {
+    "/original.py": "d6790bedba299720f7fe0902ea03be4b9530e3171e189ffca44376a575b30a2c",
+    "/replay.py": "59dc028c83a6d4bf379b862d56ac4f1dd34a72fba2d58a53450dfa396070778a",
+    "/scan_interlock.py": "c7544dee67cff0057d23a97a08afba63338a6fec4aecad78b06d7b1a7ae255f8",
+    "/stamped_scan_interlock.py": "141c855cd6d6d8289c5fee5f1e9816fd54bf40c615b40da4811738695c26b4e7"
+  },
+  "inputs": {
+    "/opt/ros/jazzy/lib/nav2_collision_monitor/collision_monitor": "45ac2f3f3256e26b0d565ea6d1e1bfeef419eab85645cc9ad985c5894d2ebf6a",
+    "/team.yaml": "c3ca3dd20f473e8c7a3d216b40d80c996812651b6b2ab0321308af7984bf1245",
+    "/scans.json": "1e032d7111aaf6c008e165fb9ec603bac54cb065ab4bbfa9a94bdfb44a86fe82"
+  },
+  "graph": {
+    "request": {
+      "pub": [
+        "rearm_replay"
+      ],
+      "sub": [
+        "stamped_guard"
+      ]
+    },
+    "to_monitor": {
+      "pub": [
+        "stamped_guard"
+      ],
+      "sub": [
+        "collision_monitor"
+      ]
+    },
+    "raw": {
+      "pub": [
+        "collision_monitor"
+      ],
+      "sub": [
+        "rearm_replay"
+      ]
+    },
+    "delivered": {
+      "pub": [
+        "rearm_replay"
+      ],
+      "sub": [
+        "stamped_guard"
+      ]
+    },
+    "final": {
+      "pub": [
+        "stamped_guard"
+      ],
+      "sub": [
+        "rearm_replay"
+      ]
+    }
+  },
+  "silence": {
+    "window_s": 0.40343285000017204,
+    "fresh_scans_continued": true,
+    "zero_messages": 7,
+    "nonzero_messages": 0
+  },
+  "monitor_returncode": 0
+}

@@ -1,0 +1,56 @@
+{
+  "architecture": "aarch64",
+  "board_model": "NVIDIA Orin Nano Developer Kit",
+  "captured_utc": "2026-12-11T09:34:15.443585+00:00",
+  "cpu_count": 6,
+  "cuda_probe": {
+    "detail": "No module named 'torch'",
+    "error_type": "ModuleNotFoundError",
+    "status": "failed"
+  },
+  "debian_packages": {
+    "cuda-cudart-11-4": "11.4.298-1",
+    "cuda-cudart-dev-11-4": "11.4.298-1",
+    "cuda-toolkit-11-4": "11.4.19-1",
+    "cuda-toolkit-11-4-config-common": "11.4.298-1",
+    "cuda-toolkit-11-config-common": "11.4.298-1",
+    "cuda-toolkit-config-common": "11.4.298-1",
+    "libcudnn8": "8.6.0.166-1+cuda11.4",
+    "libcudnn8-dev": "8.6.0.166-1+cuda11.4",
+    "libcudnn8-samples": "8.6.0.166-1+cuda11.4",
+    "libnvinfer8": "8.5.2-1+cuda11.4",
+    "nvidia-l4t-core": "35.4.1-20230801124926",
+    "tensorrt": "8.5.2.2-1+cuda11.4"
+  },
+  "driver_probe": {
+    "device_count": 1,
+    "driver_api_version": 11040,
+    "status": "passed"
+  },
+  "hostname": "limo003367",
+  "kernel": "5.10.120-tegra",
+  "l4t_release": "# R35 (release), REVISION: 4.1, GCID: 33958178, BOARD: t186ref, EABI: aarch64, DATE: Tue Aug  1 19:57:35 UTC 2023",
+  "mem_available_kib": 4789740,
+  "os": "Ubuntu 20.04.6 LTS",
+  "power_mode": {
+    "output": "NV Power Mode: 15W\n0\nNVPM ERROR: Error opening /sys/kernel/nvpmodel_emc_cap/emc_iso_cap: 13\nNVPM ERROR: failed to read PARAM EMC: ARG MAX_FREQ: PATH /sys/kernel/nvpmodel_emc_cap/emc_iso_cap",
+    "status": "partial"
+  },
+  "python": "3.8.10",
+  "python_packages": {
+    "tensorrt": "8.5.2.2",
+    "torch": null,
+    "torchvision": null,
+    "transformers": null,
+    "ultralytics": null
+  },
+  "ram_total_kib": 7650388,
+  "ros_distro": null,
+  "tools_on_path": {
+    "jetson_clocks": true,
+    "nvcc": false,
+    "ros2": false,
+    "tegrastats": true
+  },
+  "workdir_disk_free_bytes": 22017552384
+}

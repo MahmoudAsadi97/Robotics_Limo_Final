@@ -1,0 +1,120 @@
+&&&& RUNNING TensorRT.trtexec [TensorRT v8502] # /usr/src/tensorrt/bin/trtexec --onnx=/home/student/limo-edge-artifacts.vaDkd2GH/exports/try1/lelan.onnx --saveEngine=/home/student/limo-edge-artifacts.vaDkd2GH/exports/try1/lelan.fp16.plan --fp16 --noTF32 --memPoolSize=workspace:128 --avgTiming=1 --buildOnly
+[12/11/2026-17:39:57] [I] === Model Options ===
+[12/11/2026-17:39:57] [I] Format: ONNX
+[12/11/2026-17:39:57] [I] Model: /home/student/limo-edge-artifacts.vaDkd2GH/exports/try1/lelan.onnx
+[12/11/2026-17:39:57] [I] Output:
+[12/11/2026-17:39:57] [I] === Build Options ===
+[12/11/2026-17:39:57] [I] Max batch: explicit batch
+[12/11/2026-17:39:57] [I] Memory Pools: workspace: 128 MiB, dlaSRAM: default, dlaLocalDRAM: default, dlaGlobalDRAM: default
+[12/11/2026-17:39:57] [I] minTiming: 1
+[12/11/2026-17:39:57] [I] avgTiming: 1
+[12/11/2026-17:39:57] [I] Precision: FP32+FP16
+[12/11/2026-17:39:57] [I] LayerPrecisions: 
+[12/11/2026-17:39:57] [I] Calibration: 
+[12/11/2026-17:39:57] [I] Refit: Disabled
+[12/11/2026-17:39:57] [I] Sparsity: Disabled
+[12/11/2026-17:39:57] [I] Safe mode: Disabled
+[12/11/2026-17:39:57] [I] DirectIO mode: Disabled
+[12/11/2026-17:39:57] [I] Restricted mode: Disabled
+[12/11/2026-17:39:57] [I] Build only: Enabled
+[12/11/2026-17:39:57] [I] Save engine: /home/student/limo-edge-artifacts.vaDkd2GH/exports/try1/lelan.fp16.plan
+[12/11/2026-17:39:57] [I] Load engine: 
+[12/11/2026-17:39:57] [I] Profiling verbosity: 0
+[12/11/2026-17:39:57] [I] Tactic sources: Using default tactic sources
+[12/11/2026-17:39:57] [I] timingCacheMode: local
+[12/11/2026-17:39:57] [I] timingCacheFile: 
+[12/11/2026-17:39:57] [I] Heuristic: Disabled
+[12/11/2026-17:39:57] [I] Preview Features: Use default preview flags.
+[12/11/2026-17:39:57] [I] Input(s)s format: fp32:CHW
+[12/11/2026-17:39:57] [I] Output(s)s format: fp32:CHW
+[12/11/2026-17:39:57] [I] Input build shapes: model
+[12/11/2026-17:39:57] [I] Input calibration shapes: model
+[12/11/2026-17:39:57] [I] === System Options ===
+[12/11/2026-17:39:57] [I] Device: 0
+[12/11/2026-17:39:57] [I] DLACore: 
+[12/11/2026-17:39:57] [I] Plugins:
+[12/11/2026-17:39:57] [I] === Inference Options ===
+[12/11/2026-17:39:57] [I] Batch: Explicit
+[12/11/2026-17:39:57] [I] Input inference shapes: model
+[12/11/2026-17:39:57] [I] Iterations: 10
+[12/11/2026-17:39:57] [I] Duration: 3s (+ 200ms warm up)
+[12/11/2026-17:39:57] [I] Sleep time: 0ms
+[12/11/2026-17:39:57] [I] Idle time: 0ms
+[12/11/2026-17:39:57] [I] Streams: 1
+[12/11/2026-17:39:57] [I] ExposeDMA: Disabled
+[12/11/2026-17:39:57] [I] Data transfers: Enabled
+[12/11/2026-17:39:57] [I] Spin-wait: Disabled
+[12/11/2026-17:39:57] [I] Multithreading: Disabled
+[12/11/2026-17:39:57] [I] CUDA Graph: Disabled
+[12/11/2026-17:39:57] [I] Separate profiling: Disabled
+[12/11/2026-17:39:57] [I] Time Deserialize: Disabled
+[12/11/2026-17:39:57] [I] Time Refit: Disabled
+[12/11/2026-17:39:57] [I] NVTX verbosity: 0
+[12/11/2026-17:39:57] [I] Persistent Cache Ratio: 0
+[12/11/2026-17:39:57] [I] Inputs:
+[12/11/2026-17:39:57] [I] === Reporting Options ===
+[12/11/2026-17:39:57] [I] Verbose: Disabled
+[12/11/2026-17:39:57] [I] Averages: 10 inferences
+[12/11/2026-17:39:57] [I] Percentiles: 90,95,99
+[12/11/2026-17:39:57] [I] Dump refittable layers:Disabled
+[12/11/2026-17:39:57] [I] Dump output: Disabled
+[12/11/2026-17:39:57] [I] Profile: Disabled
+[12/11/2026-17:39:57] [I] Export timing to JSON file: 
+[12/11/2026-17:39:57] [I] Export output to JSON file: 
+[12/11/2026-17:39:57] [I] Export profile to JSON file: 
+[12/11/2026-17:39:57] [I] 
+[12/11/2026-17:39:57] [I] === Device Information ===
+[12/11/2026-17:39:57] [I] Selected Device: Orin
+[12/11/2026-17:39:57] [I] Compute Capability: 8.7
+[12/11/2026-17:39:57] [I] SMs: 8
+[12/11/2026-17:39:57] [I] Compute Clock Rate: 0.624 GHz
+[12/11/2026-17:39:57] [I] Device Global Memory: 7471 MiB
+[12/11/2026-17:39:57] [I] Shared Memory per SM: 164 KiB
+[12/11/2026-17:39:57] [I] Memory Bus Width: 128 bits (ECC disabled)
+[12/11/2026-17:39:57] [I] Memory Clock Rate: 0.624 GHz
+[12/11/2026-17:39:57] [I] 
+[12/11/2026-17:39:57] [I] TensorRT version: 8.5.2
+[12/11/2026-17:39:58] [I] [TRT] [MemUsageChange] Init CUDA: CPU +220, GPU +0, now: CPU 249, GPU 3997 (MiB)
+[12/11/2026-17:40:01] [I] [TRT] [MemUsageChange] Init builder kernel library: CPU +302, GPU +142, now: CPU 574, GPU 4162 (MiB)
+[12/11/2026-17:40:01] [I] Start parsing network model
+[12/11/2026-17:40:01] [I] [TRT] ----------------------------------------------------------------
+[12/11/2026-17:40:01] [I] [TRT] Input filename:   /home/student/limo-edge-artifacts.vaDkd2GH/exports/try1/lelan.onnx
+[12/11/2026-17:40:01] [I] [TRT] ONNX IR version:  0.0.8
+[12/11/2026-17:40:01] [I] [TRT] Opset version:    17
+[12/11/2026-17:40:01] [I] [TRT] Producer name:    pytorch
+[12/11/2026-17:40:01] [I] [TRT] Producer version: 2.2.0
+[12/11/2026-17:40:01] [I] [TRT] Domain:           
+[12/11/2026-17:40:01] [I] [TRT] Model version:    0
+[12/11/2026-17:40:01] [I] [TRT] Doc string:       
+[12/11/2026-17:40:01] [I] [TRT] ----------------------------------------------------------------
+[12/11/2026-17:40:01] [W] [TRT] onnx2trt_utils.cpp:375: Your ONNX model has been generated with INT64 weights, while TensorRT does not natively support INT64. Attempting to cast down to INT32.
+[12/11/2026-17:40:04] [I] [TRT] No importer registered for op: LayerNormalization. Attempting to import as plugin.
+[12/11/2026-17:40:04] [I] [TRT] Searching for plugin: LayerNormalization, plugin_version: 1, plugin_namespace: 
+[12/11/2026-17:40:04] [E] [TRT] ModelImporter.cpp:726: While parsing node number 312 [LayerNormalization -> "/vision/sa_encoder/layers.0/norm1/LayerNormalization_output_0"]:
+[12/11/2026-17:40:04] [E] [TRT] ModelImporter.cpp:727: --- Begin node ---
+[12/11/2026-17:40:04] [E] [TRT] ModelImporter.cpp:728: input: "/vision/positional_encoding/Add_output_0"
+input: "vision.sa_encoder.layers.0.norm1.weight"
+input: "vision.sa_encoder.layers.0.norm1.bias"
+output: "/vision/sa_encoder/layers.0/norm1/LayerNormalization_output_0"
+name: "/vision/sa_encoder/layers.0/norm1/LayerNormalization"
+op_type: "LayerNormalization"
+attribute {
+  name: "axis"
+  i: -1
+  type: INT
+}
+attribute {
+  name: "epsilon"
+  f: 1e-05
+  type: FLOAT
+}
+
+[12/11/2026-17:40:04] [E] [TRT] ModelImporter.cpp:729: --- End node ---
+[12/11/2026-17:40:04] [E] [TRT] ModelImporter.cpp:731: ERROR: builtin_op_importers.cpp:5427 In function importFallbackPluginImporter:
+[8] Assertion failed: creator && "Plugin not found, are the plugin name, version, and namespace correct?"
+[12/11/2026-17:40:04] [E] Failed to parse onnx file
+[12/11/2026-17:40:04] [I] Finish parsing network model
+[12/11/2026-17:40:04] [E] Parsing model failed
+[12/11/2026-17:40:04] [E] Failed to create engine from model or file.
+[12/11/2026-17:40:04] [E] Engine set up failed
+&&&& FAILED TensorRT.trtexec [TensorRT v8502] # /usr/src/tensorrt/bin/trtexec --onnx=/home/student/limo-edge-artifacts.vaDkd2GH/exports/try1/lelan.onnx --saveEngine=/home/student/limo-edge-artifacts.vaDkd2GH/exports/try1/lelan.fp16.plan --fp16 --noTF32 --memPoolSize=workspace:128 --avgTiming=1 --buildOnly

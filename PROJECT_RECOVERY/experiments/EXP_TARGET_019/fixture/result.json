@@ -1,0 +1,73 @@
+{
+  "passed": true,
+  "mode": "fixture",
+  "experiment": "EXP_TARGET_019",
+  "rgb_sha256": "58406e162401bc70212af83b77cda0de8401ba733278c2894048168cc7eed675",
+  "bytes": 921600,
+  "camera": {
+    "experiment": "EXP_SHADOW_014",
+    "mode": "fixture",
+    "width": 640,
+    "height": 480,
+    "fourcc": "MJPG",
+    "rgb_encoding": "RGB8",
+    "rgb_bytes": 921600,
+    "jpeg_bytes": 15441,
+    "receipt_unix_ns": 1796991969135224846,
+    "jpeg_sha256": "56252a3c65b05b4d97f79c93c1d09b70822f27154bf60a0ec7d1a39ab0f19374",
+    "rgb8_sha256": "58406e162401bc70212af83b77cda0de8401ba733278c2894048168cc7eed675"
+  },
+  "time_source": {
+    "event": "camera_timing",
+    "experiment": "EXP_SHADOW_014",
+    "mode": "fixture",
+    "origin": "generated_fixture",
+    "v4l2_timestamp_ns": 13072396903000,
+    "v4l2_flags": 73728,
+    "v4l2_sequence": 0,
+    "timestamp_clock": "monotonic",
+    "timestamp_source": "soe",
+    "timestamp_quantum_ns": 1000,
+    "receipt_monotonic_before_ns": 13072396903981,
+    "receipt_unix_ns": 1796991969135224846,
+    "receipt_monotonic_after_ns": 13072396904141
+  },
+  "warm_selected": [],
+  "source_to_event_ms": {
+    "camera_dequeue": 0.001141,
+    "host_rgb": 7.617937,
+    "policy_finished": 36.663635,
+    "policy_available": 37.79292,
+    "detector_finished": 104.929959,
+    "detector_available": 112.070259,
+    "camera_digest_available": 6.125151,
+    "all_outputs_available": 112.070259
+  },
+  "event_monotonic_ns": {
+    "camera_dequeue": 13072396904141,
+    "host_rgb": 13072404520937,
+    "policy_finished": 13072433566635,
+    "policy_available": 13072434695920,
+    "detector_finished": 13072501832959,
+    "detector_available": 13072508973259,
+    "camera_digest_available": 13072403028151,
+    "all_outputs_available": 13072508973259
+  },
+  "class_counts": {
+    "0.20": 0,
+    "0.35": 0,
+    "0.50": 0,
+    "0.65": 0,
+    "0.80": 0
+  },
+  "primary_threshold": 0.5,
+  "primary_outcome": "no_candidate_evidence",
+  "ground_truth": "unknown",
+  "log_only": true,
+  "component_exit_codes": [
+    0,
+    0,
+    0
+  ],
+  "completed_utc": "2026-12-11T12:26:11.031701+00:00"
+}

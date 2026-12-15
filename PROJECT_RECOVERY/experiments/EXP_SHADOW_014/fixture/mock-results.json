@@ -1,0 +1,58 @@
+{
+  "context": "CPU link-time fake V4L2 operations and generated JPEG",
+  "passed": true,
+  "cases": {
+    "src_soe": {
+      "exit": 0,
+      "bytes": 921600,
+      "clock": "monotonic",
+      "source": "soe",
+      "v4l2_timestamp_ns": 31811223000,
+      "v4l2_sequence": 41
+    },
+    "src_copy": {
+      "exit": 0,
+      "bytes": 921600,
+      "clock": "copy",
+      "source": "eof",
+      "v4l2_timestamp_ns": 31811223000,
+      "v4l2_sequence": 41
+    },
+    "unknown": {
+      "exit": 0,
+      "bytes": 921600,
+      "clock": "unknown",
+      "source": "eof",
+      "v4l2_timestamp_ns": 31811223000,
+      "v4l2_sequence": 41
+    },
+    "bad_timeval": {
+      "exit": 0,
+      "bytes": 921600,
+      "clock": "unknown",
+      "source": "eof",
+      "v4l2_timestamp_ns": -1,
+      "v4l2_sequence": 41
+    },
+    "poll_timeout": {
+      "exit": 1,
+      "bytes": 0,
+      "timing_received": false
+    },
+    "unmap_fail": {
+      "exit": 1,
+      "bytes": 0,
+      "timing_received": false
+    },
+    "close_fail": {
+      "exit": 1,
+      "bytes": 0,
+      "timing_received": false
+    },
+    "truncated": {
+      "exit": 1,
+      "bytes": 0,
+      "timing_received": false
+    }
+  }
+}

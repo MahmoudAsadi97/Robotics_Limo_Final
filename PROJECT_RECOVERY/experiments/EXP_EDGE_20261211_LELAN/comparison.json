@@ -1,0 +1,114 @@
+[
+  {
+    "scope": "decoded-rgb-to-actions",
+    "precision": "amp-fp16",
+    "blocks": [
+      "decoded-rgb-to-actions-amp-fp16-a",
+      "decoded-rgb-to-actions-amp-fp16-b"
+    ],
+    "total_calls": 160,
+    "case_count": 8,
+    "agreement_per_block": 8.0,
+    "max_abs_linear_delta_m_s": 0.00028927624225616455,
+    "max_abs_angular_delta_rad_s": 0.0011881589889526367,
+    "first_linear_mae_m_s": 8.30360222607851e-05,
+    "first_angular_mae_rad_s": 0.00015126168727874756,
+    "min_horizon_cosine": 0.9999874631556618,
+    "peak_torch_allocated_mb": 863.713792,
+    "bearing_matches_per_block": [
+      4,
+      4
+    ],
+    "latency_mean_ms": 53.81506489375,
+    "latency_median_ms": 53.8153975,
+    "latency_p90_ms": 55.748492899999995,
+    "latency_p95_ms": 57.10838699999999,
+    "latency_p99_ms": 58.39016261,
+    "latency_std_ms": 1.83586697986011,
+    "hz": 18.58215728206134
+  },
+  {
+    "scope": "decoded-rgb-to-actions",
+    "precision": "fp32",
+    "blocks": [
+      "decoded-rgb-to-actions-fp32-a",
+      "decoded-rgb-to-actions-fp32-b"
+    ],
+    "total_calls": 160,
+    "case_count": 8,
+    "agreement_per_block": 8.0,
+    "max_abs_linear_delta_m_s": 0.0,
+    "max_abs_angular_delta_rad_s": 0.0,
+    "first_linear_mae_m_s": 0.0,
+    "first_angular_mae_rad_s": 0.0,
+    "min_horizon_cosine": 1.0,
+    "peak_torch_allocated_mb": 731.22304,
+    "bearing_matches_per_block": [
+      4,
+      4
+    ],
+    "latency_mean_ms": 58.25555165625,
+    "latency_median_ms": 58.132588,
+    "latency_p90_ms": 59.8436332,
+    "latency_p95_ms": 60.78903029999999,
+    "latency_p99_ms": 64.46186348,
+    "latency_std_ms": 1.7115644362096263,
+    "hz": 17.165745951574284
+  },
+  {
+    "scope": "model-only",
+    "precision": "amp-fp16",
+    "blocks": [
+      "model-only-amp-fp16-a",
+      "model-only-amp-fp16-b"
+    ],
+    "total_calls": 160,
+    "case_count": 8,
+    "agreement_per_block": 8.0,
+    "max_abs_linear_delta_m_s": 0.00028927624225616455,
+    "max_abs_angular_delta_rad_s": 0.0011881589889526367,
+    "first_linear_mae_m_s": 8.30360222607851e-05,
+    "first_angular_mae_rad_s": 0.00015126168727874756,
+    "min_horizon_cosine": 0.9999874631556618,
+    "peak_torch_allocated_mb": 867.93216,
+    "bearing_matches_per_block": [
+      4,
+      4
+    ],
+    "latency_mean_ms": 46.83538710625,
+    "latency_median_ms": 46.5648875,
+    "latency_p90_ms": 47.7747765,
+    "latency_p95_ms": 48.68762565,
+    "latency_p99_ms": 51.81097809999999,
+    "latency_std_ms": 1.1118607475388587,
+    "hz": 21.35137684954789
+  },
+  {
+    "scope": "model-only",
+    "precision": "fp32",
+    "blocks": [
+      "model-only-fp32-a",
+      "model-only-fp32-b"
+    ],
+    "total_calls": 160,
+    "case_count": 8,
+    "agreement_per_block": 8.0,
+    "max_abs_linear_delta_m_s": 0.0,
+    "max_abs_angular_delta_rad_s": 0.0,
+    "first_linear_mae_m_s": 0.0,
+    "first_angular_mae_rad_s": 0.0,
+    "min_horizon_cosine": 1.0,
+    "peak_torch_allocated_mb": 735.441408,
+    "bearing_matches_per_block": [
+      4,
+      4
+    ],
+    "latency_mean_ms": 51.058009025,
+    "latency_median_ms": 50.610295,
+    "latency_p90_ms": 53.3233067,
+    "latency_p95_ms": 54.34396099999999,
+    "latency_p99_ms": 55.32359933,
+    "latency_std_ms": 1.3943247937858934,
+    "hz": 19.585565890561085
+  }
+]

@@ -1,0 +1,90 @@
+{
+  "arms": {
+    "legacy": {
+      "text_source_sha256": "654fa4f4c26f01f1c99451c1d1ed3ef9f2a470f065cf1c3681b73673963f8a48",
+      "model_files_bytes": 507823930,
+      "peak_allocated_bytes": [
+        680632320,
+        680632320
+      ],
+      "peak_reserved_bytes": [
+        742391808,
+        742391808
+      ],
+      "timing": {
+        "hit": {
+          "calls": 80,
+          "block_means_ms": [
+            11.992677025,
+            12.210955675
+          ],
+          "latency_mean_ms": 12.10181635,
+          "latency_median_ms": 12.5398505,
+          "latency_p90_ms": 12.8496256,
+          "latency_p95_ms": 13.168303550000001,
+          "latency_p99_ms": 14.092905299999996,
+          "latency_std_ms": 0.7908349929596266,
+          "hz": 82.63222404626889
+        },
+        "miss": {
+          "calls": 80,
+          "block_means_ms": [
+            34.812670975,
+            34.857604
+          ],
+          "latency_mean_ms": 34.8351374875,
+          "latency_median_ms": 35.0517295,
+          "latency_p90_ms": 35.6297657,
+          "latency_p95_ms": 35.81621765,
+          "latency_p99_ms": 36.20103609,
+          "latency_std_ms": 0.7365318744551723,
+          "hz": 28.70664714209419
+        }
+      }
+    },
+    "compact": {
+      "text_source_sha256": "020b4a47d81ed869a183ef3b78c382da3d894fcb18da5cd4477f05223a60cafa",
+      "model_files_bytes": 308075513,
+      "peak_allocated_bytes": [
+        328710656,
+        328710656
+      ],
+      "peak_reserved_bytes": [
+        343932928,
+        343932928
+      ],
+      "timing": {
+        "hit": {
+          "calls": 80,
+          "block_means_ms": [
+            11.99534135,
+            12.021009875
+          ],
+          "latency_mean_ms": 12.0081756125,
+          "latency_median_ms": 12.382146,
+          "latency_p90_ms": 12.8506132,
+          "latency_p95_ms": 12.910506700000001,
+          "latency_p99_ms": 13.074870979999998,
+          "latency_std_ms": 0.7410471738673508,
+          "hz": 83.27659690111814
+        },
+        "miss": {
+          "calls": 80,
+          "block_means_ms": [
+            36.17903935,
+            35.5104178
+          ],
+          "latency_mean_ms": 35.844728575,
+          "latency_median_ms": 35.940324000000004,
+          "latency_p90_ms": 37.047649299999996,
+          "latency_p95_ms": 37.1434036,
+          "latency_p99_ms": 37.46361760999999,
+          "latency_std_ms": 0.9113088683762327,
+          "hz": 27.898104958659186
+        }
+      }
+    }
+  },
+  "peak_bytes_saved": 351921664,
+  "model_file_bytes_saved": 199748417
+}

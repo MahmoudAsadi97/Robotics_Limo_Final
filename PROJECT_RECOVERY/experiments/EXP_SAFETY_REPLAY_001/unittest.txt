@@ -1,0 +1,11 @@
+test_actuation_bounds_and_slowdown (test_replay_gate.ReplayTests) ... ok
+test_blind_sector_front_and_turn (test_replay_gate.ReplayTests) ... ok
+test_close_point_overrides_policy_and_latches (test_replay_gate.ReplayTests) ... ok
+test_instruction_and_uniqueness (test_replay_gate.ReplayTests) ... ok
+test_malformed_action_or_scan (test_replay_gate.ReplayTests) ... ok
+test_time_and_source_faults (test_replay_gate.ReplayTests) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.005s
+
+OK

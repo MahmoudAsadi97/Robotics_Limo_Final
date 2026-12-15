@@ -1,0 +1,19 @@
+{"stage": "verify_isolation", "monotonic_ns": 7988098017714}
+{"stage": "build_native_probe", "monotonic_ns": 7988112924559}
+{"stage": "native_probe", "monotonic_ns": 7988336192060}
+{"stage":"open_nonblocking","monotonic_ns":7988339772887}
+{"stage":"query_capabilities","monotonic_ns":7988412888633}
+{"stage":"set_format","monotonic_ns":7988412933787}
+{"stage":"set_rate","monotonic_ns":7988418857925}
+{"stage":"request_buffers","monotonic_ns":7988424857618}
+{"stage":"query_buffer","monotonic_ns":7988425039032}
+{"stage":"queue_buffer","monotonic_ns":7988425102811}
+{"stage":"query_buffer","monotonic_ns":7988425116731}
+{"stage":"queue_buffer","monotonic_ns":7988425139708}
+{"stage":"query_buffer","monotonic_ns":7988425145884}
+{"stage":"queue_buffer","monotonic_ns":7988425166845}
+{"stage":"stream_on","monotonic_ns":7988425172669}
+{"stage":"poll_frame_max_4000ms","monotonic_ns":7988642919438}
+frame poll result=0 events=0x0
+{"stage":"stream_off","monotonic_ns":7992647053959}
+{"stage":"closed","monotonic_ns":7992800283194}

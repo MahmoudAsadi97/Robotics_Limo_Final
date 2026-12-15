@@ -1,0 +1,87 @@
+{
+  "scan_sha256": "15f85b1e22e5cf9c8f31f2905d882e902d19f609fa744e478bd06ead86ee8ed7",
+  "scans": 51,
+  "angle_limits_deg": [
+    [
+      -110.0,
+      110.0
+    ]
+  ],
+  "max_gap_allowed_deg": 5.0,
+  "observed_front": {
+    "front_unobserved": 51
+  },
+  "observed_turn": {
+    "turn_sweep_unobserved": 51
+  },
+  "simulated_all_rays_valid": {
+    "front_covered": 51,
+    "turn_turn_sweep_unobserved": 51
+  },
+  "samples": [
+    {
+      "sample": 1,
+      "scan_index": 14,
+      "front_reason": "front_unobserved",
+      "requested_reason": "turn_sweep_unobserved",
+      "front_gap_deg": 10.6294,
+      "full_sector_gap_deg": 73.3566
+    },
+    {
+      "sample": 2,
+      "scan_index": 18,
+      "front_reason": "front_unobserved",
+      "requested_reason": "turn_sweep_unobserved",
+      "front_gap_deg": 16.5035,
+      "full_sector_gap_deg": 74.1958
+    },
+    {
+      "sample": 3,
+      "scan_index": 21,
+      "front_reason": "front_unobserved",
+      "requested_reason": "turn_sweep_unobserved",
+      "front_gap_deg": 9.2308,
+      "full_sector_gap_deg": 74.1958
+    },
+    {
+      "sample": 4,
+      "scan_index": 24,
+      "front_reason": "front_unobserved",
+      "requested_reason": "turn_sweep_unobserved",
+      "front_gap_deg": 9.7902,
+      "full_sector_gap_deg": 74.1958
+    },
+    {
+      "sample": 5,
+      "scan_index": 27,
+      "front_reason": "front_unobserved",
+      "requested_reason": "turn_sweep_unobserved",
+      "front_gap_deg": 8.3916,
+      "full_sector_gap_deg": 74.1958
+    },
+    {
+      "sample": 6,
+      "scan_index": 30,
+      "front_reason": "front_unobserved",
+      "requested_reason": "turn_sweep_unobserved",
+      "front_gap_deg": 10.6294,
+      "full_sector_gap_deg": 73.3566
+    },
+    {
+      "sample": 7,
+      "scan_index": 33,
+      "front_reason": "front_unobserved",
+      "requested_reason": "turn_sweep_unobserved",
+      "front_gap_deg": 10.6294,
+      "full_sector_gap_deg": 73.3566
+    },
+    {
+      "sample": 8,
+      "scan_index": 36,
+      "front_reason": "front_unobserved",
+      "requested_reason": "turn_sweep_unobserved",
+      "front_gap_deg": 10.6294,
+      "full_sector_gap_deg": 73.3566
+    }
+  ]
+}

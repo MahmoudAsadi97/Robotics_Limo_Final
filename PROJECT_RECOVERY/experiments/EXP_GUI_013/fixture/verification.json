@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "receipt_sha256": "efe618dda1171cf79633b4706e667af518840286f91b699edaddca72e5c75c5a",
+  "source_sha256": {
+    "PROJECT_RECOVERY/experiments/EXP_GUI_013/preview.py": "07a81dd9f170f4363518fa0002909a96ca73a648327cd528c2d0af7b61e2abb1",
+    "PROJECT_RECOVERY/experiments/EXP_GUI_013/preview_precheck.py": "311fc5a3cd05d5da4cb7ed6785502e392048dd7c5f11fecdfc8e21de1644d24c",
+    "PROJECT_RECOVERY/experiments/EXP_GUI_013/viewer.py": "a13f2f9ea7cef80e83e251ca11de8909e85ff9e3cc25129b16176dcc5fe45988",
+    "PROJECT_RECOVERY/experiments/EXP_VLA_006/run_stages.py": "09b32f7f5bb17189dda1a42a46d977ed8e03cd0ce1dfca11f933c84501c532b9"
+  }
+}

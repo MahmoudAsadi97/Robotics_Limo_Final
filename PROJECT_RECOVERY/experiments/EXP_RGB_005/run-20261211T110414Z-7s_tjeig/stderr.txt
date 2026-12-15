@@ -1,0 +1,21 @@
+{"stage": "verify_isolation", "monotonic_ns": 8234598276366}
+{"stage": "build_native_probe", "monotonic_ns": 8234613107561}
+{"stage": "native_probe", "monotonic_ns": 8234883802841}
+{"stage":"open_nonblocking","monotonic_ns":8234887219797}
+{"stage":"query_capabilities","monotonic_ns":8234957017439}
+{"stage":"set_format","monotonic_ns":8234957075873}
+{"stage":"set_rate","monotonic_ns":8234962709518}
+{"stage":"request_buffers","monotonic_ns":8234968204885}
+{"stage":"query_buffer","monotonic_ns":8234968632421}
+{"stage":"queue_buffer","monotonic_ns":8234968710792}
+{"stage":"query_buffer","monotonic_ns":8234968724744}
+{"stage":"queue_buffer","monotonic_ns":8234968754249}
+{"stage":"query_buffer","monotonic_ns":8234968760586}
+{"stage":"queue_buffer","monotonic_ns":8234968791659}
+{"stage":"stream_on","monotonic_ns":8234968797963}
+{"stage":"poll_frame_max_4000ms","monotonic_ns":8235151832841}
+{"stage":"dequeue_one_frame","monotonic_ns":8235420081631}
+{"stage":"decode_mjpeg","monotonic_ns":8235424184276}
+{"stage":"frame_digest_completed","monotonic_ns":8235431674949}
+{"stage":"stream_off","monotonic_ns":8235431698021}
+{"stage":"closed","monotonic_ns":8235530553583}

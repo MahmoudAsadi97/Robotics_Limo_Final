@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "experiment": "EXP_SCAN_009",
+  "checks": {
+    "approval": true,
+    "rehearsal": true,
+    "host": true,
+    "image": true,
+    "workspace": true,
+    "free_space": true,
+    "scanner_identity": true,
+    "visible_owners": true,
+    "controllers": true
+  },
+  "host": "limo003367",
+  "ssh_session": true,
+  "git_root": "/home/student/limo_nav_mahmoud_session",
+  "branch": "Mahmoud_Dev",
+  "git_head": "2c283be2e0b202f9082fa290ce66c932dfc38791",
+  "remote": "https://github.com/mahmoud-oscar-tofa/limo_nav.git",
+  "image": "sha256:ba683c62c16e853ba6bd3fce0d8a1d0bbda43ef8a0ee53dab5e98bc6bef1a4fa",
+  "scanner": {
+    "alias": "/dev/ydlidar",
+    "tty": "/dev/ttyUSB0",
+    "char_numbers": "188:0",
+    "gid": 20,
+    "usb_node": "/dev/bus/usb/001/009",
+    "usb_port": "1-2.4",
+    "usb_vid": "10c4",
+    "usb_pid": "ea60",
+    "usb_model": "CP2102 USB to UART Bridge Controller",
+    "driver": "cp210x"
+  },
+  "free_bytes": 18945744896,
+  "owner_pids": "",
+  "owner_diagnostics": "",
+  "fuser_exit": 1,
+  "matching_processes": [],
+  "active_services": "",
+  "conflicting_containers": [],
+  "fixture": {
+    "verification_sha256": "a6a380f1603ceb793541499bab26080d0ae092842e5d0e55be87fa6e54e78e81",
+    "output_sha256": "926ea9b6a253f3b2f907e03d6f4a2d986a991aa61dd3145772c18901e99903e5"
+  },
+  "proposal_sha256": "7094181d71e9427607fb656b8e9c44bb2eaf7c863ccdff760b8796d255328742",
+  "approval_sha256": "05673b8246ca4d0d9a1fac990d9e46d706947c4a5b1b550bc3e0989dcdef5f2d",
+  "checked_utc": "2026-12-11T11:35:20.955227+00:00"
+}

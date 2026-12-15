@@ -1,0 +1,52 @@
+{
+  "directory": "live-20261211T121946Z-28h37wzm",
+  "total_scans": 52,
+  "available_scans": 19,
+  "replay_gate": {
+    "decision": "stop",
+    "reason": "emergency_stop_or_unknown",
+    "evaluated_m_s": 0.0,
+    "evaluated_rad_s": 0.0
+  },
+  "camera_sequence": 2,
+  "camera_dequeue_age_ms": 32.06301,
+  "inference_ms": 23.931106,
+  "frame_age_at_decision_ms": 184.22263,
+  "scan_minus_frame_ms": 36.443839,
+  "scan_age_at_decision_ms": [
+    147.775895,
+    147.781687
+  ],
+  "time_limits_met": true,
+  "vetoes": [
+    "target_unverified",
+    "drive_source_authority_unverified",
+    "emergency_stop_state_unknown",
+    "turn_sweep_unobserved"
+  ],
+  "output_pairs": 24,
+  "publications": 0,
+  "decision_sha256": "568bea8e9541503473e79b27d2eabc355826db6cd0d6d632189452954eaf76ca",
+  "first_pair": [
+    0.15925472974777222,
+    -0.025994598865509033
+  ],
+  "stamp_source_replay": {
+    "intent": null,
+    "vetoes": [
+      "turn_sweep_unobserved",
+      "target_unverified",
+      "authority_snapshot_missing_stale_or_future",
+      "drive_source_authority_unverified",
+      "emergency_stop_active_or_unknown"
+    ],
+    "source_ros_bounds_ns": [
+      1796991605371454265,
+      1796991605371462057
+    ],
+    "source_age_at_handoff_ns": 184222630,
+    "evaluated_monotonic_ns": 12708817358630,
+    "publications": 0
+  },
+  "checksum_error_log_lines": 1
+}

@@ -1,0 +1,43 @@
+{
+  "provenance": "synthetic",
+  "manifest_sha256": "ec0cfd1902743f5f45f4957ec54b9a4ef56e740b729474dd830ec74fd2e0a199",
+  "weights_sha256": "9215e0928caccc568210a636a1aef1db13aca0d35115a34159687d6be899ec73",
+  "device": "cpu",
+  "checkpoint_source": "locally_trained",
+  "units": [
+    "m/s",
+    "rad/s"
+  ],
+  "per_trajectory": [
+    {
+      "trajectory_id": "synthetic0",
+      "group_id": "g0",
+      "windows": 1,
+      "first_action_mae": [
+        0.12615153193473816,
+        0.12288687378168106
+      ],
+      "horizon_mae": [
+        0.06018250808119774,
+        0.09751065820455551
+      ]
+    },
+    {
+      "trajectory_id": "synthetic3",
+      "group_id": "g0",
+      "windows": 1,
+      "first_action_mae": [
+        0.2903422713279724,
+        0.033706702291965485
+      ],
+      "horizon_mae": [
+        0.18368494510650635,
+        0.07938443869352341
+      ]
+    }
+  ],
+  "macro_horizon_mae": [
+    0.12193372659385204,
+    0.08844754844903946
+  ]
+}

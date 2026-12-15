@@ -1,0 +1,57 @@
+{
+  "time_utc": "2026-12-11T10:57:39.322889+00:00",
+  "host": "limo003367",
+  "ssh_context": true,
+  "workspace": "/home/student/limo_nav_mahmoud_session",
+  "git_head": "2c283be2e0b202f9082fa290ce66c932dfc38791",
+  "branch": "Mahmoud_Dev",
+  "usb_id": [
+    "2bc5",
+    "0557"
+  ],
+  "video_index": "0",
+  "video_name": "Dabai DC1: Dabai DC1",
+  "device": [
+    81,
+    0
+  ],
+  "device_group": 44,
+  "free_bytes": 19028672512,
+  "source_sha256": {
+    "capture.py": "787c5233002461b0d73171ecc3d9c494823bd2c82124aa194edcfefdba2c644d",
+    "run.sh": "7eda35d878b187b752df2740ae33ee639505996a923948377577c05174a7e0a6"
+  },
+  "device_owner_query": {
+    "code": 1,
+    "out": "",
+    "err": ""
+  },
+  "known_controller_processes": [],
+  "services": {
+    "code": 0,
+    "out": "",
+    "err": ""
+  },
+  "running_containers": {
+    "code": 0,
+    "out": "",
+    "err": ""
+  },
+  "image": "sha256:75078d6ed68c0018eae1059954509fb9ee7721e0c8497e16b244a1c5d7f69401",
+  "dry_check": {
+    "experiment": "EXP_RGB_003",
+    "mode": "check",
+    "opencv": "4.6.0",
+    "backend": "V4L2",
+    "camera_node_visible": false,
+    "frames_read": 0
+  },
+  "checks": {
+    "identity": true,
+    "sources": true,
+    "video": true,
+    "no_reported_owners": true,
+    "no_competing_controller": true,
+    "logging_and_dry_run": true
+  }
+}

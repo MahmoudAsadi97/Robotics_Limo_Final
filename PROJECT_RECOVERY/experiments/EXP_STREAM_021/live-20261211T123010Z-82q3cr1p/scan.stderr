@@ -1,0 +1,32 @@
+{"isolation": "verified", "mode": "capture-approved", "scanner": {"tty": "ttyUSB0", "device": [188, 0], "vid_pid": "10c4:ea60", "usb_port": "1-2.4"}, "effective_uid": 1001, "local_deadline_s": 30}
+EXP_STREAM_021_SCAN_READY {"stamp_ns":1796992227653116000,"ros_now_ns":1796992227667411435,"receipt_ns":13330929067722}
+[INFO] [1796992224.061689567] [stationary_stream_021.ydlidar_ros2_driver_node]: [YDLIDAR INFO] Current ROS Driver Version: 1.0.1
+
+[2026-12-11 12:30:24][info] SDK initializing
+[2026-12-11 12:30:24][info] SDK has been initialized
+[2026-12-11 12:30:24][info] SDK Version: 1.2.20
+[2026-12-11 12:30:24][info] Connect elapsed time 11 ms
+[2026-12-11 12:30:24][info] Lidar successfully connected [/dev/ydlidar:230400]
+[2026-12-11 12:30:24][info] Lidar running correctly! The health status good
+[2026-12-11 12:30:24][info] Current Lidar Model Code 151
+[2026-12-11 12:30:24][info] Baseplate device info
+Firmware version: 1.2
+Hardware version: 1
+Model: Tmini Plus
+Serial: 2025042400090286
+[2026-12-11 12:30:24][info] Current scan frequency: 10.00Hz
+[2026-12-11 12:30:24][info] Current scan frequency: 10.00Hz
+[2026-12-11 12:30:24][info] Check status, Elapsed time 870 ms
+[2026-12-11 12:30:24][info] Lidar init success, elapsed time [881]ms
+[2026-12-11 12:30:27][info] [YDLIDAR] Create thread 0x92FDE000
+[2026-12-11 12:30:27][info] Successed to start the lidar, elapsed time 2709 ms
+[2026-12-11 12:30:27][info] Scan Frequency: 10.00Hz
+[2026-12-11 12:30:27][info] Fixed Size: 430
+[2026-12-11 12:30:27][info] Sample Rate: 4.00K
+[2026-12-11 12:30:27][info] Successed to check the lidar, elapsed time 0 ms
+[2026-12-11 12:30:27][info] Lidar has started!
+[0;31m[2026-12-11 12:30:27][error] Checksum error 0xCFC2 != 0x4350
+[0m[INFO] [1796992232.668082358] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [1796992232.740998238] [stationary_stream_021.ydlidar_ros2_driver_node]: [YDLIDAR INFO] Now YDLIDAR is stopping .......
+[2026-12-11 12:30:32][info] Lidar has stopped!
+

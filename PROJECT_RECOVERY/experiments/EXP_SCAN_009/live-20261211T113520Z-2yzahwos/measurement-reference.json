@@ -1,0 +1,22 @@
+{
+  "added_utc": "2026-12-11T11:44:26.722646+00:00",
+  "experiment": "EXP_SCAN_009",
+  "operator_clarification": "we can accept the measurement, because i measured the distance between the wheels and the objects, the LiDar might be inside the robot with a bit distance. accept the measurements and lets move to next part",
+  "tape_origin": "wheels",
+  "scan_origin": "laser_link",
+  "wheel_reference_points": "unspecified",
+  "wheel_to_scanner_offset_m": null,
+  "wheel_to_box_interval_m": [
+    0.95,
+    1.0
+  ],
+  "wheel_to_wall_interval_m": [
+    0.35,
+    0.4
+  ],
+  "scanner_front_central_ray_m": 1.08,
+  "scanner_left_central_ray_m": 0.5,
+  "operator_disposition": "accepted for progression",
+  "archived_landmark_score": "geometry_inconclusive",
+  "metric_calibration": "not evaluated with common origin"
+}

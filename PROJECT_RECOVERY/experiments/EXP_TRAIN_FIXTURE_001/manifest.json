@@ -1,0 +1,57 @@
+{
+  "format_version": 1,
+  "provenance": "synthetic",
+  "horizon": 24,
+  "period_ns": 333000000,
+  "clock": "MCAP recorder log_time ns",
+  "topics": [
+    "/rgb",
+    "/action",
+    "/instruction"
+  ],
+  "max_action_age_ms": 100,
+  "seed": 42,
+  "index_sha256": "8df833f9ba3c63ea7e0f570ced6719ad428064f7a171eda7b0a6c1139a0b129d",
+  "trajectories": [
+    {
+      "trajectory_id": "synthetic0",
+      "group_id": "g0",
+      "bag_sha256": "4195aed9af56187fbf56224d06460403fbd1b1e534a3c084228415de39faab16",
+      "instruction": "Approach the cup.",
+      "split": "test",
+      "frames": 24,
+      "windows": 1,
+      "windows_sha256": "d7691a3a4bdd1e6f6adda17605a403c81c48c946bc899ff7d04233a90924f8b4"
+    },
+    {
+      "trajectory_id": "synthetic1",
+      "group_id": "g1",
+      "bag_sha256": "2ef7900e36021657d2cfa633b909d13403976df6fe3cb7c8aa475a8d90f84a90",
+      "instruction": "Approach the cup.",
+      "split": "train",
+      "frames": 24,
+      "windows": 1,
+      "windows_sha256": "19850941562d8a439acdc42d440974a747db6dce5e21e2ae09d88acdee4a8e9c"
+    },
+    {
+      "trajectory_id": "synthetic2",
+      "group_id": "g2",
+      "bag_sha256": "d78dbaefda2b92eaa05abb6e807564bdb71175daeddc7152b313044fc306580c",
+      "instruction": "Approach the cup.",
+      "split": "validation",
+      "frames": 24,
+      "windows": 1,
+      "windows_sha256": "c3f49181c1bd3eaa7625b27efd2b3eec5021c9f23d079de3d4cf94656df511d0"
+    },
+    {
+      "trajectory_id": "synthetic3",
+      "group_id": "g0",
+      "bag_sha256": "74ac56a59ce3378f0be45b3482d3c6994ff4b70ae0274f9391f0401f4ef2f332",
+      "instruction": "Approach the cup.",
+      "split": "test",
+      "frames": 24,
+      "windows": 1,
+      "windows_sha256": "205692d62073a34762bae8e2e88e8328c6c704d27506c67df2b40ef167bece30"
+    }
+  ]
+}

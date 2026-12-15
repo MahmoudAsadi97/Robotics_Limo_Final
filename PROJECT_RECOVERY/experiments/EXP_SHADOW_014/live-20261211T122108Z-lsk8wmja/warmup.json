@@ -1,0 +1,1 @@
+{"event":"policy_ready","experiment":"EXP_SHADOW_014","mode":"capture-approved","ready_monotonic_ns":12783424206490,"ready_unix_ns":1796991680162535515,"warmup":"one generated black frame, discarded","prompt":"chair","load_and_hash_ms":8160.644864,"synthetic_warmup_ms":198.045946}

@@ -1,0 +1,8 @@
+{
+  "reference": "EXP_EDGE_20261211_LELAN/blocks/model-only-fp32-a",
+  "same_bearings": 8,
+  "max_abs_action_error": [
+    0.001088365912437439,
+    0.004734158515930176
+  ]
+}

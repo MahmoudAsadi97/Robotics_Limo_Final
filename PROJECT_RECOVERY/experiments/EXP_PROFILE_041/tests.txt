@@ -1,0 +1,78 @@
+test_signed_sectors_wrap_unknown_beams_and_latest_veto (test_course_clearance.ClearanceTests) ... ok
+test_elapsed_limit_and_clock_step (test_course_export.CameraSamplerTest) ... ok
+test_late_depth_matches_older_color_within_window (test_course_export.CameraSamplerTest) ... ok
+test_outliers_do_not_block_following_valid_samples (test_course_export.CameraSamplerTest) ... ok
+test_live_grid_discovery_and_withdrawal (test_course_telemetry.DashboardTelemetryTest) ... ok
+test_only_real_samples_create_dashboard_publisher (test_course_telemetry.DashboardTelemetryTest) ... ok
+test_round_trip (test_course_telemetry.DashboardTelemetryTest) ... ok
+test_camera_projection (test_final_course.FinalCourseTests) ... ok
+test_close_ranges_and_one_frame_outlier (test_final_course.FinalCourseTests) ... ok
+test_lost_or_missing_box_has_no_drive_goal (test_final_course.FinalCourseTests) ... ok
+test_multiple_candidates_in_same_box_gate (test_final_course.FinalCourseTests) ... ok
+test_rejection_does_not_send_return (test_final_course.FinalCourseTests) ... ok
+test_return_requires_measured_home (test_final_course.FinalCourseTests) ... ok
+test_change_clears_old_detection (test_hallway.Display) ... ok
+test_frame_pairing (test_hallway.Display) ... ok
+test_log_preserves_raw_rows_and_measured_candidates (test_hallway.Display) ... ok
+test_overlap_conflict_and_range (test_hallway.Display) ... ok
+test_scanner_coordinates (test_hallway.Display) ... ok
+test_sensor_socket (test_hallway.Display) ... ok
+test_environment_is_simulation_only (test_hallway.SceneRequests) ... ok
+test_failed_or_late_model_does_not_restart_timer (test_hallway.StationaryTimer) ... Detector Model ready after session deadline
+ok
+test_graph_snapshot_never_launches_mission (test_hallway.StationaryTimer) ... {"status": "blocked", "issues": ["missing map"], "target": "black box", "checked_at": 1797248554.869502}
+{"status": "unarmed", "issues": [], "target": "black box", "checked_at": 1797248554.872257}
+{"status": "unavailable", "issues": ["Readiness check failed. inconsistent readiness response"], "target": "black box", "checked_at": 1797248554.8860784}
+ok
+test_long_sessions_keep_launch_deadline (test_hallway.StationaryTimer) ... ok
+test_shutdown_drains_remaining_packets (test_hallway.StationaryTimer) ... ok
+test_ten_seconds_from_ready (test_hallway.StationaryTimer) ... Model ready. Starting 10-second stationary test.
+Stationary phase complete. Checking the separate navigation graph.
+ok
+test_bearing_changes_map_goal (test_integration.HandoffTest) ... ok
+test_color_unverified (test_integration.HandoffTest) ... ok
+test_hash_and_prompt_binding (test_integration.HandoffTest) ... ok
+test_map_row_direction_and_unknown_value (test_integration.HandoffTest) ... ok
+test_multiple_candidates_are_ambiguous (test_integration.HandoffTest) ... ok
+test_unevidenced_attribute_and_absent_target (test_integration.HandoffTest) ... ok
+test_unsupported_text (test_integration.HandoffTest) ... ok
+test_scoped_stop (test_mission_stop.StopTest) ... ok
+test_empty_scene (test_nearest_box.CameraRangeTest) ... ok
+test_overlapping_range_intervals_prevent_selection (test_nearest_box.CameraRangeTest) ... ok
+test_smaller_and_lower_scoring_box_can_be_closer (test_nearest_box.CameraRangeTest) ... ok
+test_unmeasured_candidate_prevents_selection (test_nearest_box.CameraRangeTest) ... ok
+test_first_view_is_independent_of_unseen_object (test_online_map.OnlineMap) ... ok
+test_grid_is_current (test_online_map.OnlineMap) ... ok
+test_occluded_cells_and_separate_runs (test_online_map.OnlineMap) ... ok
+test_same_instruction_different_rooms (test_online_map.OnlineMap) ... ok
+test_config_data_only (test_robot_profile.ProfileTests) ... ok
+test_known_units (test_robot_profile.ProfileTests) ... ok
+test_mismatch (test_robot_profile.ProfileTests) ... ok
+test_offline_images (test_robot_profile.ProfileTests) ... ok
+test_unknown_unit_inventory_only (test_robot_profile.ProfileTests) ... ok
+test_clipping_and_threshold (test_scene_probe.SceneTest) ... ok
+test_failed_precheck_never_captures (test_scene_probe.SceneTest) ... ok
+test_prompts (test_scene_probe.SceneTest) ... ok
+test_reject_invalid (test_scene_probe.SceneTest) ... ok
+test_absence_returns (test_search_course.MissionTests) ... ok
+test_ambiguity_after_confirmation (test_search_course.MissionTests) ... ok
+test_blocked_return (test_search_course.MissionTests) ... ok
+test_instruction (test_search_course.MissionTests) ... ok
+test_lost_during_approach_no_return (test_search_course.MissionTests) ... ok
+test_no_blind_approach (test_search_course.MissionTests) ... ok
+test_no_success_when_nav_drifts (test_search_course.MissionTests) ... ok
+test_occlusion_and_reverse_route (test_search_course.MissionTests) ... ok
+test_radius_and_reserve (test_search_course.MissionTests) ... ok
+test_unknown_cells_and_rotated_origin (test_search_course.MissionTests) ... ok
+test_visible_at_home (test_search_course.MissionTests) ... ok
+test_black_box_filters (test_search_course.PerceptionTests) ... ok
+test_other_name_score_depth (test_search_course.PerceptionTests) ... ok
+test_search_only_bridge (test_search_course.PerceptionTests) ... ok
+test_hold_before_search (test_search_course.StationaryPhase) ... ok
+test_no_search_on_fault_during_hold (test_search_course.StationaryPhase) ... ok
+test_rotated_grid_and_mismatched_frames (test_view_grid.DisplayPathTest) ... ok
+
+----------------------------------------------------------------------
+Ran 67 tests in 4.005s
+
+OK

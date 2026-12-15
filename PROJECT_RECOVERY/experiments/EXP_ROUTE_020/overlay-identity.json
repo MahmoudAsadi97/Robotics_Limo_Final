@@ -1,0 +1,67 @@
+{
+  "image": "sha256:ba683c62c16e853ba6bd3fce0d8a1d0bbda43ef8a0ee53dab5e98bc6bef1a4fa",
+  "files": {
+    "run.sh": "ca52a9754913aab336c032c9f3c3a6f81310ff6ac0de3233060848b91c342c51",
+    "run-patched.sh": "5fda08cccbf53058dc5fac71e818ce56c677f87175b168224cf07e6206a66325",
+    "route.py": "dcbce3f032a0def406adfffe278484af4bc5458a21a12e2882a8d9778b722828",
+    "shutdown-harness.patch": "59a5e7afe6376ea2ea3f2c72f82a106517bbf2918310755be180c5b4c82b8136",
+    "orderly-shutdown.patch": "718b3e0cd46099585f3e56aaf5615edede294b7d193db4a1f4df0f015b654f21",
+    "attempt-patched-1/revision.patch": "16f3d0b77ce6b8491a63112b02d2b8b05bd1373628b6b25559fb89486bb3cc8d"
+  },
+  "attempts": [
+    {
+      "directory": "attempt-1",
+      "source_patch": null,
+      "wrapper_exit": 0,
+      "route_result": true,
+      "driver_exit": -6,
+      "binary_sha256": "8095ac10c0b140f029c86d79094b41d31aa84771e72c702dba1df4567ca0cf5e",
+      "last_pre_sigint_packet": "550e011100000000000000000000",
+      "extra_frames_during_shutdown": [],
+      "result_sha256": "245ae4a69a6f955818f54c6a3bc8b8ddf30a571f3f4541391926165fb1ef0ee6",
+      "log_sha256": "173ae437501d2c5706d30d9e6a735c9f64bc2f8829c206d5f102448a9b157b26"
+    },
+    {
+      "directory": "attempt-patched-1",
+      "source_patch": "attempt-patched-1/revision.patch",
+      "wrapper_exit": 1,
+      "route_result": false,
+      "driver_exit": -6,
+      "binary_sha256": "9db66afc484fce1ad9449938cfdf946618e5019d8ee3cdd1ef39d227fbd18361",
+      "last_pre_sigint_packet": "550e01110064ffce000000000031",
+      "extra_frames_during_shutdown": [
+        "550e011100000000000000000000"
+      ],
+      "result_sha256": "256729df11b44900d1a7cdd2f8f44fb698b972da7899f213eecbdf1d89cc805b",
+      "log_sha256": "9314f42b2bc03924535e5eb1d7e256d8d1d6070a8745aa205f30bad67e5cafe3"
+    },
+    {
+      "directory": "attempt-patched-2",
+      "source_patch": "orderly-shutdown.patch",
+      "wrapper_exit": 127,
+      "route_result": true,
+      "driver_exit": 0,
+      "binary_sha256": "338a128d398f7e05b93b81a73c243dddd4a7082c2a981a210d625ef596f1d62c",
+      "last_pre_sigint_packet": "550e01110064ffce000000000031",
+      "extra_frames_during_shutdown": [
+        "550e011100000000000000000000"
+      ],
+      "result_sha256": "8391a497355d1e57d3e77836508dea5668df5866aba5f1b2b583ec30a84e6450",
+      "log_sha256": "5e648937ad83f2c20634d8fb437de6f4b0a167f81f2644dabf999b101b4ef17a"
+    },
+    {
+      "directory": "attempt-patched-3",
+      "source_patch": "orderly-shutdown.patch",
+      "wrapper_exit": 0,
+      "route_result": true,
+      "driver_exit": 0,
+      "binary_sha256": "338a128d398f7e05b93b81a73c243dddd4a7082c2a981a210d625ef596f1d62c",
+      "last_pre_sigint_packet": "550e01110064ffce000000000031",
+      "extra_frames_during_shutdown": [
+        "550e011100000000000000000000"
+      ],
+      "result_sha256": "abd4f0a7b97fc08dd5bbc486e517b838ad78f387e5c637f1c0aa4b28fc1cca71",
+      "log_sha256": "70353cf4a92d684caab8739b8d60faa71679a729db27ccc54dcb50b599af0171"
+    }
+  ]
+}

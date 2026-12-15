@@ -1,0 +1,5 @@
+/bench/lelan_trt.py:25: DeprecationWarning: Use get_tensor_shape instead.
+  if tuple(self.engine.get_binding_shape(name)) != shape or self.engine.get_binding_dtype(name) != trt.float32:
+/bench/lelan_trt.py:25: DeprecationWarning: Use get_tensor_dtype instead.
+  if tuple(self.engine.get_binding_shape(name)) != shape or self.engine.get_binding_dtype(name) != trt.float32:
+{"runtime": "trt", "model_sha256": "a96727c4667b6ec8c1fc2c0f84d75ed788def1e5e6bb90e19ca1a282fe1d91d0", "model_bytes": 54315010, "scope": "device-resident RGB and cached FP32 instruction embedding to GPU actions", "reference_sha256": "95875a7011f8b7718bcc2d5407767b9025009a133285f522eedd67fa44c23ac6", "cases": 8, "max_linear_error_m_s": 0.0006971508264541626, "max_angular_error_rad_s": 0.002458810806274414, "matches_fp32": 8, "bearing_matches": 4, "runs": 80, "warmup": 16, "latency_mean_ms": 5.7475392, "latency_median_ms": 5.818085, "latency_p90_ms": 5.8872006, "latency_p95_ms": 6.0521176, "latency_p99_ms": 6.751930389999993, "latency_std_ms": 0.2934584141543057, "hz": 173.98750407826708}

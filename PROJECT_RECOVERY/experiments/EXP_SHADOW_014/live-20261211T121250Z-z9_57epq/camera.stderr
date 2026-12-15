@@ -1,0 +1,21 @@
+{"stage": "verify_isolation", "monotonic_ns": 12291638791521}
+{"stage": "build_native_probe", "monotonic_ns": 12291654437985}
+{"stage": "native_probe", "monotonic_ns": 12292003972159}
+{"stage":"open_nonblocking","monotonic_ns":12292007740514}
+{"stage":"query_capabilities","monotonic_ns":12292081011094}
+{"stage":"set_format","monotonic_ns":12292081065464}
+{"stage":"set_rate","monotonic_ns":12292086709660}
+{"stage":"request_buffers","monotonic_ns":12292092473733}
+{"stage":"query_buffer","monotonic_ns":12292092999511}
+{"stage":"queue_buffer","monotonic_ns":12292093116763}
+{"stage":"query_buffer","monotonic_ns":12292093142396}
+{"stage":"queue_buffer","monotonic_ns":12292093208990}
+{"stage":"query_buffer","monotonic_ns":12292093217695}
+{"stage":"queue_buffer","monotonic_ns":12292093275617}
+{"stage":"stream_on","monotonic_ns":12292093292577}
+{"stage":"select_recent_monotonic_soe","monotonic_ns":12292276657803}
+{"event":"camera_warm_buffer","ordinal":1,"sequence":0,"flags":73729,"monotonic_soe":true,"age_ns":264268352,"selected":false}
+{"stage":"requeue_warm_buffer","monotonic_ns":12292545043458}
+camera warm selection exhausted after 1 dequeues
+{"stage":"stream_off","monotonic_ns":12294277718634}
+{"stage":"closed","monotonic_ns":12294360841397}

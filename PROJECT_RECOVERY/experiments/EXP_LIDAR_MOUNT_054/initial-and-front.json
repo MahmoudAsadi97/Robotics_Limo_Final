@@ -1,0 +1,106 @@
+{
+  "front_reported_m": 0.75,
+  "face": {
+    "axial_median_m": 0.8701,
+    "angular_slots": 31,
+    "bearing_limits_deg": [
+      -9.65,
+      15.52
+    ],
+    "apparent_span_m": 0.39
+  },
+  "measurements": {
+    "baseline": {
+      "unit": "LM-003520",
+      "log": "20261215-162940-limo-998cee333e73.log",
+      "sha256": "62a3002a4802d062370a5f7ad284309cb30040bc15366645b8bac6f10478f5d8",
+      "scans": 101,
+      "stale": 0,
+      "forward_gaps": 101,
+      "full_gaps": 101,
+      "front": {
+        "close_scans": 0,
+        "beyond_40cm_rays": 2178,
+        "beyond_40cm_scans": 101,
+        "three_beyond_40cm_scans": 101,
+        "reference_scans": 0,
+        "reference_rays_median": 0.0,
+        "measured_scans": 0,
+        "measured_rays_median": 0.0
+      },
+      "rear": {
+        "close_scans": 101,
+        "beyond_40cm_rays": 0,
+        "beyond_40cm_scans": 0,
+        "three_beyond_40cm_scans": 0,
+        "reference_scans": 0,
+        "reference_rays_median": 0.0,
+        "measured_scans": 0,
+        "measured_rays_median": 0.0
+      },
+      "longest_arc_without_distant_return_median_deg": 228.25,
+      "mount": {
+        "rear_arc_samples": 101,
+        "rear_arc_median_deg": 228.25,
+        "near_rays": 8065,
+        "inside_nominal_outline": 4477
+      }
+    },
+    "front": {
+      "unit": "LM-003520",
+      "log": "20261215-163202-limo-15f6a3da21bc.log",
+      "sha256": "2946f69cc6345ebb6cf6cddf7c6247f95859beb552644afc8a8b3d6886b2ed5d",
+      "scans": 101,
+      "stale": 0,
+      "forward_gaps": 75,
+      "full_gaps": 101,
+      "front": {
+        "close_scans": 0,
+        "beyond_40cm_rays": 2273,
+        "beyond_40cm_scans": 101,
+        "three_beyond_40cm_scans": 101,
+        "reference_scans": 0,
+        "reference_rays_median": 0.0,
+        "measured_scans": 101,
+        "measured_rays_median": 22.0
+      },
+      "rear": {
+        "close_scans": 101,
+        "beyond_40cm_rays": 0,
+        "beyond_40cm_scans": 0,
+        "three_beyond_40cm_scans": 0,
+        "reference_scans": 0,
+        "reference_rays_median": 0.0,
+        "measured_scans": 0,
+        "measured_rays_median": 0.0
+      },
+      "longest_arc_without_distant_return_median_deg": 98.18,
+      "mount": {
+        "rear_arc_samples": 101,
+        "rear_arc_median_deg": 98.18,
+        "near_rays": 3542,
+        "inside_nominal_outline": 3540
+      }
+    }
+  },
+  "changes_from_front": {
+    "baseline": {
+      "right": {
+        "common_persistent_slots": 65,
+        "median_shift_mm": 1147.0,
+        "within_20mm": 0
+      },
+      "left": {
+        "common_persistent_slots": 15,
+        "median_shift_mm": 495.5,
+        "within_20mm": 0
+      },
+      "rear": {
+        "common_persistent_slots": 19,
+        "median_shift_mm": 1.0,
+        "within_20mm": 19
+      }
+    }
+  },
+  "motion_authorized": false
+}

@@ -1,0 +1,195 @@
+{
+  "host": "limo003367",
+  "date": "2026-12-11",
+  "chassis_commands": 0,
+  "source": "physical stationary course sensor session",
+  "readiness_sample": {
+    "event": "sensor_streams",
+    "streams_ready": true,
+    "aligned_rgbd_observation": true,
+    "matching_inputs_for_observation": {
+      "/camera/color/image_raw": true,
+      "/camera/depth/image_raw": true,
+      "/camera/color/camera_info": true
+    },
+    "distinct_aligned_observations": 2,
+    "streams": {
+      "/scan": {
+        "messages": 262,
+        "receipt_hz": 10.01,
+        "age_ms": 149.8,
+        "fresh": true,
+        "publishers": 1,
+        "frame": "laser_link"
+      },
+      "/camera/color/image_raw": {
+        "messages": 126,
+        "receipt_hz": 4.53,
+        "age_ms": 121.4,
+        "fresh": true,
+        "publishers": 1,
+        "frame": "camera_color_optical_frame"
+      },
+      "/camera/depth/image_raw": {
+        "messages": 136,
+        "receipt_hz": 4.89,
+        "age_ms": 159.2,
+        "fresh": true,
+        "publishers": 1,
+        "frame": "camera_color_optical_frame"
+      },
+      "/camera/color/camera_info": {
+        "messages": 180,
+        "receipt_hz": 6.48,
+        "age_ms": 121.4,
+        "fresh": true,
+        "publishers": 1,
+        "frame": "camera_color_optical_frame"
+      },
+      "/mission/box_observations": {
+        "messages": 3,
+        "receipt_hz": 10.55,
+        "age_ms": 159.2,
+        "fresh": true,
+        "publishers": 1,
+        "frame": "camera_color_optical_frame"
+      }
+    },
+    "scope": "stationary sensor streams and detector delivery only"
+  },
+  "native_jazzy_sample": {
+    "scan_count": 31,
+    "min_per_scan_range_m": [
+      0.03,
+      0.059
+    ],
+    "seconds": 3,
+    "observations": 18,
+    "empty_scenes": 18,
+    "acquisition_age_ms_min_max": [
+      145.6,
+      188.8
+    ]
+  },
+  "mission_readiness": {
+    "event": "readiness",
+    "wall_utc_ns": 1797000486244527951,
+    "issues": [
+      "collision monitor lifecycle is unverified",
+      "exclusive collision-monitor, mux, watchdog and guard route unavailable",
+      "guard speed/turn limits and timeout unverified",
+      "Nav2 navigate/spin actions unavailable",
+      "room occupancy map unavailable",
+      "lidar_stop",
+      "fresh wheel odometry unavailable",
+      "fresh map to base_link transform unavailable",
+      "fresh registered RGB-D box observation with acquisition-time TF unavailable",
+      "local stop status unknown or a stop/pause is active"
+    ],
+    "graph_ready": false,
+    "physical_stop_and_watchdog": "requires measured chassis commissioning and local supervision"
+  },
+  "bounded_session_exit_status": 0,
+  "dashboard_soak": {
+    "three_panel_samples": 31,
+    "first_to_last_sample_s": 60.2,
+    "max_display_receipt_age_s": {
+      "camera": 0.34,
+      "scan": 0.11,
+      "boxoverlay": 1.66
+    }
+  },
+  "persistent_monitor_run": {
+    "duration_setting_s": 70,
+    "exit_status": 0,
+    "event_sequence": [
+      "sensor_streams_interval",
+      "sensor_streams_interval",
+      "sensor_streams_ready",
+      "sensor_streams_interval",
+      "sensor_streams_lost",
+      "sensor_streams_recovered",
+      "sensor_streams_interval",
+      "sensor_streams_interval",
+      "sensor_session_end"
+    ],
+    "final_window": {
+      "event": "sensor_session_end",
+      "state": "ready",
+      "streams_ready": false,
+      "window_s": 6.85,
+      "aligned_rgbd_observation": false,
+      "matching_inputs_for_observation": {},
+      "distinct_aligned_observations": 139,
+      "aligned_observations_in_window": 27,
+      "seconds_since_jointly_fresh": 0.48,
+      "streams": {
+        "/scan": {
+          "messages": 68,
+          "total_messages": 640,
+          "receipt_hz": 9.93,
+          "age_ms": 155.1,
+          "fresh": true,
+          "publishers": 1,
+          "frame": "laser_link"
+        },
+        "/camera/color/image_raw": {
+          "messages": 43,
+          "total_messages": 362,
+          "receipt_hz": 6.28,
+          "age_ms": 127.2,
+          "fresh": true,
+          "publishers": 1,
+          "frame": "camera_color_optical_frame"
+        },
+        "/camera/depth/image_raw": {
+          "messages": 46,
+          "total_messages": 390,
+          "receipt_hz": 6.72,
+          "age_ms": 160.8,
+          "fresh": true,
+          "publishers": 1,
+          "frame": "camera_color_optical_frame"
+        },
+        "/camera/color/camera_info": {
+          "messages": 51,
+          "total_messages": 469,
+          "receipt_hz": 7.45,
+          "age_ms": 127.2,
+          "fresh": true,
+          "publishers": 1,
+          "frame": "camera_color_optical_frame"
+        },
+        "/mission/box_observations": {
+          "messages": 36,
+          "total_messages": 177,
+          "receipt_hz": 5.26,
+          "age_ms": 727.5,
+          "fresh": false,
+          "publishers": 1,
+          "frame": "camera_color_optical_frame"
+        }
+      },
+      "scope": "stationary sensor streams and detector delivery only",
+      "passed": true
+    },
+    "mission": {
+      "event": "readiness",
+      "wall_utc_ns": 1797000919319388455,
+      "issues": [
+        "collision monitor lifecycle is unverified",
+        "exclusive collision-monitor, mux, watchdog and guard route unavailable",
+        "guard speed/turn limits and timeout unverified",
+        "Nav2 navigate/spin actions unavailable",
+        "room occupancy map unavailable",
+        "lidar_stop",
+        "fresh wheel odometry unavailable",
+        "fresh map to base_link transform unavailable",
+        "fresh registered RGB-D box observation with acquisition-time TF unavailable",
+        "local stop status unknown or a stop/pause is active"
+      ],
+      "graph_ready": false,
+      "physical_stop_and_watchdog": "requires measured chassis commissioning and local supervision"
+    }
+  }
+}

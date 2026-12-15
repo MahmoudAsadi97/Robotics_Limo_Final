@@ -1,0 +1,59 @@
+/usr/lib/python3/dist-packages/requests/__init__.py:89: RequestsDependencyWarning: urllib3 (2.2.1) or chardet (3.0.4) doesn't match a supported version!
+  warnings.warn("urllib3 ({}) or chardet ({}) doesn't match a supported "
+/usr/local/lib/python3.8/dist-packages/transformers/utils/hub.py:124: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+/usr/local/lib/python3.8/dist-packages/torch/nn/modules/module.py:1520: UserWarning: 1Torch was not compiled with flash attention. (Triggered internally at /opt/pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:263.)
+  return forward_call(*args, **kwargs)
+/usr/local/lib/python3.8/dist-packages/torch/nn/modules/module.py:1520: UserWarning: 1Torch was not compiled with memory efficient attention. (Triggered internally at /opt/pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:319.)
+  return forward_call(*args, **kwargs)
+Traceback (most recent call last):
+  File "/code/edge_deploy/trt_memory.py", line 160, in <module>
+    profile(parser.parse_args())
+  File "/code/edge_deploy/trt_memory.py", line 115, in profile
+    horizon = policy.predict(rgb, prompt).numpy()
+  File "/code/edge_benchmark/lelan_hybrid.py", line 37, in predict
+    self.embedding = self.encode_text(clip.tokenize([prompt]).cuda()).float()
+  File "/usr/local/lib/python3.8/dist-packages/torch/nn/modules/module.py", line 1511, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/usr/local/lib/python3.8/dist-packages/torch/nn/modules/module.py", line 1520, in _call_impl
+    return forward_call(*args, **kwargs)
+RuntimeError: The following operation failed in the TorchScript interpreter.
+Traceback of TorchScript, serialized code (most recent call last):
+  File "code/__torch__/___torch_mangle_899.py", line 87, in forward
+    k4 = torch.view(k3, _30)
+    v4 = torch.view(v3, _30)
+    attn_output2 = torch.scaled_dot_product_attention(q4, k4, v4, attn_mask1)
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ <--- HERE
+    _31 = torch.permute(attn_output2, [2, 0, 1, 3])
+    _32 = torch.contiguous(_31)
+
+Traceback of TorchScript, original code (most recent call last):
+/usr/local/lib/python3.8/dist-packages/torch/nn/functional.py(5476): multi_head_attention_forward
+/usr/local/lib/python3.8/dist-packages/torch/nn/modules/activation.py(1241): forward
+/usr/local/lib/python3.8/dist-packages/torch/nn/modules/module.py(1501): _slow_forward
+/usr/local/lib/python3.8/dist-packages/torch/nn/modules/module.py(1520): _call_impl
+/usr/local/lib/python3.8/dist-packages/torch/nn/modules/module.py(1511): _wrapped_call_impl
+/assets/clip/clip/model.py(187): attention
+/assets/clip/clip/model.py(190): forward
+/usr/local/lib/python3.8/dist-packages/torch/nn/modules/module.py(1501): _slow_forward
+/usr/local/lib/python3.8/dist-packages/torch/nn/modules/module.py(1520): _call_impl
+/usr/local/lib/python3.8/dist-packages/torch/nn/modules/module.py(1511): _wrapped_call_impl
+/usr/local/lib/python3.8/dist-packages/torch/nn/modules/container.py(217): forward
+/usr/local/lib/python3.8/dist-packages/torch/nn/modules/module.py(1501): _slow_forward
+/usr/local/lib/python3.8/dist-packages/torch/nn/modules/module.py(1520): _call_impl
+/usr/local/lib/python3.8/dist-packages/torch/nn/modules/module.py(1511): _wrapped_call_impl
+/assets/clip/clip/model.py(203): forward
+/usr/local/lib/python3.8/dist-packages/torch/nn/modules/module.py(1501): _slow_forward
+/usr/local/lib/python3.8/dist-packages/torch/nn/modules/module.py(1520): _call_impl
+/usr/local/lib/python3.8/dist-packages/torch/nn/modules/module.py(1511): _wrapped_call_impl
+/assets/clip/clip/model.py(348): encode_text
+/code/edge_benchmark/export_lelan_text.py(25): forward
+/usr/local/lib/python3.8/dist-packages/torch/nn/modules/module.py(1501): _slow_forward
+/usr/local/lib/python3.8/dist-packages/torch/nn/modules/module.py(1520): _call_impl
+/usr/local/lib/python3.8/dist-packages/torch/nn/modules/module.py(1511): _wrapped_call_impl
+/usr/local/lib/python3.8/dist-packages/torch/jit/_trace.py(1074): trace_module
+/usr/local/lib/python3.8/dist-packages/torch/jit/_trace.py(806): trace
+/code/edge_benchmark/export_lelan_text.py(31): export
+/code/edge_benchmark/export_lelan_text.py(55): <module>
+RuntimeError: Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!
+

@@ -1,0 +1,318 @@
+{
+  "date": "2026-12-11",
+  "host": "limo003367",
+  "source": "Operator-pasted sensor terminal excerpt and separate readiness command output",
+  "requested_sensor_session_s": 300,
+  "excerpt_includes_session_end": false,
+  "sensor_terminal_events": [
+    {
+      "event": "sensor_publishers_idle",
+      "idle": true,
+      "maximum_publishers_seen": {
+        "/scan": 0,
+        "/camera/color/image_raw": 0,
+        "/camera/depth/image_raw": 0,
+        "/camera/color/camera_info": 0,
+        "/mission/box_observations": 0
+      }
+    },
+    {
+      "event": "exported_sensor_samples",
+      "totals": {
+        "/camera/color/image_raw": 58,
+        "/camera/depth/image_raw": 58,
+        "/camera/color/camera_info": 58,
+        "/scan": 61
+      }
+    },
+    {
+      "event": "sensor_streams_interval",
+      "state": "starting",
+      "streams_ready": false,
+      "window_s": 10.0,
+      "aligned_rgbd_observation": false,
+      "matching_inputs_for_observation": {},
+      "distinct_aligned_observations": 0,
+      "aligned_observations_in_window": 0,
+      "seconds_since_jointly_fresh": null,
+      "streams": {
+        "/scan": {
+          "messages": 71,
+          "total_messages": 71,
+          "receipt_hz": 7.1,
+          "age_ms": 175.9,
+          "fresh": true,
+          "publishers": 1,
+          "frame": "laser_link"
+        },
+        "/camera/color/image_raw": {
+          "messages": 34,
+          "total_messages": 34,
+          "receipt_hz": 3.4,
+          "age_ms": 308.8,
+          "fresh": false,
+          "publishers": 1,
+          "frame": "camera_color_optical_frame"
+        },
+        "/camera/depth/image_raw": {
+          "messages": 36,
+          "total_messages": 36,
+          "receipt_hz": 3.6,
+          "age_ms": 343.5,
+          "fresh": false,
+          "publishers": 1,
+          "frame": "camera_color_optical_frame"
+        },
+        "/camera/color/camera_info": {
+          "messages": 64,
+          "total_messages": 64,
+          "receipt_hz": 6.4,
+          "age_ms": 40.8,
+          "fresh": true,
+          "publishers": 1,
+          "frame": "camera_color_optical_frame"
+        },
+        "/mission/box_observations": {
+          "messages": 0,
+          "total_messages": 0,
+          "receipt_hz": 0.0,
+          "age_ms": null,
+          "fresh": false,
+          "publishers": 1
+        }
+      },
+      "scope": "stationary sensor streams and detector delivery only"
+    },
+    {
+      "event": "exported_sensor_samples",
+      "totals": {
+        "/camera/color/image_raw": 132,
+        "/camera/depth/image_raw": 132,
+        "/camera/color/camera_info": 132,
+        "/scan": 161
+      }
+    },
+    {
+      "event": "sensor_streams_interval",
+      "state": "starting",
+      "streams_ready": false,
+      "window_s": 10.03,
+      "aligned_rgbd_observation": false,
+      "matching_inputs_for_observation": {},
+      "distinct_aligned_observations": 0,
+      "aligned_observations_in_window": 0,
+      "seconds_since_jointly_fresh": null,
+      "streams": {
+        "/scan": {
+          "messages": 100,
+          "total_messages": 171,
+          "receipt_hz": 9.97,
+          "age_ms": 155.3,
+          "fresh": true,
+          "publishers": 1,
+          "frame": "laser_link"
+        },
+        "/camera/color/image_raw": {
+          "messages": 59,
+          "total_messages": 93,
+          "receipt_hz": 5.88,
+          "age_ms": 109.6,
+          "fresh": true,
+          "publishers": 1,
+          "frame": "camera_color_optical_frame"
+        },
+        "/camera/depth/image_raw": {
+          "messages": 67,
+          "total_messages": 103,
+          "receipt_hz": 6.68,
+          "age_ms": 113.4,
+          "fresh": true,
+          "publishers": 1,
+          "frame": "camera_color_optical_frame"
+        },
+        "/camera/color/camera_info": {
+          "messages": 74,
+          "total_messages": 138,
+          "receipt_hz": 7.38,
+          "age_ms": 109.6,
+          "fresh": true,
+          "publishers": 1,
+          "frame": "camera_color_optical_frame"
+        },
+        "/mission/box_observations": {
+          "messages": 0,
+          "total_messages": 0,
+          "receipt_hz": 0.0,
+          "age_ms": null,
+          "fresh": false,
+          "publishers": 1
+        }
+      },
+      "scope": "stationary sensor streams and detector delivery only"
+    },
+    {
+      "event": "sensor_streams_ready",
+      "state": "ready",
+      "streams_ready": true,
+      "window_s": 8.73,
+      "aligned_rgbd_observation": true,
+      "matching_inputs_for_observation": {
+        "/camera/color/image_raw": true,
+        "/camera/depth/image_raw": true,
+        "/camera/color/camera_info": true
+      },
+      "distinct_aligned_observations": 2,
+      "aligned_observations_in_window": 2,
+      "seconds_since_jointly_fresh": 0.0,
+      "streams": {
+        "/scan": {
+          "messages": 88,
+          "total_messages": 259,
+          "receipt_hz": 10.08,
+          "age_ms": 123.9,
+          "fresh": true,
+          "publishers": 1,
+          "frame": "laser_link"
+        },
+        "/camera/color/image_raw": {
+          "messages": 54,
+          "total_messages": 147,
+          "receipt_hz": 6.19,
+          "age_ms": 142.2,
+          "fresh": true,
+          "publishers": 1,
+          "frame": "camera_color_optical_frame"
+        },
+        "/camera/depth/image_raw": {
+          "messages": 55,
+          "total_messages": 158,
+          "receipt_hz": 6.3,
+          "age_ms": 142.1,
+          "fresh": true,
+          "publishers": 1,
+          "frame": "camera_color_optical_frame"
+        },
+        "/camera/color/camera_info": {
+          "messages": 65,
+          "total_messages": 203,
+          "receipt_hz": 7.45,
+          "age_ms": 142.2,
+          "fresh": true,
+          "publishers": 1,
+          "frame": "camera_color_optical_frame"
+        },
+        "/mission/box_observations": {
+          "messages": 3,
+          "total_messages": 3,
+          "receipt_hz": 0.34,
+          "age_ms": 142.2,
+          "fresh": true,
+          "publishers": 1,
+          "frame": "camera_color_optical_frame"
+        }
+      },
+      "scope": "stationary sensor streams and detector delivery only"
+    },
+    {
+      "event": "exported_sensor_samples",
+      "totals": {
+        "/camera/color/image_raw": 206,
+        "/camera/depth/image_raw": 206,
+        "/camera/color/camera_info": 206,
+        "/scan": 261
+      }
+    },
+    {
+      "event": "sensor_streams_interval",
+      "state": "ready",
+      "streams_ready": true,
+      "window_s": 10.02,
+      "aligned_rgbd_observation": true,
+      "matching_inputs_for_observation": {
+        "/camera/color/image_raw": true,
+        "/camera/depth/image_raw": true,
+        "/camera/color/camera_info": true
+      },
+      "distinct_aligned_observations": 35,
+      "aligned_observations_in_window": 33,
+      "seconds_since_jointly_fresh": 0.0,
+      "streams": {
+        "/scan": {
+          "messages": 100,
+          "total_messages": 359,
+          "receipt_hz": 9.98,
+          "age_ms": 191.9,
+          "fresh": true,
+          "publishers": 1,
+          "frame": "laser_link"
+        },
+        "/camera/color/image_raw": {
+          "messages": 65,
+          "total_messages": 212,
+          "receipt_hz": 6.49,
+          "age_ms": 135.7,
+          "fresh": true,
+          "publishers": 1,
+          "frame": "camera_color_optical_frame"
+        },
+        "/camera/depth/image_raw": {
+          "messages": 68,
+          "total_messages": 226,
+          "receipt_hz": 6.79,
+          "age_ms": 137.5,
+          "fresh": true,
+          "publishers": 1,
+          "frame": "camera_color_optical_frame"
+        },
+        "/camera/color/camera_info": {
+          "messages": 75,
+          "total_messages": 278,
+          "receipt_hz": 7.48,
+          "age_ms": 135.7,
+          "fresh": true,
+          "publishers": 1,
+          "frame": "camera_color_optical_frame"
+        },
+        "/mission/box_observations": {
+          "messages": 38,
+          "total_messages": 41,
+          "receipt_hz": 3.79,
+          "age_ms": 137.5,
+          "fresh": true,
+          "publishers": 1,
+          "frame": "camera_color_optical_frame"
+        }
+      },
+      "scope": "stationary sensor streams and detector delivery only"
+    },
+    {
+      "event": "exported_sensor_samples",
+      "totals": {
+        "/camera/color/image_raw": 281,
+        "/camera/depth/image_raw": 281,
+        "/camera/color/camera_info": 281,
+        "/scan": 362
+      }
+    }
+  ],
+  "command": "bash testing/integration/final_test.sh check && bash testing/integration/final_test.sh mission",
+  "readiness": {
+    "event": "readiness",
+    "wall_utc_ns": 1797001085298626639,
+    "issues": [
+      "collision monitor lifecycle is unverified",
+      "exclusive collision-monitor, mux, watchdog and guard route unavailable",
+      "guard speed/turn limits and timeout unverified",
+      "Nav2 navigate/spin actions unavailable",
+      "room occupancy map unavailable",
+      "lidar_stop",
+      "fresh wheel odometry unavailable",
+      "fresh map to base_link transform unavailable",
+      "fresh registered RGB-D box observation with acquisition-time TF unavailable",
+      "local stop status unknown or a stop/pause is active"
+    ],
+    "graph_ready": false,
+    "physical_stop_and_watchdog": "requires measured chassis commissioning and local supervision"
+  },
+  "mission_started": false
+}

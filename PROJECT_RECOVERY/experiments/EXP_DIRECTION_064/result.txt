@@ -1,0 +1,3 @@
+Recorded only. Range limits from 19:55 fixed scan. Info time approximated by depth time. Evaluation time set to the later sensor stamp.
+{"covered_gaps": 0, "depth_issue": {"clear": 12}, "far_supported": 0, "forward_issue": {"front_unobserved": 7, "side_unobserved": 5}, "front_gaps": 7, "max_skew_ms": 43.622, "pairs": 12, "scene": "case", "side_gaps": 46, "turn_issue": {"lidar_stop": 12}}
+{"covered_gaps": 0, "depth_issue": {"clear": 7, "depth_coverage_missing": 3, "inconsistent_floor_depth": 2}, "far_supported": 0, "forward_issue": {"depth_coverage_missing": 3, "front_unobserved": 5, "inconsistent_floor_depth": 2, "side_unobserved": 2}, "front_gaps": 8, "max_skew_ms": 49.523, "pairs": 12, "scene": "hallway", "side_gaps": 37, "turn_issue": {"lidar_stop": 12}}

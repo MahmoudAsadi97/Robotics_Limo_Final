@@ -1,0 +1,20 @@
+# EXP_SCAN_009 · Stationary front box and left wall
+
+**Operator acceptance and tape reference.** The operator clarified after the run that the tape started at the wheels and accepted the measurements for the project. The tape intervals describe wheel-to-object clearances. The LiDAR reports scanner-to-surface ranges. The wheel points and their offsets relative to the scanner were not surveyed. The differences in the table are comparisons between origins and cannot be interpreted as LiDAR range errors. No offset was fitted. The automated landmark score below remains the recorded result. The operator closed this setup check and requested moving on to obstacle-stop logic. [Reference correction](measurement-reference.json) · [Corrected plan view](scan-profile-wheel-reference.png)
+
+**Automated landmark check inconclusive. Acquisition passed.** The Tmini Plus on limo003367 delivered 52 fresh LaserScan messages in five seconds at 19:35 Asia/Shanghai on 11 December 2026. All 52 had stable geometry and increasing timestamps. The supervisor supplied tape intervals after an earlier visual estimate. The comparisons use those measured intervals.
+
+| Direction in laser_link | Wheel-to-object tape interval | Valid central-ray readings | Median reading | Median minus tape |
+|---|---:|---:|---:|---:|
+| Straight ahead, nearest ray −0.07° | 95–100 cm | 44 of 52 | 108.0 cm | +8 to +13 cm |
+| Left, nearest ray +89.72° | 35–40 cm | 49 of 52 | 50.0 cm | +10 to +15 cm |
+
+**Landmark evidence.** The frozen test required both features to be supported in at least 80% of scans. The front face and edge criteria held in 3 of 52 scans. Forty lacked enough farther returns beyond both box edges. The left-wall line passed in 1 of 52. Forty-eight lacked enough consecutive returns spanning the required wall sector. Zero scans passed both checks together. These central-ray distances describe surfaces at known sensor bearings. They do not establish which object produced each return or a calibration offset.
+
+**Exploratory analysis of the same recording.** For each beam, we pooled readings over the five stationary seconds and used the median where more than half of all scans had a valid range. This recovered a line on the left across 36 beams, spanning +75.5° to +104.8°. Its perpendicular distance was 50.08 cm and its fitted normal was 1.47° from the predicted left direction. The pooled frontal returns still lacked the required contrast beyond both edges. This diagnostic explains how the observed wall-like shape can recur despite missing beams in individual scans. It leaves the original acceptance result intact. [Measured returns in scanner coordinates](scan-profile-wheel-reference.png) · [Directional statistics](summary.json) · [Frozen per-scan analysis](geometry.json)
+
+The [original plot](scan-profile.png) predates the clarification and placed the tape spans at the scanner origin. Use the corrected plan view for this result.
+
+**Operation and teardown.** Mean receipt rate was 10.24 Hz, maximum inter-receipt gap including window edges was 100.92 ms, and maximum scan age was 102.10 ms. Of 13,676 beam slots, 8,753 contained finite in-range returns. The SDK logged one checksum error. The driver reported a stop, accepted SIGINT and exited with code 0. The whole wrapper took 12.17 s. The postcheck found zero running containers and no device owner visible to the operator. This test issued zero wheel commands. The single approved attempt is closed.
+
+[Operator approval and measured intervals](https://github.com/mahmoud-oscar-tofa/limo_nav/blob/89f9dfde08d44c5269a5422e093e33793ca34309/PROJECT_RECOVERY/experiments/EXP_SCAN_009/live-20261211T113520Z-2yzahwos/approval.json) · [Setup checks](host-precheck.json) · [Raw beam data](https://github.com/mahmoud-oscar-tofa/limo_nav/blob/89f9dfde08d44c5269a5422e093e33793ca34309/PROJECT_RECOVERY/experiments/EXP_SCAN_009/live-20261211T113520Z-2yzahwos/result.json) · [SDK diagnostics](stderr.txt) · [Teardown checks](completion.json) · [Criteria fixed before acquisition](../criteria.md)

@@ -1,0 +1,43 @@
+{
+  "scope": "synthetic private DDS, six named roles, zero-valued velocity fixtures",
+  "timestamp_utc": "2026-12-11T10:11:10.452378+00:00",
+  "record_argv": [
+    "ros2",
+    "bag",
+    "record",
+    "-s",
+    "mcap",
+    "-o",
+    "/tmp/tmpi03uo450/synthetic",
+    "--topics",
+    "/limo_offline_fixture/rgb",
+    "/limo_offline_fixture/instruction",
+    "/limo_offline_fixture/expert_velocity",
+    "/limo_offline_fixture/guarded_velocity",
+    "/limo_offline_fixture/odometry",
+    "/limo_offline_fixture/scan"
+  ],
+  "recorder_exit": 0,
+  "storage": "mcap",
+  "types": {
+    "/limo_offline_fixture/expert_velocity": "geometry_msgs/msg/Twist",
+    "/limo_offline_fixture/guarded_velocity": "geometry_msgs/msg/Twist",
+    "/limo_offline_fixture/instruction": "std_msgs/msg/String",
+    "/limo_offline_fixture/odometry": "nav_msgs/msg/Odometry",
+    "/limo_offline_fixture/rgb": "sensor_msgs/msg/CompressedImage",
+    "/limo_offline_fixture/scan": "sensor_msgs/msg/LaserScan"
+  },
+  "counts": {
+    "/limo_offline_fixture/expert_velocity": 32,
+    "/limo_offline_fixture/guarded_velocity": 32,
+    "/limo_offline_fixture/instruction": 32,
+    "/limo_offline_fixture/odometry": 32,
+    "/limo_offline_fixture/rgb": 32,
+    "/limo_offline_fixture/scan": 32
+  },
+  "jpeg_sha256": "f6c970a58cabcc9834c15b131f8e1944448848838069e9c45f220ec270ff3911",
+  "bag_sha256": "e9952ae1cea1c3eb2295fdbf0311f583c155f66e32f120530f2d7f6ea90eac26",
+  "bag_bytes": 95443,
+  "result": "passed",
+  "retention": "temporary fixture bag discarded after complete native CDR readback"
+}

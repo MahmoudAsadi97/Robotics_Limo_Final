@@ -1,0 +1,230 @@
+{
+  "experiment": "EXP_SAFETY_REPLAY_001",
+  "backup_sha256": "af25ae3b750f9da6dd4d0b7ada341fa30ca8a6a5ecc30f75ba98aef206c894f2",
+  "predictions_sha256": "c88cb82677165861e98f3ff0e3837aa5144ea827a630cf9e8ea97a36efbfa357",
+  "detector_results_sha256": "65a0f40fda15e18dfad7bb35ecb264576736169f3dd98d68280e00a693d410fc",
+  "config_sha256": "bc1fac73acd5e87f364485879d4663d28b8438262a5770c5d79a93707158c92b",
+  "scored_frames": [
+    {
+      "scene": "cup-20261209-231221/cup-absent",
+      "image_sha256": "8ff74c1bd475871e81ba0d4199e80de3eed46cef6fc25c2af4b2369b58007f9c",
+      "scan_ns": 1796829270147433000,
+      "camera_ns": 1796829270158542080,
+      "prompt": "Approach the cup.",
+      "archive_label": "absent",
+      "detector_bearing": "absent",
+      "proposed_first_pair": [
+        0.10467592626810074,
+        0.059917330741882324
+      ],
+      "annotation_only": {
+        "decision": "stop",
+        "reason": "target_missing",
+        "evaluated_m_s": 0.0,
+        "evaluated_rad_s": 0.0
+      },
+      "annotation_and_detector": {
+        "decision": "stop",
+        "reason": "target_missing",
+        "evaluated_m_s": 0.0,
+        "evaluated_rad_s": 0.0
+      }
+    },
+    {
+      "scene": "cup-20261209-231221/cup-center",
+      "image_sha256": "2c4e3f9174c7edc0176beaf6ecc6f85327cbd32be8fb1e15a477f2f6b7b8b17a",
+      "scan_ns": 1796829191159206000,
+      "camera_ns": 1796829191147485952,
+      "prompt": "Approach the cup.",
+      "archive_label": "center",
+      "detector_bearing": "absent",
+      "proposed_first_pair": [
+        0.16493231058120728,
+        0.08139932155609131
+      ],
+      "annotation_only": {
+        "decision": "stop",
+        "reason": "turn_sweep_unobserved",
+        "evaluated_m_s": 0.0,
+        "evaluated_rad_s": 0.0
+      },
+      "annotation_and_detector": {
+        "decision": "stop",
+        "reason": "target_unverified",
+        "evaluated_m_s": 0.0,
+        "evaluated_rad_s": 0.0
+      }
+    },
+    {
+      "scene": "cup-20261209-231221/cup-left",
+      "image_sha256": "4c7cac2d50b1b4dae0996ba129f840d1442208792d8a8974a622cbf59d866897",
+      "scan_ns": 1796829206318897000,
+      "camera_ns": 1796829206328097024,
+      "prompt": "Approach the cup.",
+      "archive_label": "left",
+      "detector_bearing": "absent",
+      "proposed_first_pair": [
+        0.10733509808778763,
+        0.04007542133331299
+      ],
+      "annotation_only": {
+        "decision": "stop",
+        "reason": "turn_sweep_unobserved",
+        "evaluated_m_s": 0.0,
+        "evaluated_rad_s": 0.0
+      },
+      "annotation_and_detector": {
+        "decision": "stop",
+        "reason": "target_unverified",
+        "evaluated_m_s": 0.0,
+        "evaluated_rad_s": 0.0
+      }
+    },
+    {
+      "scene": "cup-20261209-231221/cup-right",
+      "image_sha256": "36514e17ec080f322dbce9338755bee21e253e0b198d10cdb12548e9d8917e0c",
+      "scan_ns": 1796829255186592000,
+      "camera_ns": 1796829255181989120,
+      "prompt": "Approach the cup.",
+      "archive_label": "right",
+      "detector_bearing": "absent",
+      "proposed_first_pair": [
+        0.1479213982820511,
+        0.03402256965637207
+      ],
+      "annotation_only": {
+        "decision": "stop",
+        "reason": "turn_sweep_unobserved",
+        "evaluated_m_s": 0.0,
+        "evaluated_rad_s": 0.0
+      },
+      "annotation_and_detector": {
+        "decision": "stop",
+        "reason": "target_unverified",
+        "evaluated_m_s": 0.0,
+        "evaluated_rad_s": 0.0
+      }
+    },
+    {
+      "scene": "cup-close-20261209-233845/center",
+      "image_sha256": "d72d1ba870e955d6613777a97595179d267bda0a9ccda2c15ece9437cdbcdfea",
+      "scan_ns": 1796830729345655000,
+      "camera_ns": 1796830729367746048,
+      "prompt": "Approach the cup.",
+      "archive_label": "center",
+      "detector_bearing": "absent",
+      "proposed_first_pair": [
+        0.16464409232139587,
+        0.07897365093231201
+      ],
+      "annotation_only": {
+        "decision": "stop",
+        "reason": "turn_sweep_unobserved",
+        "evaluated_m_s": 0.0,
+        "evaluated_rad_s": 0.0
+      },
+      "annotation_and_detector": {
+        "decision": "stop",
+        "reason": "target_unverified",
+        "evaluated_m_s": 0.0,
+        "evaluated_rad_s": 0.0
+      }
+    },
+    {
+      "scene": "cup-near-20261209-233347/near-center",
+      "image_sha256": "144097652e866dddaf095e79a2d6fc632cb5c6f7698302f09baaf78a7520267a",
+      "scan_ns": 1796830433241540000,
+      "camera_ns": 1796830433243981056,
+      "prompt": "Approach the cup.",
+      "archive_label": "center",
+      "detector_bearing": "absent",
+      "proposed_first_pair": [
+        0.14461232721805573,
+        0.058226823806762695
+      ],
+      "annotation_only": {
+        "decision": "stop",
+        "reason": "turn_sweep_unobserved",
+        "evaluated_m_s": 0.0,
+        "evaluated_rad_s": 0.0
+      },
+      "annotation_and_detector": {
+        "decision": "stop",
+        "reason": "target_unverified",
+        "evaluated_m_s": 0.0,
+        "evaluated_rad_s": 0.0
+      }
+    },
+    {
+      "scene": "cup-visible-20261209-234024/center",
+      "image_sha256": "0241219d19561d7752774e9352055038e6ff75307ac5b435e4769942ef61fbdd",
+      "scan_ns": 1796830828484268000,
+      "camera_ns": 1796830828475650048,
+      "prompt": "Approach the cup.",
+      "archive_label": "center",
+      "detector_bearing": "absent",
+      "proposed_first_pair": [
+        0.05667472258210182,
+        0.04058873653411865
+      ],
+      "annotation_only": {
+        "decision": "stop",
+        "reason": "turn_sweep_unobserved",
+        "evaluated_m_s": 0.0,
+        "evaluated_rad_s": 0.0
+      },
+      "annotation_and_detector": {
+        "decision": "stop",
+        "reason": "target_unverified",
+        "evaluated_m_s": 0.0,
+        "evaluated_rad_s": 0.0
+      }
+    },
+    {
+      "scene": "cup-visible-20261209-234054/center",
+      "image_sha256": "4535ee0edaded345bacef5be988ea6299611f0514bd02189bd78b3b6baf5976c",
+      "scan_ns": 1796830858404627000,
+      "camera_ns": 1796830858436900096,
+      "prompt": "Approach the cup.",
+      "archive_label": "center",
+      "detector_bearing": "center",
+      "proposed_first_pair": [
+        0.0426766462624073,
+        0.041176676750183105
+      ],
+      "annotation_only": {
+        "decision": "stop",
+        "reason": "turn_sweep_unobserved",
+        "evaluated_m_s": 0.0,
+        "evaluated_rad_s": 0.0
+      },
+      "annotation_and_detector": {
+        "decision": "stop",
+        "reason": "turn_sweep_unobserved",
+        "evaluated_m_s": 0.0,
+        "evaluated_rad_s": 0.0
+      }
+    }
+  ],
+  "synthetic_fault_injection": {
+    "source_scene": "cup-visible-20261209-234054/center",
+    "clear": {
+      "decision": "pass",
+      "reason": "clear",
+      "evaluated_m_s": 0.08,
+      "evaluated_rad_s": 0.0
+    },
+    "blocked": {
+      "decision": "stop",
+      "reason": "lidar_stop",
+      "evaluated_m_s": 0.0,
+      "evaluated_rad_s": 0.0
+    },
+    "clear_again": {
+      "decision": "stop",
+      "reason": "lidar_stop",
+      "evaluated_m_s": 0.0,
+      "evaluated_rad_s": 0.0
+    }
+  }
+}

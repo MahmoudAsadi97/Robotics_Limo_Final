@@ -1,0 +1,163 @@
+{
+  "mode": "fixture",
+  "passed": true,
+  "source_sha256": {
+    "PROJECT_RECOVERY/experiments/EXP_VLA_006/run_stages.py": "09b32f7f5bb17189dda1a42a46d977ed8e03cd0ce1dfca11f933c84501c532b9",
+    "PROJECT_RECOVERY/experiments/EXP_VLA_006/camera.sh": "6880e8f841e44d87da26ce5fd09308c009694362bbeccb5fdb67eacd29c0cb96",
+    "PROJECT_RECOVERY/experiments/EXP_VLA_006/camera_prepare.py": "c2a1a875aa06fd28271fd31d3d446fb1210ca03ae80b83cedf2f18bf946aa03e",
+    "PROJECT_RECOVERY/experiments/EXP_VLA_006/frame_transfer.h": "56bd9f794ba9080d7ecc0a1246e08a6dc9ff3bcfd665a5c1e1dff4d8b1997052",
+    "PROJECT_RECOVERY/experiments/EXP_VLA_006/frame_transfer.patch": "507b6e4e2746d4e0d54671498bcc9461922cfc984371b20ad774bd9e9ffeefe7",
+    "PROJECT_RECOVERY/experiments/EXP_VLA_006/compute.py": "104e302dc213ba06ec734f708395e577f5da49dee5cffdaffaa3edd316dda7c5",
+    "PROJECT_RECOVERY/experiments/EXP_VLA_006/run_compute.sh": "025336337803aefd56c97a58d825d268cce13e9ebd44cbf00686060fb0fbff0e",
+    "PROJECT_RECOVERY/experiments/EXP_RGB_005/prepare.py": "477186eced443aa1197ec23883d74dd213a0c302bbf85cfa6cde0e92260ac223",
+    "PROJECT_RECOVERY/experiments/EXP_RGB_005/native.patch": "9f9f0d0b2b554e773c6b286aa67036849aa3f682737dd43a238befb558cb501d",
+    "PROJECT_RECOVERY/experiments/EXP_RGB_005/jpeg_decode.h": "83527de59f3532a377a2a7517e3e15f55f04e7c7cf8559a964790065ba613f9e",
+    "PROJECT_RECOVERY/experiments/EXP_RGB_004/native.c": "d4b280e16be0f022d585b28d6fd59623fe9c1f424993e08fc69fa4698ab28950",
+    "PROJECT_RECOVERY/experiments/EXP_RGB_004/capture.py": "1090b6ae4248ac559924036460f281ed71ad07c18b3f4ae5f33ae9ccb1ccd9d5",
+    "PROJECT_RECOVERY/experiments/EXP_RGB_004/run.sh": "4e0d1305d51f18f3b754da1a9226414cba7cac756d42eac2bcf6d49c80e88bbf",
+    "PROJECT_RECOVERY/experiments/EXP_RGB_003/capture.py": "787c5233002461b0d73171ecc3d9c494823bd2c82124aa194edcfefdba2c644d",
+    "code/edge_benchmark/bench.py": "cbf85c20a62e432d1d9693edbc0f5719bff9d51f6733a7c61fd02040dc3f0a09",
+    "code/edge_benchmark/lelan_baseline.py": "5211c486976677e6875deef3bf7ef846974f8acffc248a4c2c3138a05afd58de",
+    "code/edge_benchmark/lelan_edge.py": "f4159946acd72a437c60dcf2dbb822833ad8c1e710a7bf167e5149157dd3282e",
+    "code/edge_benchmark/lelan_hybrid.py": "6e54bab7b1c285756690c0f38a7c60e6919d1f8ba3850ef7b82b41aa60be548a",
+    "code/edge_benchmark/lelan_trt.py": "0691037423ee86ca0adaae1391832b9ee5ed9a338aa41d430a3b9a50a7f0d0ad",
+    "code/edge_benchmark/lelan_text.py": "467421c33de2a2e7671bba8687d41d1ba24de834e1b5b0fd11f23026e2e231d7"
+  },
+  "camera_exit": 0,
+  "camera": {
+    "experiment": "EXP_VLA_006",
+    "mode": "fixture",
+    "width": 640,
+    "height": 480,
+    "fourcc": "MJPG",
+    "rgb_encoding": "RGB8",
+    "rgb_bytes": 921600,
+    "jpeg_bytes": 15441,
+    "receipt_unix_ns": 1796987416372664534,
+    "jpeg_sha256": "56252a3c65b05b4d97f79c93c1d09b70822f27154bf60a0ec7d1a39ab0f19374",
+    "rgb8_sha256": "58406e162401bc70212af83b77cda0de8401ba733278c2894048168cc7eed675"
+  },
+  "compute_exit": 0,
+  "inference": {
+    "experiment": "EXP_VLA_006",
+    "prompt": "chair",
+    "input_rgb_sha256": "58406e162401bc70212af83b77cda0de8401ba733278c2894048168cc7eed675",
+    "input_shape": [
+      480,
+      640,
+      3
+    ],
+    "model": "Stanford Mobi\u03c0 LeLaN, compact FP32 CLIP text / FP16-enabled TensorRT head",
+    "checkpoint_sha256": "654fa4f4c26f01f1c99451c1d1ed3ef9f2a470f065cf1c3681b73673963f8a48",
+    "engine_sha256": "a96727c4667b6ec8c1fc2c0f84d75ed788def1e5e6bb90e19ca1a282fe1d91d0",
+    "text_sha256": "020b4a47d81ed869a183ef3b78c382da3d894fcb18da5cd4477f05223a60cafa",
+    "timing_ms": {
+      "load_and_hash": 8545.398694,
+      "first_prediction": 163.665577
+    },
+    "units": [
+      "m/s",
+      "rad/s"
+    ],
+    "actions": [
+      [
+        0.10773491859436035,
+        0.019032955169677734
+      ],
+      [
+        0.10801965743303299,
+        0.009196639060974121
+      ],
+      [
+        0.10809025168418884,
+        0.0105513334274292
+      ],
+      [
+        0.11271210014820099,
+        0.01601588726043701
+      ],
+      [
+        0.11581835895776749,
+        -0.007930994033813477
+      ],
+      [
+        0.11934647709131241,
+        -0.011358201503753662
+      ],
+      [
+        0.12446936964988708,
+        -0.005669713020324707
+      ],
+      [
+        0.12936125695705414,
+        0.0013223886489868164
+      ],
+      [
+        0.138014018535614,
+        -0.0016616582870483398
+      ],
+      [
+        0.14248831570148468,
+        0.00531160831451416
+      ],
+      [
+        0.1524956226348877,
+        0.0015587806701660156
+      ],
+      [
+        0.158701092004776,
+        -0.0011519193649291992
+      ],
+      [
+        0.1640758365392685,
+        -0.003837108612060547
+      ],
+      [
+        0.16927431523799896,
+        0.007795095443725586
+      ],
+      [
+        0.1708868443965912,
+        0.001723170280456543
+      ],
+      [
+        0.17236076295375824,
+        0.004533052444458008
+      ],
+      [
+        0.1767558604478836,
+        0.013204574584960938
+      ],
+      [
+        0.18068942427635193,
+        0.009686827659606934
+      ],
+      [
+        0.18470913171768188,
+        0.0025976896286010742
+      ],
+      [
+        0.1864268183708191,
+        0.005328536033630371
+      ],
+      [
+        0.1874903291463852,
+        0.003920316696166992
+      ],
+      [
+        0.18926647305488586,
+        0.004039883613586426
+      ],
+      [
+        0.18936097621917725,
+        0.0037146806716918945
+      ],
+      [
+        0.19579969346523285,
+        0.0033246278762817383
+      ]
+    ]
+  },
+  "end_utc": "2026-12-11T11:10:30.408068+00:00",
+  "total_s": 14.8393584739988
+}

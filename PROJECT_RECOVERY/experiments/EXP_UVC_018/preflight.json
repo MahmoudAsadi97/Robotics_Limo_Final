@@ -1,0 +1,37 @@
+{
+  "experiment": "EXP_UVC_018",
+  "mode": "preflight_only",
+  "image": "sha256:75078d6ed68c0018eae1059954509fb9ee7721e0c8497e16b244a1c5d7f69401",
+  "host": "limo003367",
+  "color_usb": {
+    "idVendor": "2bc5",
+    "idProduct": "0557",
+    "product": "Dabai DC1",
+    "busnum": "1",
+    "devnum": "5",
+    "speed": "480"
+  },
+  "sysfs_port": "1-3.2",
+  "endpoint": "/dev/bus/usb/001/005",
+  "mode_bits": "0o666",
+  "effective_uid": 1001,
+  "endpoint_read": true,
+  "endpoint_write": true,
+  "kernel_drivers": {
+    "1-3.2:1.0": "uvcvideo",
+    "1-3.2:1.1": "uvcvideo"
+  },
+  "libraries": {
+    "/usr/local/lib/libuvc.so.0": "1feb5a6f487bb99e67633002b09f36134b3c350631968c2ccccf25b73f8cbbb1",
+    "/usr/local/include/libuvc/libuvc.h": "23ba529637f503d1efbde53280abd0f2512d7c333944ae933111653e6217846f",
+    "/usr/local/include/libuvc/libuvc_config.h": "08275ea42fb10d5e50a93f8286958e0f10e34fe9c49a80ec3b2432fb27a56b3f"
+  },
+  "fixture": {
+    "libuvc_header_version": "0.0.6",
+    "uvc_context_initialized": true,
+    "uvc_wrap_available": true,
+    "usb_discovery_enabled": false,
+    "sensor_opens": 0,
+    "frames": 0
+  }
+}

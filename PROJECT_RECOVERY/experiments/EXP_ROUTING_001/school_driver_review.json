@@ -1,0 +1,2476 @@
+{
+  "config": "blobs/sha256/75078d6ed68c0018eae1059954509fb9ee7721e0c8497e16b244a1c5d7f69401",
+  "tags": [
+    "ros2-jazzy-limo:20260929"
+  ],
+  "files": {
+    "usr/lib/os-release": {
+      "sha256": "87458b3b1f1ca0e5c693ade771de7007c3783bdc692fa6b39eb6414bf2af2763",
+      "relevant_lines": [
+        {
+          "line": 1,
+          "text": "PRETTY_NAME=\"Ubuntu 24.04.5 LTS\""
+        }
+      ]
+    },
+    "ros_entrypoint.sh": {
+      "sha256": "32c3f27954ff2cf727598ed74c2b5dbfe2ebed40bd9e44a2e7113a527999a6ec",
+      "relevant_lines": [
+        {
+          "line": 5,
+          "text": "source \"/opt/ros/$ROS_DISTRO/setup.bash\" --"
+        },
+        {
+          "line": 6,
+          "text": "exec \"$@\""
+        }
+      ]
+    },
+    "opt/ros/jazzy/share/tf2_ros/package.xml": {
+      "sha256": "1e33d268ceba06267fbf13d67a1d70a0b5265fee9dc5f589cbacae0c287914e0",
+      "relevant_lines": [
+        {
+          "line": 2,
+          "text": "<name>tf2_ros</name>"
+        },
+        {
+          "line": 3,
+          "text": "<version>0.36.22</version>"
+        },
+        {
+          "line": 21,
+          "text": "<depend>builtin_interfaces</depend>"
+        },
+        {
+          "line": 22,
+          "text": "<depend>geometry_msgs</depend>"
+        },
+        {
+          "line": 23,
+          "text": "<depend>message_filters</depend>"
+        },
+        {
+          "line": 24,
+          "text": "<depend>rcl_interfaces</depend>"
+        },
+        {
+          "line": 25,
+          "text": "<depend>rclcpp</depend>"
+        },
+        {
+          "line": 26,
+          "text": "<depend>rclcpp_action</depend>"
+        },
+        {
+          "line": 27,
+          "text": "<depend>rclcpp_components</depend>"
+        },
+        {
+          "line": 28,
+          "text": "<depend>tf2</depend>"
+        },
+        {
+          "line": 29,
+          "text": "<depend>tf2_msgs</depend>"
+        }
+      ]
+    },
+    "opt/limo_ws/src/OrbbecSDK_ROS2/orbbec_camera/src/ob_camera_node.cpp": {
+      "sha256": "b44dee7299039c9e016be6d49aece4d356991c428fe13cbedb3b2d5aa4b930e4",
+      "relevant_lines": [
+        {
+          "line": 34,
+          "text": "namespace orbbec_camera {"
+        },
+        {
+          "line": 35,
+          "text": "using namespace std::chrono_literals;"
+        },
+        {
+          "line": 48,
+          "text": "stream_name_[DEPTH] = \"depth\";"
+        },
+        {
+          "line": 68,
+          "text": "auto depth_qos = getRMWQosProfileFromString(image_qos_[DEPTH]);"
+        },
+        {
+          "line": 74,
+          "text": "if (enable_colored_point_cloud_ && enable_stream_[DEPTH] && enable_stream_[COLOR]) {"
+        },
+        {
+          "line": 75,
+          "text": "rgb_point_cloud_buffer_size_ = width_[COLOR] * height_[COLOR] * sizeof(OBColorPoint);"
+        },
+        {
+          "line": 76,
+          "text": "rgb_point_cloud_buffer_ = new uint8_t[rgb_point_cloud_buffer_size_];"
+        },
+        {
+          "line": 77,
+          "text": "xy_table_data_size_ = width_[DEPTH] * height_[DEPTH] * 2;"
+        },
+        {
+          "line": 110,
+          "text": "std::lock_guard<decltype(device_lock_)> lock(device_lock_);"
+        },
+        {
+          "line": 130,
+          "text": "if (rgb_point_cloud_buffer_) {"
+        },
+        {
+          "line": 131,
+          "text": "delete[] rgb_point_cloud_buffer_;"
+        },
+        {
+          "line": 132,
+          "text": "rgb_point_cloud_buffer_ = nullptr;"
+        },
+        {
+          "line": 182,
+          "text": "RCLCPP_INFO_STREAM(logger_, \"Setting max depth limit to \" << max_depth_limit_);"
+        },
+        {
+          "line": 187,
+          "text": "RCLCPP_INFO_STREAM(logger_, \"Setting min depth limit to \" << min_depth_limit_);"
+        },
+        {
+          "line": 212,
+          "text": "RCLCPP_INFO_STREAM(logger_, \"Depth process is \" << d2d_mode);"
+        },
+        {
+          "line": 245,
+          "text": "RCLCPP_INFO_STREAM(logger_, \"Set depth work mode: \" << depth_work_mode_);"
+        },
+        {
+          "line": 279,
+          "text": "RCLCPP_INFO_STREAM(logger_, \"set depth precision to \" << depth_precision_str_);"
+        },
+        {
+          "line": 287,
+          "text": "\"Depth unit flexible adjustment range: \" << range.min << \" - \" << range.max);"
+        },
+        {
+          "line": 290,
+          "text": "logger_, \"depth unit flexible adjustment value is out of range, please check the value\");"
+        },
+        {
+          "line": 292,
+          "text": "RCLCPP_INFO_STREAM(logger_, \"set depth unit to \" << depth_unit_flexible_adjustment << \"mm\");"
+        },
+        {
+          "line": 303,
+          "text": "} else if (stream_index == DEPTH) {"
+        },
+        {
+          "line": 323,
+          "text": "RCLCPP_INFO_STREAM(logger_, \"Load depth filter config: \" << depth_filter_config_);"
+        },
+        {
+          "line": 328,
+          "text": "\"Setting depth soft filter to \" << (enable_soft_filter_ ? \"ON\" : \"OFF\"));"
+        },
+        {
+          "line": 447,
+          "text": "// set depth sensor to filter"
+        },
+        {
+          "line": 450,
+          "text": "RCLCPP_ERROR(logger_, \"Failed to get depth sensor filter list\");"
+        },
+        {
+          "line": 566,
+          "text": "if (enable_stream_[DEPTH]) {"
+        },
+        {
+          "line": 567,
+          "text": "base_stream_ = DEPTH;"
+        },
+        {
+          "line": 590,
+          "text": "RCLCPP_INFO_STREAM(logger_, \"depth profile: \" << profile->width() << \"x\" << profile->height()"
+        },
+        {
+          "line": 755,
+          "text": "void OBCameraNode::startStreams() {"
+        },
+        {
+          "line": 901,
+          "text": "format_[DEPTH] = OB_FORMAT_Y16;"
+        },
+        {
+          "line": 902,
+          "text": "format_str_[DEPTH] = \"Y16\";"
+        },
+        {
+          "line": 903,
+          "text": "image_format_[DEPTH] = CV_16UC1;"
+        },
+        {
+          "line": 904,
+          "text": "encoding_[DEPTH] = sensor_msgs::image_encodings::TYPE_16UC1;"
+        },
+        {
+          "line": 905,
+          "text": "unit_step_size_[DEPTH] = sizeof(uint16_t);"
+        },
+        {
+          "line": 930,
+          "text": "setAndGetNodeParameter<std::string>(camera_name_, \"camera_name\", \"camera\");"
+        },
+        {
+          "line": 940,
+          "text": "if (stream_index == DEPTH) {"
+        },
+        {
+          "line": 992,
+          "text": "setAndGetNodeParameter(publish_tf_, \"publish_tf\", true);"
+        },
+        {
+          "line": 995,
+          "text": "setAndGetNodeParameter(enable_point_cloud_, \"enable_point_cloud\", false);"
+        },
+        {
+          "line": 998,
+          "text": "setAndGetNodeParameter(enable_colored_point_cloud_, \"enable_colored_point_cloud\", false);"
+        },
+        {
+          "line": 999,
+          "text": "setAndGetNodeParameter(enable_point_cloud_, \"enable_point_cloud\", false);"
+        },
+        {
+          "line": 1000,
+          "text": "setAndGetNodeParameter<std::string>(point_cloud_qos_, \"point_cloud_qos\", \"default\");"
+        },
+        {
+          "line": 1029,
+          "text": "if (enable_colored_point_cloud_) {"
+        },
+        {
+          "line": 1033,
+          "text": "enable_colored_point_cloud_ = false;"
+        },
+        {
+          "line": 1172,
+          "text": "if (depth_registration_ && enable_stream_[COLOR] && enable_stream_[DEPTH] &&"
+        },
+        {
+          "line": 1177,
+          "text": "RCLCPP_INFO_STREAM(logger_, \"enable depth scale \" << (enable_depth_scale_ ? \"ON\" : \"OFF\"));"
+        },
+        {
+          "line": 1196,
+          "text": "auto point_cloud_qos_profile = getRMWQosProfileFromString(point_cloud_qos_);"
+        },
+        {
+          "line": 1198,
+          "text": "point_cloud_qos_profile = rmw_qos_profile_default;"
+        },
+        {
+          "line": 1200,
+          "text": "if (enable_colored_point_cloud_) {"
+        },
+        {
+          "line": 1203,
+          "text": "rclcpp::QoS(rclcpp::QoSInitialization::from_rmw(point_cloud_qos_profile),"
+        },
+        {
+          "line": 1204,
+          "text": "point_cloud_qos_profile));"
+        },
+        {
+          "line": 1206,
+          "text": "if (enable_point_cloud_) {"
+        },
+        {
+          "line": 1208,
+          "text": "\"depth/points\", rclcpp::QoS(rclcpp::QoSInitialization::from_rmw(point_cloud_qos_profile),"
+        },
+        {
+          "line": 1209,
+          "text": "point_cloud_qos_profile));"
+        },
+        {
+          "line": 1219,
+          "text": "std::string topic = name + \"/image_raw\";"
+        },
+        {
+          "line": 1227,
+          "text": "std::make_shared<image_rcl_publisher>(*node_, topic, image_qos_profile);"
+        },
+        {
+          "line": 1230,
+          "text": "std::make_shared<image_transport_publisher>(*node_, topic, image_qos_profile);"
+        },
+        {
+          "line": 1233,
+          "text": "topic = name + \"/camera_info\";"
+        },
+        {
+          "line": 1240,
+          "text": "topic, rclcpp::QoS(rclcpp::QoSInitialization::from_rmw(camera_info_qos_profile),"
+        },
+        {
+          "line": 1298,
+          "text": "if (enable_stream_[DEPTH] && enable_stream_[INFRA0]) {"
+        },
+        {
+          "line": 1303,
+          "text": "if (enable_stream_[DEPTH] && enable_stream_[COLOR]) {"
+        },
+        {
+          "line": 1308,
+          "text": "if (enable_stream_[DEPTH] && enable_stream_[INFRA1]) {"
+        },
+        {
+          "line": 1313,
+          "text": "if (enable_stream_[DEPTH] && enable_stream_[INFRA2]) {"
+        },
+        {
+          "line": 1318,
+          "text": "if (enable_stream_[DEPTH] && enable_stream_[ACCEL]) {"
+        },
+        {
+          "line": 1323,
+          "text": "if (enable_stream_[DEPTH] && enable_stream_[GYRO]) {"
+        },
+        {
+          "line": 1332,
+          "text": "filter_status_pub_->publish(msg);"
+        },
+        {
+          "line": 1337,
+          "text": "if (depth_registration_ || enable_colored_point_cloud_) {"
+        },
+        {
+          "line": 1343,
+          "text": "if (enable_point_cloud_ && frame_set->depthFrame() != nullptr) {"
+        },
+        {
+          "line": 1358,
+          "text": "!enable_point_cloud_ || !depth_frame_) {"
+        },
+        {
+          "line": 1361,
+          "text": "std::lock_guard<decltype(point_cloud_mutex_)> point_cloud_msg_lock(point_cloud_mutex_);"
+        },
+        {
+          "line": 1364,
+          "text": "RCLCPP_ERROR_STREAM(logger_, \"depth frame is null\");"
+        },
+        {
+          "line": 1375,
+          "text": "depth_point_cloud_filter_.setCameraParam(camera_params);"
+        },
+        {
+          "line": 1377,
+          "text": "depth_point_cloud_filter_.setPositionDataScaled(depth_scale);"
+        },
+        {
+          "line": 1378,
+          "text": "depth_point_cloud_filter_.setCreatePointFormat(OB_FORMAT_POINT);"
+        },
+        {
+          "line": 1379,
+          "text": "auto result_frame = depth_point_cloud_filter_.process(depth_frame);"
+        },
+        {
+          "line": 1381,
+          "text": "RCLCPP_ERROR_STREAM(logger_, \"Failed to process depth frame\");"
+        },
+        {
+          "line": 1388,
+          "text": "auto point_cloud_msg = std::make_unique<sensor_msgs::msg::PointCloud2>();"
+        },
+        {
+          "line": 1389,
+          "text": "sensor_msgs::PointCloud2Modifier modifier(*point_cloud_msg);"
+        },
+        {
+          "line": 1392,
+          "text": "point_cloud_msg->width = depth_frame->width();"
+        },
+        {
+          "line": 1393,
+          "text": "point_cloud_msg->height = depth_frame->height();"
+        },
+        {
+          "line": 1394,
+          "text": "point_cloud_msg->row_step = point_cloud_msg->width * point_cloud_msg->point_step;"
+        },
+        {
+          "line": 1395,
+          "text": "point_cloud_msg->data.resize(point_cloud_msg->height * point_cloud_msg->row_step);"
+        },
+        {
+          "line": 1396,
+          "text": "sensor_msgs::PointCloud2Iterator<float> iter_x(*point_cloud_msg, \"x\");"
+        },
+        {
+          "line": 1397,
+          "text": "sensor_msgs::PointCloud2Iterator<float> iter_y(*point_cloud_msg, \"y\");"
+        },
+        {
+          "line": 1398,
+          "text": "sensor_msgs::PointCloud2Iterator<float> iter_z(*point_cloud_msg, \"z\");"
+        },
+        {
+          "line": 1419,
+          "text": "point_cloud_msg->is_dense = true;"
+        },
+        {
+          "line": 1420,
+          "text": "point_cloud_msg->width = valid_count;"
+        },
+        {
+          "line": 1421,
+          "text": "point_cloud_msg->height = 1;"
+        },
+        {
+          "line": 1426,
+          "text": "std::string frame_id = depth_registration_ ? optical_frame_id_[COLOR] : optical_frame_id_[DEPTH];"
+        },
+        {
+          "line": 1427,
+          "text": "point_cloud_msg->header.stamp = timestamp;"
+        },
+        {
+          "line": 1428,
+          "text": "point_cloud_msg->header.frame_id = frame_id;"
+        },
+        {
+          "line": 1429,
+          "text": "if (save_point_cloud_) {"
+        },
+        {
+          "line": 1430,
+          "text": "save_point_cloud_ = false;"
+        },
+        {
+          "line": 1435,
+          "text": "std::string filename = current_path + \"/point_cloud/points_\" + ss.str() + \".ply\";"
+        },
+        {
+          "line": 1436,
+          "text": "if (!std::filesystem::exists(current_path + \"/point_cloud\")) {"
+        },
+        {
+          "line": 1437,
+          "text": "std::filesystem::create_directory(current_path + \"/point_cloud\");"
+        },
+        {
+          "line": 1441,
+          "text": "saveDepthPointsToPly(point_cloud_msg, filename);"
+        },
+        {
+          "line": 1446,
+          "text": "depth_cloud_pub_->publish(std::move(point_cloud_msg));"
+        },
+        {
+          "line": 1452,
+          "text": "!enable_colored_point_cloud_ || !depth_frame_) {"
+        },
+        {
+          "line": 1457,
+          "text": "std::lock_guard<decltype(point_cloud_mutex_)> point_cloud_msg_lock(point_cloud_mutex_);"
+        },
+        {
+          "line": 1468,
+          "text": "RCLCPP_DEBUG(logger_, \"Depth (%d x %d) and color (%d x %d) frame size mismatch\", depth_width,"
+        },
+        {
+          "line": 1495,
+          "text": "CHECK_NOTNULL(rgb_point_cloud_buffer_);"
+        },
+        {
+          "line": 1496,
+          "text": "uint32_t point_cloud_buffer_size = color_width * color_height * sizeof(OBColorPoint);"
+        },
+        {
+          "line": 1497,
+          "text": "if (point_cloud_buffer_size > rgb_point_cloud_buffer_size_) {"
+        },
+        {
+          "line": 1498,
+          "text": "delete[] rgb_point_cloud_buffer_;"
+        },
+        {
+          "line": 1499,
+          "text": "rgb_point_cloud_buffer_ = new uint8_t[point_cloud_buffer_size];"
+        },
+        {
+          "line": 1500,
+          "text": "rgb_point_cloud_buffer_size_ = point_cloud_buffer_size;"
+        },
+        {
+          "line": 1502,
+          "text": "memset(rgb_point_cloud_buffer_, 0, rgb_point_cloud_buffer_size_);"
+        },
+        {
+          "line": 1503,
+          "text": "auto *point_cloud = (OBColorPoint *)rgb_point_cloud_buffer_;"
+        },
+        {
+          "line": 1505,
+          "text": "color_data, point_cloud);"
+        },
+        {
+          "line": 1506,
+          "text": "auto point_cloud_msg = std::make_unique<sensor_msgs::msg::PointCloud2>();"
+        },
+        {
+          "line": 1507,
+          "text": "sensor_msgs::PointCloud2Modifier modifier(*point_cloud_msg);"
+        },
+        {
+          "line": 1509,
+          "text": "point_cloud_msg->width = color_frame->width();"
+        },
+        {
+          "line": 1510,
+          "text": "point_cloud_msg->height = color_frame->height();"
+        },
+        {
+          "line": 1512,
+          "text": "point_cloud_msg->point_step ="
+        },
+        {
+          "line": 1513,
+          "text": "addPointField(*point_cloud_msg, format_str, 1, sensor_msgs::msg::PointField::FLOAT32,"
+        },
+        {
+          "line": 1514,
+          "text": "static_cast<int>(point_cloud_msg->point_step));"
+        },
+        {
+          "line": 1515,
+          "text": "point_cloud_msg->row_step = point_cloud_msg->width * point_cloud_msg->point_step;"
+        },
+        {
+          "line": 1516,
+          "text": "point_cloud_msg->data.resize(point_cloud_msg->height * point_cloud_msg->row_step);"
+        },
+        {
+          "line": 1517,
+          "text": "sensor_msgs::PointCloud2Iterator<float> iter_x(*point_cloud_msg, \"x\");"
+        },
+        {
+          "line": 1518,
+          "text": "sensor_msgs::PointCloud2Iterator<float> iter_y(*point_cloud_msg, \"y\");"
+        },
+        {
+          "line": 1519,
+          "text": "sensor_msgs::PointCloud2Iterator<float> iter_z(*point_cloud_msg, \"z\");"
+        },
+        {
+          "line": 1520,
+          "text": "sensor_msgs::PointCloud2Iterator<uint8_t> iter_r(*point_cloud_msg, \"r\");"
+        },
+        {
+          "line": 1521,
+          "text": "sensor_msgs::PointCloud2Iterator<uint8_t> iter_g(*point_cloud_msg, \"g\");"
+        },
+        {
+          "line": 1522,
+          "text": "sensor_msgs::PointCloud2Iterator<uint8_t> iter_b(*point_cloud_msg, \"b\");"
+        },
+        {
+          "line": 1530,
+          "text": "bool valid_point = point_cloud[i].z >= min_depth && point_cloud[i].z <= max_depth;"
+        },
+        {
+          "line": 1532,
+          "text": "*iter_x = static_cast<float>(point_cloud[i].x / 1000.0);"
+        },
+        {
+          "line": 1533,
+          "text": "*iter_y = static_cast<float>(point_cloud[i].y / 1000.0);"
+        },
+        {
+          "line": 1534,
+          "text": "*iter_z = static_cast<float>(point_cloud[i].z / 1000.0);"
+        },
+        {
+          "line": 1535,
+          "text": "*iter_r = static_cast<uint8_t>(point_cloud[i].r);"
+        },
+        {
+          "line": 1536,
+          "text": "*iter_g = static_cast<uint8_t>(point_cloud[i].g);"
+        },
+        {
+          "line": 1537,
+          "text": "*iter_b = static_cast<uint8_t>(point_cloud[i].b);"
+        },
+        {
+          "line": 1547,
+          "text": "point_cloud_msg->is_dense = true;"
+        },
+        {
+          "line": 1548,
+          "text": "point_cloud_msg->width = valid_count;"
+        },
+        {
+          "line": 1549,
+          "text": "point_cloud_msg->height = 1;"
+        },
+        {
+          "line": 1554,
+          "text": "point_cloud_msg->header.stamp = timestamp;"
+        },
+        {
+          "line": 1555,
+          "text": "point_cloud_msg->header.frame_id = optical_frame_id_[COLOR];"
+        },
+        {
+          "line": 1556,
+          "text": "if (save_colored_point_cloud_) {"
+        },
+        {
+          "line": 1557,
+          "text": "save_colored_point_cloud_ = false;"
+        },
+        {
+          "line": 1562,
+          "text": "std::string filename = current_path + \"/point_cloud/colored_points_\" + ss.str() + \".ply\";"
+        },
+        {
+          "line": 1563,
+          "text": "if (!std::filesystem::exists(current_path + \"/point_cloud\")) {"
+        },
+        {
+          "line": 1564,
+          "text": "std::filesystem::create_directory(current_path + \"/point_cloud\");"
+        },
+        {
+          "line": 1568,
+          "text": "saveRGBPointCloudMsgToPly(point_cloud_msg, filename);"
+        },
+        {
+          "line": 1575,
+          "text": "depth_registration_cloud_pub_->publish(std::move(point_cloud_msg));"
+        },
+        {
+          "line": 1592,
+          "text": "RCLCPP_ERROR_STREAM(logger_, \"Depth filter process failed\");"
+        },
+        {
+          "line": 1647,
+          "text": "RCLCPP_ERROR(logger_, \"Failed to align depth frame to color frame\");"
+        },
+        {
+          "line": 1651,
+          "text": "\"Depth registration is disabled or align filter is null or depth frame is \""
+        },
+        {
+          "line": 1679,
+          "text": "if (stream_index == DEPTH) {"
+        },
+        {
+          "line": 1766,
+          "text": "if (enable_colored_point_cloud_ && depth_registration_cloud_pub_->get_subscription_count() > 0) {"
+        },
+        {
+          "line": 1903,
+          "text": "std::string frame_id = optical_frame_id_[stream_index];"
+        },
+        {
+          "line": 1904,
+          "text": "if (depth_registration_ && stream_index == DEPTH) {"
+        },
+        {
+          "line": 1905,
+          "text": "frame_id = depth_aligned_frame_id_[stream_index];"
+        },
+        {
+          "line": 1912,
+          "text": "camera_info.header.frame_id = frame_id;"
+        },
+        {
+          "line": 1929,
+          "text": "camera_info_publishers_[stream_index]->publish(camera_info);"
+        },
+        {
+          "line": 1950,
+          "text": "if (stream_index == DEPTH) {"
+        },
+        {
+          "line": 1962,
+          "text": "image_msg->header.frame_id = frame_id;"
+        },
+        {
+          "line": 1965,
+          "text": "image_publishers_[stream_index]->publish(std::move(image_msg));"
+        },
+        {
+          "line": 1976,
+          "text": "undistorted_image_msg->header.frame_id = frame_id;"
+        },
+        {
+          "line": 1977,
+          "text": "color_undistortion_publisher_->publish(std::move(undistorted_image_msg));"
+        },
+        {
+          "line": 2005,
+          "text": "metadata_publisher->publish(metadata_msg);"
+        },
+        {
+          "line": 2074,
+          "text": "imu_msg.header.frame_id = imu_optical_frame_id_;"
+        },
+        {
+          "line": 2081,
+          "text": "gyro_info.header.frame_id = imu_optical_frame_id_;"
+        },
+        {
+          "line": 2082,
+          "text": "imu_info_publishers_[GYRO]->publish(gyro_info);"
+        },
+        {
+          "line": 2093,
+          "text": "imu_info_publishers_[ACCEL]->publish(accel_info);"
+        },
+        {
+          "line": 2094,
+          "text": "imu_gyro_accel_publisher_->publish(imu_msg);"
+        },
+        {
+          "line": 2115,
+          "text": "imu_msg.header.frame_id = optical_frame_id_[stream_index];"
+        },
+        {
+          "line": 2121,
+          "text": "imu_info.header.frame_id = imu_optical_frame_id_;"
+        },
+        {
+          "line": 2122,
+          "text": "imu_info_publishers_[stream_index]->publish(imu_info);"
+        },
+        {
+          "line": 2139,
+          "text": "imu_publishers_[stream_index]->publish(imu_msg);"
+        },
+        {
+          "line": 2143,
+          "text": "imu_msg.header.frame_id = \"imu_link\";"
+        },
+        {
+          "line": 2179,
+          "text": "if ((depth_w * height_[DEPTH] == depth_h * width_[DEPTH]) &&"
+        },
+        {
+          "line": 2193,
+          "text": "if (depth_w == width_[DEPTH] && depth_h == height_[DEPTH]) {"
+        },
+        {
+          "line": 2203,
+          "text": "if (depth_w * height_[DEPTH] == depth_h * width_[DEPTH]) {"
+        },
+        {
+          "line": 2240,
+          "text": "msg.header.frame_id = from;"
+        },
+        {
+          "line": 2302,
+          "text": "if ((pid == FEMTO_BOLT_PID || pid == FEMTO_MEGA_PID) && enable_stream_[DEPTH] &&"
+        },
+        {
+          "line": 2304,
+          "text": "// calc depth to color"
+        },
+        {
+          "line": 2314,
+          "text": "if (enable_stream_[DEPTH] && enable_stream_[COLOR]) {"
+        },
+        {
+          "line": 2315,
+          "text": "static const char *frame_id = \"depth_to_color_extrinsics\";"
+        },
+        {
+          "line": 2321,
+          "text": "\"Failed to get \" << frame_id << \" extrinsic: \" << e.getMessage());"
+        },
+        {
+          "line": 2325,
+          "text": "auto ex_msg = obExtrinsicsToMsg(ex, frame_id);"
+        },
+        {
+          "line": 2327,
+          "text": "depth_to_other_extrinsics_publishers_[COLOR]->publish(ex_msg);"
+        },
+        {
+          "line": 2329,
+          "text": "if (enable_stream_[DEPTH] && enable_stream_[INFRA0]) {"
+        },
+        {
+          "line": 2330,
+          "text": "static const char *frame_id = \"depth_to_ir_extrinsics\";"
+        },
+        {
+          "line": 2336,
+          "text": "\"Failed to get \" << frame_id << \" extrinsic: \" << e.getMessage());"
+        },
+        {
+          "line": 2340,
+          "text": "auto ex_msg = obExtrinsicsToMsg(ex, frame_id);"
+        },
+        {
+          "line": 2342,
+          "text": "depth_to_other_extrinsics_publishers_[INFRA0]->publish(ex_msg);"
+        },
+        {
+          "line": 2344,
+          "text": "if (enable_stream_[DEPTH] && enable_stream_[INFRA1]) {"
+        },
+        {
+          "line": 2345,
+          "text": "static const char *frame_id = \"depth_to_left_ir_extrinsics\";"
+        },
+        {
+          "line": 2351,
+          "text": "\"Failed to get \" << frame_id << \" extrinsic: \" << e.getMessage());"
+        },
+        {
+          "line": 2355,
+          "text": "auto ex_msg = obExtrinsicsToMsg(ex, frame_id);"
+        },
+        {
+          "line": 2357,
+          "text": "depth_to_other_extrinsics_publishers_[INFRA1]->publish(ex_msg);"
+        },
+        {
+          "line": 2359,
+          "text": "if (enable_stream_[DEPTH] && enable_stream_[INFRA2]) {"
+        },
+        {
+          "line": 2360,
+          "text": "static const char *frame_id = \"depth_to_right_ir_extrinsics\";"
+        },
+        {
+          "line": 2366,
+          "text": "\"Failed to get \" << frame_id << \" extrinsic: \" << e.getMessage());"
+        },
+        {
+          "line": 2371,
+          "text": "auto ex_msg = obExtrinsicsToMsg(ex, frame_id);"
+        },
+        {
+          "line": 2373,
+          "text": "depth_to_other_extrinsics_publishers_[INFRA2]->publish(ex_msg);"
+        },
+        {
+          "line": 2375,
+          "text": "if (enable_stream_[DEPTH] && enable_stream_[ACCEL]) {"
+        },
+        {
+          "line": 2376,
+          "text": "static const char *frame_id = \"depth_to_accel_extrinsics\";"
+        },
+        {
+          "line": 2382,
+          "text": "\"Failed to get \" << frame_id << \" extrinsic: \" << e.getMessage());"
+        },
+        {
+          "line": 2386,
+          "text": "auto ex_msg = obExtrinsicsToMsg(ex, frame_id);"
+        },
+        {
+          "line": 2388,
+          "text": "depth_to_other_extrinsics_publishers_[ACCEL]->publish(ex_msg);"
+        },
+        {
+          "line": 2390,
+          "text": "if (enable_stream_[DEPTH] && enable_stream_[GYRO]) {"
+        },
+        {
+          "line": 2391,
+          "text": "static const char *frame_id = \"depth_to_gyro_extrinsics\";"
+        },
+        {
+          "line": 2397,
+          "text": "\"Failed to get \" << frame_id << \" extrinsic: \" << e.getMessage());"
+        },
+        {
+          "line": 2401,
+          "text": "auto ex_msg = obExtrinsicsToMsg(ex, frame_id);"
+        },
+        {
+          "line": 2403,
+          "text": "depth_to_other_extrinsics_publishers_[GYRO]->publish(ex_msg);"
+        },
+        {
+          "line": 2526,
+          "text": "imu_info.header.frame_id = optical_frame_id_[stream_index];"
+        },
+        {
+          "line": 2571,
+          "text": "}  // namespace orbbec_camera"
+        }
+      ]
+    },
+    "opt/limo_ws/src/OrbbecSDK_ROS2/orbbec_camera/src/ob_camera_node_driver.cpp": {
+      "sha256": "cd109fa3ba76fe912d58d0b27de3739b5580f54ff617983f407d1f06ef14962d",
+      "relevant_lines": [
+        {
+          "line": 22,
+          "text": "#include <ament_index_cpp/get_package_share_directory.hpp>"
+        },
+        {
+          "line": 71,
+          "text": "namespace orbbec_camera {"
+        },
+        {
+          "line": 77,
+          "text": "config_path_(ament_index_cpp::get_package_share_directory(\"orbbec_camera\") +"
+        },
+        {
+          "line": 116,
+          "text": "g_camera_name = declare_parameter<std::string>(\"camera_name\", g_camera_name);"
+        },
+        {
+          "line": 135,
+          "text": "reboot_device_srv_ = this->create_service<std_srvs::srv::Empty>("
+        },
+        {
+          "line": 182,
+          "text": "std::lock_guard<decltype(device_lock_)> lock(device_lock_);"
+        },
+        {
+          "line": 247,
+          "text": "std::lock_guard<decltype(device_lock_)> device_lock(device_lock_);"
+        },
+        {
+          "line": 288,
+          "text": "RCLCPP_INFO_STREAM(logger_, \"Connecting to device with usb port: \" << usb_port_);"
+        },
+        {
+          "line": 307,
+          "text": "std::lock_guard<decltype(device_lock_)> lock(device_lock_);"
+        },
+        {
+          "line": 343,
+          "text": "RCLCPP_INFO_STREAM(logger_, \"Before lock: Select device usb port: \" << usb_port);"
+        },
+        {
+          "line": 344,
+          "text": "std::lock_guard<decltype(device_lock_)> lock(device_lock_);"
+        },
+        {
+          "line": 345,
+          "text": "RCLCPP_INFO_STREAM(logger_, \"After lock: Select device usb port: \" << usb_port);"
+        },
+        {
+          "line": 348,
+          "text": "RCLCPP_INFO_STREAM(logger_, \"getDeviceByUid device usb port \" << usb_port << \" done\");"
+        },
+        {
+          "line": 350,
+          "text": "RCLCPP_ERROR_STREAM(logger_, \"getDeviceByUid device usb port \" << usb_port << \" failed\");"
+        },
+        {
+          "line": 352,
+          "text": "\"Please use script to get usb port: \""
+        },
+        {
+          "line": 408,
+          "text": "ob_camera_node_->startStreams();"
+        },
+        {
+          "line": 431,
+          "text": "}  // namespace orbbec_camera"
+        },
+        {
+          "line": 435,
+          "text": "RCLCPP_ERROR_STREAM(logger_, \"Invalid net device ip or port\");"
+        },
+        {
+          "line": 498,
+          "text": "}  // namespace orbbec_camera"
+        }
+      ]
+    },
+    "opt/limo_ws/src/limo_ros2/limo_base/src/limo_base_node.cpp": {
+      "sha256": "f709268fddc48c171e3bb6fe317a8496d1fbfe6ecc196035bcecaa336aa72a4a",
+      "relevant_lines": [
+        {
+          "line": 5,
+          "text": "* Redistribution and use in source and binary forms, with or without"
+        },
+        {
+          "line": 8,
+          "text": "* 1. Redistributions of source code must retain the above copyright notice, this"
+        },
+        {
+          "line": 31,
+          "text": "using namespace AgileX;"
+        }
+      ]
+    },
+    "opt/limo_ws/src/limo_ros2/limo_base/src/limo_driver.cpp": {
+      "sha256": "d3a363326a546717faad4a6a35d49aa4f019d9b2541801c9f4c6bca03f4847d5",
+      "relevant_lines": [
+        {
+          "line": 5,
+          "text": "* Redistribution and use in source and binary forms, with or without"
+        },
+        {
+          "line": 8,
+          "text": "* 1. Redistributions of source code must retain the above copyright notice, this"
+        },
+        {
+          "line": 34,
+          "text": "namespace AgileX {"
+        },
+        {
+          "line": 55,
+          "text": "std::cout << \"- port name: \" << port_name << std::endl;"
+        },
+        {
+          "line": 59,
+          "text": "std::cout << \"- odom topic name: \" << pub_odom_tf_ << std::endl;"
+        },
+        {
+          "line": 73,
+          "text": "motion_mode_ = MODE_MCNAMU;"
+        },
+        {
+          "line": 80,
+          "text": "motion_cmd_sub_= this->create_subscription<geometry_msgs::msg::Twist>("
+        },
+        {
+          "line": 81,
+          "text": "\"/cmd_vel\",10,std::bind(&LimoDriver::twistCmdCallback,this,std::placeholders::_1));"
+        },
+        {
+          "line": 86,
+          "text": "// motion_cmd_sub_ = nh.subscribe<geometry_msgs::Twist>(\"/cmd_vel\", 5, &LimoDriver::twistCmdCallback, this);"
+        },
+        {
+          "line": 88,
+          "text": "// connect to the serial port"
+        },
+        {
+          "line": 93,
+          "text": "this->enableCommandedMode();"
+        },
+        {
+          "line": 99,
+          "text": "RCLCPP_INFO(this->get_logger(),\"Open the serial port:'%s'\",port_name.c_str());"
+        },
+        {
+          "line": 120,
+          "text": "//         enableCommandedMode();"
+        },
+        {
+          "line": 121,
+          "text": "//         RCLCPP_INFO(this->get_logger(),\"Open the serial port:'%s'\",port_name.c_str());"
+        },
+        {
+          "line": 140,
+          "text": "RCLCPP_INFO(this->get_logger(),\"connet the serial port:'%s'\",dev_name.c_str());"
+        },
+        {
+          "line": 143,
+          "text": "if (port_->openPort() == 0) {"
+        },
+        {
+          "line": 156,
+          "text": "// RCLCPP_INFO(this->get_logger(),\"connet the serial port:2\");"
+        },
+        {
+          "line": 158,
+          "text": "// RCLCPP_INFO(this->get_logger(),\"connet the serial port:3\");"
+        },
+        {
+          "line": 162,
+          "text": "// RCLCPP_INFO(this->get_logger(),\"connet the serial port:'%s'\",port_->readByte(&rx_data));"
+        },
+        {
+          "line": 165,
+          "text": "// RCLCPP_INFO(this->get_logger(),\"connet the serial port:4\");"
+        },
+        {
+          "line": 168,
+          "text": "// RCLCPP_INFO(this->get_logger(),\"connet the serial port success readData:\");"
+        },
+        {
+          "line": 175,
+          "text": "// RCLCPP_INFO(this->get_logger(),\"connet the serial port state:'%d'\",state);"
+        },
+        {
+          "line": 275,
+          "text": "motion_mode_ = frame.data[6];"
+        },
+        {
+          "line": 280,
+          "text": "battervyoltage, error_code, motion_mode_);"
+        },
+        {
+          "line": 383,
+          "text": "void LimoDriver::enableCommandedMode() {"
+        },
+        {
+          "line": 395,
+          "text": "sendFrame(frame);"
+        },
+        {
+          "line": 396,
+          "text": "RCLCPP_INFO(this->get_logger(),\"enableCommandedMode :\");"
+        },
+        {
+          "line": 399,
+          "text": "void LimoDriver::setMotionCommand(double linear_vel, double angular_vel,"
+        },
+        {
+          "line": 416,
+          "text": "sendFrame(frame);"
+        },
+        {
+          "line": 417,
+          "text": "//RCLCPP_INFO(this->get_logger(),\"setMotionCommand :\");"
+        },
+        {
+          "line": 420,
+          "text": "void LimoDriver::sendFrame(const LimoFrame& frame) {"
+        },
+        {
+          "line": 433,
+          "text": "port_->writeData(data, frame_len);"
+        },
+        {
+          "line": 435,
+          "text": "void LimoDriver::twistCmdCallback(const geometry_msgs::msg::Twist::SharedPtr msg)"
+        },
+        {
+          "line": 437,
+          "text": "switch (motion_mode_) {"
+        },
+        {
+          "line": 439,
+          "text": "setMotionCommand(msg->linear.x, msg->angular.z, 0, 0);"
+        },
+        {
+          "line": 466,
+          "text": "setMotionCommand(msg->linear.x, 0, 0, steering_angle);"
+        },
+        {
+          "line": 470,
+          "text": "setMotionCommand(msg->linear.x, msg->angular.z, msg->linear.y, 0);"
+        },
+        {
+          "line": 474,
+          "text": "// ROS_INFO(\"motion mode not supported in receive cmd_vel\");waring"
+        },
+        {
+          "line": 485,
+          "text": "imu_msg.header.frame_id = imu_frame_;"
+        },
+        {
+          "line": 530,
+          "text": "imu_publisher_->publish(imu_msg);"
+        },
+        {
+          "line": 544,
+          "text": "switch (motion_mode_) {"
+        },
+        {
+          "line": 598,
+          "text": "tf_msg.header.frame_id = odom_frame_;"
+        },
+        {
+          "line": 614,
+          "text": "odom_msg.header.frame_id = odom_frame_;"
+        },
+        {
+          "line": 633,
+          "text": "odom_publisher_->publish(odom_msg);"
+        },
+        {
+          "line": 637,
+          "text": "double battery_voltage, uint16_t error_code, int8_t motion_mode) {"
+        },
+        {
+          "line": 645,
+          "text": "status_msg.motion_mode = motion_mode;"
+        },
+        {
+          "line": 647,
+          "text": "status_publisher_->publish(status_msg);"
+        }
+      ]
+    },
+    "opt/limo_ws/src/limo_ros2/limo_base/src/serial_port.cpp": {
+      "sha256": "ddade3beae1a5c43a437e4e2ee148da7dd33aff1f024909be7bc12abcfd076e0",
+      "relevant_lines": [
+        {
+          "line": 5,
+          "text": "* Redistribution and use in source and binary forms, with or without"
+        },
+        {
+          "line": 8,
+          "text": "* 1. Redistributions of source code must retain the above copyright notice, this"
+        },
+        {
+          "line": 31,
+          "text": "#include \"limo_base/serial_port.h\""
+        },
+        {
+          "line": 34,
+          "text": "namespace AgileX {"
+        },
+        {
+          "line": 36,
+          "text": "int SerialPort::openPort() {"
+        }
+      ]
+    },
+    "opt/limo_ws/src/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp": {
+      "sha256": "5b0bfed1d57a68d1da566aee77da2ba01f023ce586fe9a733d542f497364af1b",
+      "relevant_lines": [
+        {
+          "line": 44,
+          "text": "node->declare_parameter(\"port\", str_optvalue);"
+        },
+        {
+          "line": 45,
+          "text": "node->get_parameter(\"port\", str_optvalue);"
+        },
+        {
+          "line": 46,
+          "text": "///lidar port"
+        },
+        {
+          "line": 55,
+          "text": "std::string frame_id = \"laser_frame\";"
+        },
+        {
+          "line": 56,
+          "text": "node->declare_parameter(\"frame_id\", frame_id);"
+        },
+        {
+          "line": 57,
+          "text": "node->get_parameter(\"frame_id\", frame_id);"
+        },
+        {
+          "line": 60,
+          "text": "/// lidar baudrate"
+        },
+        {
+          "line": 62,
+          "text": "node->declare_parameter(\"baudrate\", optval);"
+        },
+        {
+          "line": 63,
+          "text": "node->get_parameter(\"baudrate\", optval);"
+        },
+        {
+          "line": 109,
+          "text": "node->declare_parameter(\"auto_reconnect\", b_optvalue);"
+        },
+        {
+          "line": 110,
+          "text": "node->get_parameter(\"auto_reconnect\", b_optvalue);"
+        },
+        {
+          "line": 160,
+          "text": "ret = laser.turnOn();"
+        },
+        {
+          "line": 172,
+          "text": "return laser.turnOff();"
+        },
+        {
+          "line": 175,
+          "text": "auto stop_service = node->create_service<std_srvs::srv::Empty>(\"stop_scan\",stop_scan_service);"
+        },
+        {
+          "line": 182,
+          "text": "return laser.turnOn();"
+        },
+        {
+          "line": 185,
+          "text": "auto start_service = node->create_service<std_srvs::srv::Empty>(\"start_scan\",start_scan_service);"
+        },
+        {
+          "line": 199,
+          "text": "scan_msg->header.frame_id = frame_id;"
+        },
+        {
+          "line": 219,
+          "text": "laser_pub->publish(*scan_msg);"
+        },
+        {
+          "line": 234,
+          "text": "laser.turnOff();"
+        }
+      ]
+    },
+    "opt/limo_ws/install/share/limo_base/launch/limo_base.launch.py": {
+      "sha256": "73ad982699220919e17061d21ea7be5ddae5f614cf528d8b7e4e60e5d4d22f3f",
+      "relevant_lines": [
+        {
+          "line": 5,
+          "text": "from ament_index_python.packages import get_package_share_directory"
+        },
+        {
+          "line": 7,
+          "text": "from launch.actions import DeclareLaunchArgument, ExecuteProcess"
+        },
+        {
+          "line": 14,
+          "text": "port_name_arg = DeclareLaunchArgument('port_name', default_value='ttyTHS0',"
+        },
+        {
+          "line": 16,
+          "text": "odom_frame_arg = DeclareLaunchArgument('odom_frame', default_value='odom',"
+        },
+        {
+          "line": 18,
+          "text": "base_link_frame_arg = DeclareLaunchArgument('base_frame', default_value='base_link',"
+        },
+        {
+          "line": 20,
+          "text": "odom_topic_arg = DeclareLaunchArgument('odom_topic_name', default_value='odom',"
+        },
+        {
+          "line": 21,
+          "text": "description='Odometry topic name')"
+        },
+        {
+          "line": 22,
+          "text": "odom_tf_arg = DeclareLaunchArgument('pub_odom_tf', default_value='True',"
+        },
+        {
+          "line": 23,
+          "text": "description='Odometry topic name')"
+        },
+        {
+          "line": 24,
+          "text": "sim_control_rate_arg = DeclareLaunchArgument('control_rate', default_value='50',"
+        },
+        {
+          "line": 26,
+          "text": "use_mcnamu_arg = DeclareLaunchArgument('use_mcnamu', default_value='False',"
+        },
+        {
+          "line": 32,
+          "text": "package='limo_base',"
+        },
+        {
+          "line": 33,
+          "text": "executable='limo_base',  #foxy executable='limo_base',"
+        }
+      ]
+    },
+    "opt/limo_ws/install/share/limo_base/launch/open_ydlidar_launch.py": {
+      "sha256": "6c8098c39d538c7443e09ff9045707867772ad7e9f95d978a1e45b732a8c3549",
+      "relevant_lines": [
+        {
+          "line": 15,
+          "text": "from ament_index_python.packages import get_package_share_directory"
+        },
+        {
+          "line": 20,
+          "text": "from launch.actions import DeclareLaunchArgument"
+        },
+        {
+          "line": 29,
+          "text": "share_dir = get_package_share_directory('limo_bringup')"
+        },
+        {
+          "line": 33,
+          "text": "params_declare = DeclareLaunchArgument("
+        },
+        {
+          "line": 39,
+          "text": "package='ydlidar_ros2_driver',"
+        },
+        {
+          "line": 40,
+          "text": "node_executable='ydlidar_ros2_driver_node',"
+        },
+        {
+          "line": 48,
+          "text": "package='tf2_ros',"
+        },
+        {
+          "line": 49,
+          "text": "node_executable='static_transform_publisher',"
+        }
+      ]
+    },
+    "opt/limo_ws/install/share/limo_base/package.xml": {
+      "sha256": "d971cf6368b02544424beba90097f1662ee148f31a46ecc394815c85db429569",
+      "relevant_lines": [
+        {
+          "line": 4,
+          "text": "<name>limo_base</name>"
+        },
+        {
+          "line": 5,
+          "text": "<version>0.0.1</version>"
+        },
+        {
+          "line": 12,
+          "text": "<depend>rclcpp</depend>"
+        },
+        {
+          "line": 13,
+          "text": "<depend>std_msgs</depend>"
+        },
+        {
+          "line": 14,
+          "text": "<depend>tf2</depend>"
+        },
+        {
+          "line": 15,
+          "text": "<depend>tf2_ros</depend>"
+        },
+        {
+          "line": 16,
+          "text": "<depend>tf2_geometry_msgs</depend>"
+        },
+        {
+          "line": 17,
+          "text": "<depend>nav_msgs</depend>"
+        },
+        {
+          "line": 18,
+          "text": "<depend>geometry_msgs</depend>"
+        },
+        {
+          "line": 20,
+          "text": "<exec_depend>limo_msgs</exec_depend>"
+        }
+      ]
+    },
+    "opt/limo_ws/install/share/limo_bringup/package.xml": {
+      "sha256": "bba0c4822e259afa73b12a2c7def4f9dae2cb1a2c7766d7942f747fab591727a",
+      "relevant_lines": [
+        {
+          "line": 3,
+          "text": "<name>limo_bringup</name>"
+        },
+        {
+          "line": 4,
+          "text": "<version>0.0.0</version>"
+        },
+        {
+          "line": 15,
+          "text": "<depend>rclcpp</depend>"
+        },
+        {
+          "line": 16,
+          "text": "<depend>std_msgs</depend>"
+        },
+        {
+          "line": 17,
+          "text": "<depend>nav_msgs</depend>"
+        },
+        {
+          "line": 18,
+          "text": "<depend>geometry_msgs</depend>"
+        },
+        {
+          "line": 19,
+          "text": "<depend>sensor_msgs</depend>"
+        },
+        {
+          "line": 20,
+          "text": "<depend>limo_msgs</depend>"
+        },
+        {
+          "line": 21,
+          "text": "<depend>tf2</depend>"
+        },
+        {
+          "line": 22,
+          "text": "<depend>tf2_ros</depend>"
+        },
+        {
+          "line": 24,
+          "text": "<exec_depend>teleop_twist_keyboard</exec_depend>"
+        }
+      ]
+    },
+    "opt/limo_ws/install/share/limo_bringup/param/ydlidar.yaml": {
+      "sha256": "3923e45c37b61e3749a36a03139ca0aa14fba262b74bb9d33c50ad61db7262c5",
+      "relevant_lines": [
+        {
+          "line": 3,
+          "text": "port: /dev/ydlidar"
+        },
+        {
+          "line": 4,
+          "text": "frame_id: laser_frame"
+        },
+        {
+          "line": 6,
+          "text": "baudrate: 115200"
+        },
+        {
+          "line": 14,
+          "text": "auto_reconnect: true"
+        }
+      ]
+    },
+    "opt/limo_ws/install/share/limo_jazzy_bringup/launch/base.launch.py": {
+      "sha256": "4ecd90db9b80a8e8cd0a766f9ca343979ffb96a60dc598875bffb564b1cfd436",
+      "relevant_lines": [
+        {
+          "line": 1,
+          "text": "\"\"\"limo_base (motor controller, odometry, IMU) under /<namespace>."
+        },
+        {
+          "line": 4,
+          "text": "/cmd_vel), so PushRosNamespace can't move them; they're remapped explicitly instead."
+        },
+        {
+          "line": 5,
+          "text": "Odometry drives <namespace>/base_footprint (REP-105, ground level); description.launch.py"
+        },
+        {
+          "line": 7,
+          "text": "robots can share one TF tree, with every frame prefixed by the namespace."
+        },
+        {
+          "line": 12,
+          "text": "from ament_index_python.packages import get_package_share_directory"
+        },
+        {
+          "line": 14,
+          "text": "from launch.actions import DeclareLaunchArgument, GroupAction, IncludeLaunchDescription, OpaqueFunction"
+        },
+        {
+          "line": 17,
+          "text": "from launch_ros.actions import PushRosNamespace, SetParameter, SetRemap"
+        },
+        {
+          "line": 19,
+          "text": "ABSOLUTE_TOPICS = ['odom', 'imu', 'limo_status', 'cmd_vel']"
+        },
+        {
+          "line": 23,
+          "text": "ns = LaunchConfiguration('namespace').perform(context).strip('/')"
+        },
+        {
+          "line": 24,
+          "text": "port = LaunchConfiguration('port_name').perform(context)"
+        },
+        {
+          "line": 26,
+          "text": "get_package_share_directory('limo_base'), 'launch', 'limo_base.launch.py')"
+        },
+        {
+          "line": 28,
+          "text": "PushRosNamespace(ns),"
+        },
+        {
+          "line": 29,
+          "text": "SetRemap('tf', '/tf'),"
+        },
+        {
+          "line": 30,
+          "text": "SetRemap('tf_static', '/tf_static'),"
+        },
+        {
+          "line": 32,
+          "text": "*[SetRemap(f'/{t}', f'/{ns}/{t}') for t in ABSOLUTE_TOPICS],"
+        },
+        {
+          "line": 33,
+          "text": "IncludeLaunchDescription("
+        },
+        {
+          "line": 36,
+          "text": "'port_name': port,"
+        },
+        {
+          "line": 46,
+          "text": "DeclareLaunchArgument('namespace', default_value=EnvironmentVariable('LIMO_NAMESPACE', default_value='limo')),"
+        },
+        {
+          "line": 47,
+          "text": "DeclareLaunchArgument('port_name', default_value=EnvironmentVariable('LIMO_BASE_PORT', default_value='ttyTHS0'),"
+        },
+        {
+          "line": 48,
+          "text": "description='serial port of the motor controller, without /dev/'),"
+        },
+        {
+          "line": 49,
+          "text": "OpaqueFunction(function=_setup),"
+        }
+      ]
+    },
+    "opt/limo_ws/install/share/limo_jazzy_bringup/launch/camera.launch.py": {
+      "sha256": "38ae6ee632e24edd82c37fa34e9e7108fdb6212a726ec4fbc2d21f8e60543a16",
+      "relevant_lines": [
+        {
+          "line": 1,
+          "text": "\"\"\"Orbbec Dabai depth camera -> /<namespace>/limo_camera/..."
+        },
+        {
+          "line": 3,
+          "text": "The vendor dabai.launch.py already pushes a `camera_name` namespace (limo_camera), so"
+        },
+        {
+          "line": 4,
+          "text": "pushing <namespace> on top gives /<namespace>/limo_camera/<stream>/image_raw."
+        },
+        {
+          "line": 6,
+          "text": "The color/depth frame ids are derived from camera_name in ob_camera_node.cpp and can't be"
+        },
+        {
+          "line": 7,
+          "text": "prefixed through camera_name without doubling the topic prefix, so they are overridden"
+        },
+        {
+          "line": 15,
+          "text": "from ament_index_python.packages import get_package_share_directory"
+        },
+        {
+          "line": 17,
+          "text": "from launch.actions import DeclareLaunchArgument, GroupAction, IncludeLaunchDescription, OpaqueFunction"
+        },
+        {
+          "line": 20,
+          "text": "from launch_ros.actions import PushRosNamespace, SetParameter, SetRemap"
+        },
+        {
+          "line": 22,
+          "text": "CAMERA_NAME = 'limo_camera'"
+        },
+        {
+          "line": 26,
+          "text": "ns = LaunchConfiguration('namespace').perform(context).strip('/')"
+        },
+        {
+          "line": 28,
+          "text": "dabai_launch = os.path.join(get_package_share_directory('orbbec_camera'), 'launch', 'dabai.launch.py')"
+        },
+        {
+          "line": 31,
+          "text": "for stream in ('color', 'depth'):"
+        },
+        {
+          "line": 33,
+          "text": "SetParameter(name=f'{stream}_optical_frame_id', value=f'{ns}/{CAMERA_NAME}_{stream}_optical_frame'),"
+        },
+        {
+          "line": 34,
+          "text": "SetParameter(name=f'{CAMERA_NAME}_{stream}_frame_id', value=f'{ns}/{CAMERA_NAME}_{stream}_frame'),"
+        },
+        {
+          "line": 38,
+          "text": "PushRosNamespace(ns),"
+        },
+        {
+          "line": 39,
+          "text": "SetRemap('tf', '/tf'),"
+        },
+        {
+          "line": 40,
+          "text": "SetRemap('tf_static', '/tf_static'),"
+        },
+        {
+          "line": 42,
+          "text": "IncludeLaunchDescription("
+        },
+        {
+          "line": 45,
+          "text": "'camera_name': CAMERA_NAME,"
+        },
+        {
+          "line": 47,
+          "text": "'enable_color': 'true',"
+        },
+        {
+          "line": 48,
+          "text": "'enable_depth': 'true',"
+        },
+        {
+          "line": 50,
+          "text": "'enable_point_cloud': 'false',"
+        },
+        {
+          "line": 51,
+          "text": "'color_fps': fps,"
+        },
+        {
+          "line": 52,
+          "text": "'depth_fps': fps,"
+        },
+        {
+          "line": 60,
+          "text": "DeclareLaunchArgument('namespace', default_value=EnvironmentVariable('LIMO_NAMESPACE', default_value='limo')),"
+        },
+        {
+          "line": 61,
+          "text": "DeclareLaunchArgument('fps', default_value=EnvironmentVariable('LIMO_CAMERA_FPS', default_value='15')),"
+        },
+        {
+          "line": 62,
+          "text": "OpaqueFunction(function=_setup),"
+        }
+      ]
+    },
+    "opt/limo_ws/install/share/limo_jazzy_bringup/launch/description.launch.py": {
+      "sha256": "047792630430596217b5e257f11f44c6323ad8abf31b3d6f43ca55130a09a5c5",
+      "relevant_lines": [
+        {
+          "line": 1,
+          "text": "\"\"\"robot_state_publisher + joint_state_publisher for the Limo, frames prefixed with <namespace>/."
+        },
+        {
+          "line": 5,
+          "text": "real frames are <namespace>/laser_frame (lidar.launch.py) and limo_camera_link (the"
+        },
+        {
+          "line": 18,
+          "text": "from ament_index_python.packages import get_package_share_directory"
+        },
+        {
+          "line": 20,
+          "text": "from launch.actions import DeclareLaunchArgument, OpaqueFunction"
+        },
+        {
+          "line": 29,
+          "text": "share = get_package_share_directory('limo_description')"
+        },
+        {
+          "line": 66,
+          "text": "ns = LaunchConfiguration('namespace').perform(context).strip('/')"
+        },
+        {
+          "line": 72,
+          "text": "package='robot_state_publisher',"
+        },
+        {
+          "line": 73,
+          "text": "executable='robot_state_publisher',"
+        },
+        {
+          "line": 74,
+          "text": "namespace=ns,"
+        },
+        {
+          "line": 77,
+          "text": "remappings=[('tf', '/tf'), ('tf_static', '/tf_static')],"
+        },
+        {
+          "line": 80,
+          "text": "package='joint_state_publisher',"
+        },
+        {
+          "line": 81,
+          "text": "executable='joint_state_publisher',"
+        },
+        {
+          "line": 82,
+          "text": "namespace=ns,"
+        },
+        {
+          "line": 91,
+          "text": "DeclareLaunchArgument('namespace', default_value=EnvironmentVariable('LIMO_NAMESPACE', default_value='limo')),"
+        },
+        {
+          "line": 92,
+          "text": "DeclareLaunchArgument('mesh_detail', default_value=EnvironmentVariable('LIMO_MESH_DETAIL', default_value='low'),"
+        },
+        {
+          "line": 94,
+          "text": "DeclareLaunchArgument('ground_clearance', default_value=EnvironmentVariable('LIMO_GROUND_CLEARANCE', default_value='0.15'),"
+        },
+        {
+          "line": 96,
+          "text": "OpaqueFunction(function=_setup),"
+        }
+      ]
+    },
+    "opt/limo_ws/install/share/limo_jazzy_bringup/launch/lidar.launch.py": {
+      "sha256": "514fe852c95b6f96a48f1ef2e4f9619076e351b5a2c0e28e18a211a91ac49a1a",
+      "relevant_lines": [
+        {
+          "line": 1,
+          "text": "\"\"\"YDLidar -> /<namespace>/scan, with frame <namespace>/laser_frame."
+        },
+        {
+          "line": 3,
+          "text": "Driver parameters come from the stock limo_bringup ydlidar.yaml (port /dev/ydlidar)."
+        },
+        {
+          "line": 4,
+          "text": "frame_id is message content, not a topic name, so it's overridden explicitly; it's put"
+        },
+        {
+          "line": 7,
+          "text": "uses the vendor's 2 cm offset from open_ydlidar_launch.py."
+        },
+        {
+          "line": 12,
+          "text": "from ament_index_python.packages import get_package_share_directory"
+        },
+        {
+          "line": 14,
+          "text": "from launch.actions import DeclareLaunchArgument, GroupAction, OpaqueFunction"
+        },
+        {
+          "line": 16,
+          "text": "from launch_ros.actions import Node, PushRosNamespace, SetRemap"
+        },
+        {
+          "line": 20,
+          "text": "ns = LaunchConfiguration('namespace').perform(context).strip('/')"
+        },
+        {
+          "line": 21,
+          "text": "params = os.path.join(get_package_share_directory('limo_bringup'), 'param', 'ydlidar.yaml')"
+        },
+        {
+          "line": 23,
+          "text": "PushRosNamespace(ns),"
+        },
+        {
+          "line": 24,
+          "text": "SetRemap('tf', '/tf'),"
+        },
+        {
+          "line": 25,
+          "text": "SetRemap('tf_static', '/tf_static'),"
+        },
+        {
+          "line": 27,
+          "text": "package='ydlidar_ros2_driver',"
+        },
+        {
+          "line": 28,
+          "text": "executable='ydlidar_ros2_driver_node',"
+        },
+        {
+          "line": 32,
+          "text": "parameters=[params, {'frame_id': f'{ns}/laser_frame'}],"
+        },
+        {
+          "line": 35,
+          "text": "package='tf2_ros',"
+        },
+        {
+          "line": 36,
+          "text": "executable='static_transform_publisher',"
+        },
+        {
+          "line": 45,
+          "text": "DeclareLaunchArgument('namespace', default_value=EnvironmentVariable('LIMO_NAMESPACE', default_value='limo')),"
+        },
+        {
+          "line": 46,
+          "text": "OpaqueFunction(function=_setup),"
+        }
+      ]
+    },
+    "opt/limo_ws/install/share/limo_jazzy_bringup/launch/slam.launch.py": {
+      "sha256": "8b741a4fb4f04684209ffa0d690b085fa3fd4ec8a0695ed5ee0819f4ee586226",
+      "relevant_lines": [
+        {
+          "line": 7,
+          "text": "Frames are <namespace>/map -> <namespace>/odom -> <namespace>/base_footprint. The map topic"
+        },
+        {
+          "line": 8,
+          "text": "is /<namespace>/map. Settings live in config/slam_toolbox.yaml."
+        },
+        {
+          "line": 13,
+          "text": "from ament_index_python.packages import get_package_share_directory"
+        },
+        {
+          "line": 15,
+          "text": "from launch.actions import DeclareLaunchArgument, OpaqueFunction"
+        },
+        {
+          "line": 21,
+          "text": "ns = LaunchConfiguration('namespace').perform(context).strip('/')"
+        },
+        {
+          "line": 40,
+          "text": "package='slam_toolbox',"
+        },
+        {
+          "line": 41,
+          "text": "executable='async_slam_toolbox_node' if mode == 'mapping' else 'localization_slam_toolbox_node',"
+        },
+        {
+          "line": 44,
+          "text": "parameters=[os.path.join(get_package_share_directory('limo_jazzy_bringup'), 'config', 'slam_toolbox.yaml'), params],"
+        },
+        {
+          "line": 45,
+          "text": "remappings=[('map', f'/{ns}/map'), ('map_metadata', f'/{ns}/map_metadata')],"
+        },
+        {
+          "line": 51,
+          "text": "DeclareLaunchArgument('namespace', default_value=EnvironmentVariable('LIMO_NAMESPACE', default_value='limo')),"
+        },
+        {
+          "line": 52,
+          "text": "DeclareLaunchArgument('mode', default_value='mapping'),"
+        },
+        {
+          "line": 53,
+          "text": "DeclareLaunchArgument('map_file', default_value=EnvironmentVariable('LIMO_SLAM_MAP', default_value='')),"
+        },
+        {
+          "line": 54,
+          "text": "OpaqueFunction(function=_setup),"
+        }
+      ]
+    },
+    "opt/limo_ws/install/share/limo_jazzy_bringup/package.xml": {
+      "sha256": "e7764b992301fb781bc355a89950f3d40b187a89f42b0b293fb2a7fccd51f6c6",
+      "relevant_lines": [
+        {
+          "line": 3,
+          "text": "<name>limo_jazzy_bringup</name>"
+        },
+        {
+          "line": 4,
+          "text": "<version>0.1.0</version>"
+        },
+        {
+          "line": 11,
+          "text": "<exec_depend>limo_base</exec_depend>"
+        },
+        {
+          "line": 12,
+          "text": "<exec_depend>limo_bringup</exec_depend>"
+        },
+        {
+          "line": 13,
+          "text": "<exec_depend>limo_description</exec_depend>"
+        },
+        {
+          "line": 14,
+          "text": "<exec_depend>ydlidar_ros2_driver</exec_depend>"
+        },
+        {
+          "line": 15,
+          "text": "<exec_depend>orbbec_camera</exec_depend>"
+        },
+        {
+          "line": 16,
+          "text": "<exec_depend>robot_state_publisher</exec_depend>"
+        },
+        {
+          "line": 17,
+          "text": "<exec_depend>joint_state_publisher</exec_depend>"
+        },
+        {
+          "line": 18,
+          "text": "<exec_depend>tf2_ros</exec_depend>"
+        },
+        {
+          "line": 19,
+          "text": "<exec_depend>xacro</exec_depend>"
+        },
+        {
+          "line": 20,
+          "text": "<exec_depend>image_transport</exec_depend>"
+        },
+        {
+          "line": 21,
+          "text": "<exec_depend>slam_toolbox</exec_depend>"
+        }
+      ]
+    },
+    "opt/limo_ws/install/share/orbbec_camera/launch/dabai.launch.py": {
+      "sha256": "955c98ac653182241a26ae3b4cc4eba3937d1529cd60c0361b23d05f2e4e7aaf",
+      "relevant_lines": [
+        {
+          "line": 2,
+          "text": "from launch.actions import DeclareLaunchArgument"
+        },
+        {
+          "line": 4,
+          "text": "from launch_ros.actions import PushRosNamespace"
+        },
+        {
+          "line": 6,
+          "text": "from launch_ros.actions import ComposableNodeContainer"
+        },
+        {
+          "line": 7,
+          "text": "from launch_ros.descriptions import ComposableNode"
+        },
+        {
+          "line": 15,
+          "text": "DeclareLaunchArgument('camera_name', default_value='camera'),"
+        },
+        {
+          "line": 16,
+          "text": "DeclareLaunchArgument('depth_registration', default_value='false'),"
+        },
+        {
+          "line": 17,
+          "text": "DeclareLaunchArgument('serial_number', default_value=''),"
+        },
+        {
+          "line": 18,
+          "text": "DeclareLaunchArgument('usb_port', default_value=''),"
+        },
+        {
+          "line": 19,
+          "text": "DeclareLaunchArgument('device_num', default_value='1'),"
+        },
+        {
+          "line": 20,
+          "text": "DeclareLaunchArgument('vendor_id', default_value='0x2bc5'),"
+        },
+        {
+          "line": 21,
+          "text": "DeclareLaunchArgument('product_id', default_value=''),"
+        },
+        {
+          "line": 22,
+          "text": "DeclareLaunchArgument('enable_point_cloud', default_value='true'),"
+        },
+        {
+          "line": 23,
+          "text": "DeclareLaunchArgument('enable_colored_point_cloud', default_value='false'),"
+        },
+        {
+          "line": 24,
+          "text": "DeclareLaunchArgument('point_cloud_qos', default_value='default'),"
+        },
+        {
+          "line": 25,
+          "text": "DeclareLaunchArgument('connection_delay', default_value='100'),"
+        },
+        {
+          "line": 26,
+          "text": "DeclareLaunchArgument('color_width', default_value='640'),"
+        },
+        {
+          "line": 27,
+          "text": "DeclareLaunchArgument('color_height', default_value='480'),"
+        },
+        {
+          "line": 28,
+          "text": "DeclareLaunchArgument('color_fps', default_value='30'),"
+        },
+        {
+          "line": 29,
+          "text": "DeclareLaunchArgument('color_format', default_value='MJPG'),"
+        },
+        {
+          "line": 30,
+          "text": "DeclareLaunchArgument('enable_color', default_value='true'),"
+        },
+        {
+          "line": 31,
+          "text": "DeclareLaunchArgument('flip_color', default_value='false'),"
+        },
+        {
+          "line": 32,
+          "text": "DeclareLaunchArgument('color_qos', default_value='default'),"
+        },
+        {
+          "line": 33,
+          "text": "DeclareLaunchArgument('color_camera_info_qos', default_value='default'),"
+        },
+        {
+          "line": 34,
+          "text": "DeclareLaunchArgument('enable_color_auto_exposure', default_value='true'),"
+        },
+        {
+          "line": 35,
+          "text": "DeclareLaunchArgument('color_exposure', default_value='-1'),"
+        },
+        {
+          "line": 36,
+          "text": "DeclareLaunchArgument('color_gain', default_value='-1'),"
+        },
+        {
+          "line": 37,
+          "text": "DeclareLaunchArgument('enable_color_auto_white_balance', default_value='true'),"
+        },
+        {
+          "line": 38,
+          "text": "DeclareLaunchArgument('color_white_balance', default_value='-1'),"
+        },
+        {
+          "line": 39,
+          "text": "DeclareLaunchArgument('depth_width', default_value='640'),"
+        },
+        {
+          "line": 40,
+          "text": "DeclareLaunchArgument('depth_height', default_value='400'),"
+        },
+        {
+          "line": 41,
+          "text": "DeclareLaunchArgument('depth_fps', default_value='30'),"
+        },
+        {
+          "line": 42,
+          "text": "DeclareLaunchArgument('depth_format', default_value='Y11'),"
+        },
+        {
+          "line": 43,
+          "text": "DeclareLaunchArgument('enable_depth', default_value='true'),"
+        },
+        {
+          "line": 44,
+          "text": "DeclareLaunchArgument('flip_depth', default_value='false'),"
+        },
+        {
+          "line": 45,
+          "text": "DeclareLaunchArgument('depth_qos', default_value='default'),"
+        },
+        {
+          "line": 46,
+          "text": "DeclareLaunchArgument('depth_camera_info_qos', default_value='default'),"
+        },
+        {
+          "line": 47,
+          "text": "DeclareLaunchArgument('ir_width', default_value='640'),"
+        },
+        {
+          "line": 48,
+          "text": "DeclareLaunchArgument('ir_height', default_value='400'),"
+        },
+        {
+          "line": 49,
+          "text": "DeclareLaunchArgument('ir_fps', default_value='30'),"
+        },
+        {
+          "line": 50,
+          "text": "DeclareLaunchArgument('ir_format', default_value='Y10'),"
+        },
+        {
+          "line": 51,
+          "text": "DeclareLaunchArgument('enable_ir', default_value='true'),"
+        },
+        {
+          "line": 52,
+          "text": "DeclareLaunchArgument('flip_ir', default_value='false'),"
+        },
+        {
+          "line": 53,
+          "text": "DeclareLaunchArgument('ir_qos', default_value='default'),"
+        },
+        {
+          "line": 54,
+          "text": "DeclareLaunchArgument('ir_camera_info_qos', default_value='default'),"
+        },
+        {
+          "line": 55,
+          "text": "DeclareLaunchArgument('enable_ir_auto_exposure', default_value='true'),"
+        },
+        {
+          "line": 56,
+          "text": "DeclareLaunchArgument('ir_exposure', default_value='-1'),"
+        },
+        {
+          "line": 57,
+          "text": "DeclareLaunchArgument('ir_gain', default_value='-1'),"
+        },
+        {
+          "line": 58,
+          "text": "DeclareLaunchArgument('publish_tf', default_value='true'),"
+        },
+        {
+          "line": 59,
+          "text": "DeclareLaunchArgument('tf_publish_rate', default_value='0.0'),"
+        },
+        {
+          "line": 60,
+          "text": "DeclareLaunchArgument('ir_info_url', default_value=''),"
+        },
+        {
+          "line": 61,
+          "text": "DeclareLaunchArgument('color_info_url', default_value=''),"
+        },
+        {
+          "line": 62,
+          "text": "DeclareLaunchArgument('log_level', default_value='none'),"
+        },
+        {
+          "line": 63,
+          "text": "DeclareLaunchArgument('enable_publish_extrinsic', default_value='false'),"
+        },
+        {
+          "line": 64,
+          "text": "DeclareLaunchArgument('enable_d2c_viewer', default_value='false'),"
+        },
+        {
+          "line": 65,
+          "text": "DeclareLaunchArgument('enable_ldp', default_value='true'),"
+        },
+        {
+          "line": 66,
+          "text": "DeclareLaunchArgument('enable_soft_filter', default_value='true'),"
+        },
+        {
+          "line": 67,
+          "text": "DeclareLaunchArgument('soft_filter_max_diff', default_value='-1'),"
+        },
+        {
+          "line": 68,
+          "text": "DeclareLaunchArgument('soft_filter_speckle_size', default_value='-1'),"
+        },
+        {
+          "line": 69,
+          "text": "DeclareLaunchArgument('ordered_pc', default_value='false'),"
+        },
+        {
+          "line": 70,
+          "text": "DeclareLaunchArgument('use_hardware_time', default_value='false'),"
+        },
+        {
+          "line": 71,
+          "text": "DeclareLaunchArgument('enable_depth_scale', default_value='true'),"
+        },
+        {
+          "line": 72,
+          "text": "DeclareLaunchArgument('align_mode', default_value='HW'),"
+        },
+        {
+          "line": 73,
+          "text": "DeclareLaunchArgument('laser_energy_level', default_value='-1'),"
+        },
+        {
+          "line": 74,
+          "text": "DeclareLaunchArgument('enable_heartbeat', default_value='false'),"
+        },
+        {
+          "line": 86,
+          "text": "package=\"orbbec_camera\","
+        },
+        {
+          "line": 87,
+          "text": "executable=\"orbbec_camera_node\","
+        },
+        {
+          "line": 89,
+          "text": "namespace=LaunchConfiguration(\"camera_name\"),"
+        },
+        {
+          "line": 95,
+          "text": "# Define the ComposableNode"
+        },
+        {
+          "line": 97,
+          "text": "# Define the ComposableNode"
+        },
+        {
+          "line": 98,
+          "text": "compose_node = ComposableNode("
+        },
+        {
+          "line": 99,
+          "text": "package=\"orbbec_camera\","
+        },
+        {
+          "line": 100,
+          "text": "plugin=\"orbbec_camera::OBCameraNodeDriver\","
+        },
+        {
+          "line": 101,
+          "text": "name=LaunchConfiguration(\"camera_name\"),"
+        },
+        {
+          "line": 102,
+          "text": "namespace=\"\","
+        },
+        {
+          "line": 105,
+          "text": "# Define the ComposableNodeContainer"
+        },
+        {
+          "line": 106,
+          "text": "container = ComposableNodeContainer("
+        },
+        {
+          "line": 108,
+          "text": "namespace=\"\","
+        },
+        {
+          "line": 109,
+          "text": "package=\"rclcpp_components\","
+        },
+        {
+          "line": 110,
+          "text": "executable=\"component_container\","
+        },
+        {
+          "line": 121,
+          "text": "[PushRosNamespace(LaunchConfiguration(\"camera_name\")), container]"
+        }
+      ]
+    },
+    "opt/limo_ws/install/share/orbbec_camera/package.xml": {
+      "sha256": "ed4a853992f787e856a095e075ea98328a44d7ffa9ad4dfa040d39b174672a99",
+      "relevant_lines": [
+        {
+          "line": 4,
+          "text": "<name>orbbec_camera</name>"
+        },
+        {
+          "line": 5,
+          "text": "<version>1.5.11</version>"
+        },
+        {
+          "line": 11,
+          "text": "<depend>ament_lint_auto</depend>"
+        },
+        {
+          "line": 12,
+          "text": "<depend>ament_lint_common</depend>"
+        },
+        {
+          "line": 13,
+          "text": "<depend>ament_index_cpp</depend>"
+        },
+        {
+          "line": 14,
+          "text": "<depend>image_transport</depend>"
+        },
+        {
+          "line": 15,
+          "text": "<depend>image_publisher</depend>"
+        },
+        {
+          "line": 16,
+          "text": "<depend>rclcpp_components</depend>"
+        },
+        {
+          "line": 17,
+          "text": "<depend>cv_bridge</depend>"
+        },
+        {
+          "line": 18,
+          "text": "<depend>backward_ros</depend>"
+        },
+        {
+          "line": 19,
+          "text": "<depend>camera_info_manager</depend>"
+        },
+        {
+          "line": 20,
+          "text": "<depend>orbbec_camera_msgs</depend>"
+        },
+        {
+          "line": 21,
+          "text": "<depend>builtin_interfaces</depend>"
+        },
+        {
+          "line": 22,
+          "text": "<depend>rclcpp</depend>"
+        },
+        {
+          "line": 23,
+          "text": "<depend>sensor_msgs</depend>"
+        },
+        {
+          "line": 24,
+          "text": "<depend>std_msgs</depend>"
+        },
+        {
+          "line": 25,
+          "text": "<depend>std_srvs</depend>"
+        },
+        {
+          "line": 26,
+          "text": "<depend>statistics_msgs</depend>"
+        },
+        {
+          "line": 27,
+          "text": "<depend>tf2</depend>"
+        },
+        {
+          "line": 28,
+          "text": "<depend>tf2_ros</depend>"
+        },
+        {
+          "line": 29,
+          "text": "<depend>tf2_sensor_msgs</depend>"
+        },
+        {
+          "line": 30,
+          "text": "<depend>tf2_msgs</depend>"
+        },
+        {
+          "line": 31,
+          "text": "<depend>diagnostic_updater</depend>"
+        },
+        {
+          "line": 32,
+          "text": "<depend>diagnostic_msgs</depend>"
+        },
+        {
+          "line": 33,
+          "text": "<depend>libgflags-dev</depend>"
+        },
+        {
+          "line": 34,
+          "text": "<depend>nlohmann-json-dev</depend>"
+        },
+        {
+          "line": 35,
+          "text": "<depend>libgoogle-glog-dev</depend>"
+        }
+      ]
+    },
+    "opt/limo_ws/install/share/ydlidar_ros2_driver/package.xml": {
+      "sha256": "ed44a708d8de55f456c60ef7995e9fe70835c09698c757b46b200b32826ddc4d",
+      "relevant_lines": [
+        {
+          "line": 4,
+          "text": "<name>ydlidar_ros2_driver</name>"
+        },
+        {
+          "line": 5,
+          "text": "<version>1.0.1</version>"
+        },
+        {
+          "line": 20,
+          "text": "<exec_depend>rclcpp</exec_depend>"
+        },
+        {
+          "line": 21,
+          "text": "<exec_depend>sensor_msgs</exec_depend>"
+        },
+        {
+          "line": 22,
+          "text": "<exec_depend>visualization_msgs</exec_depend>"
+        },
+        {
+          "line": 23,
+          "text": "<exec_depend>geometry_msgs</exec_depend>"
+        },
+        {
+          "line": 24,
+          "text": "<exec_depend>std_srvs</exec_depend>"
+        }
+      ]
+    },
+    "usr/local/bin/limo-entrypoint": {
+      "sha256": "df7f2d52efe6b84cfde9621e810406baa4400033111e7883ffa7f4c12b95692d",
+      "relevant_lines": [
+        {
+          "line": 4,
+          "text": "source /opt/ros/jazzy/setup.bash"
+        },
+        {
+          "line": 5,
+          "text": "source /opt/limo_ws/install/setup.bash"
+        },
+        {
+          "line": 6,
+          "text": "exec \"$@\""
+        }
+      ]
+    }
+  }
+}

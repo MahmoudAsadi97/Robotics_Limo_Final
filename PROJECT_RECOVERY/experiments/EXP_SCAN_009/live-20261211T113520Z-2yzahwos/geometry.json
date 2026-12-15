@@ -1,0 +1,581 @@
+{
+  "status": "geometry_inconclusive",
+  "rows": 52,
+  "stable_joint_rows": 0,
+  "front_box": {
+    "supported": false,
+    "observations": 3,
+    "stable_observations": 3,
+    "median_distance_m": 1.0761893306452408,
+    "reference_m": null,
+    "comparison": null,
+    "reasons": {
+      "front_flank_contrast_unverified": 40,
+      "front_center_unknown": 8,
+      "front_edges_too_wide_narrow_or_offset": 1
+    }
+  },
+  "left_wall": {
+    "supported": false,
+    "observations": 1,
+    "stable_observations": 1,
+    "median_distance_m": 0.5003559968486442,
+    "reference_m": null,
+    "comparison": null,
+    "reasons": {
+      "left_center_unknown": 3,
+      "insufficient_left_wall_span": 48
+    }
+  },
+  "geometry_consistent": false,
+  "per_scan": [
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_flank_contrast_unverified"
+      },
+      "left_wall": {
+        "supported": true,
+        "distance_m": 0.5003559968486442,
+        "normal_error_deg": 0.7379879977609249,
+        "arc_deg": [
+          78.81118825330299,
+          104.82517398480097
+        ],
+        "wall_beams": 32,
+        "residual_p90_m": 0.0038673247456956217
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_center_unknown"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "left_center_unknown"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_flank_contrast_unverified"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_flank_contrast_unverified"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_center_unknown"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": true,
+        "distance_m": 1.0764757969508505,
+        "normal_error_deg": 1.4293284834729385,
+        "edge_angles_deg": [
+          -8.461538071722483,
+          11.678321849437241
+        ],
+        "face_beams": 25,
+        "residual_p90_m": 0.00843064550167294
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_flank_contrast_unverified"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_center_unknown"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": true,
+        "distance_m": 1.0761893306452408,
+        "normal_error_deg": 2.293021492102261,
+        "edge_angles_deg": [
+          -8.461538071722483,
+          12.517482679485562
+        ],
+        "face_beams": 26,
+        "residual_p90_m": 0.009050413085440079
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "left_center_unknown"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_flank_contrast_unverified"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_flank_contrast_unverified"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_flank_contrast_unverified"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_flank_contrast_unverified"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_flank_contrast_unverified"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_center_unknown"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_flank_contrast_unverified"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_flank_contrast_unverified"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_flank_contrast_unverified"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_flank_contrast_unverified"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_flank_contrast_unverified"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_center_unknown"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_edges_too_wide_narrow_or_offset"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_flank_contrast_unverified"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_flank_contrast_unverified"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_flank_contrast_unverified"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_flank_contrast_unverified"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_flank_contrast_unverified"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_flank_contrast_unverified"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_center_unknown"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_flank_contrast_unverified"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_flank_contrast_unverified"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_flank_contrast_unverified"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_flank_contrast_unverified"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_flank_contrast_unverified"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_flank_contrast_unverified"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_flank_contrast_unverified"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_flank_contrast_unverified"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_flank_contrast_unverified"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_center_unknown"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": true,
+        "distance_m": 1.0747005612518563,
+        "normal_error_deg": 2.2377023163321144,
+        "edge_angles_deg": [
+          -8.461538071722483,
+          12.517482679485562
+        ],
+        "face_beams": 26,
+        "residual_p90_m": 0.006755587684587727
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "left_center_unknown"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_flank_contrast_unverified"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_flank_contrast_unverified"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_flank_contrast_unverified"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_flank_contrast_unverified"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_flank_contrast_unverified"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_flank_contrast_unverified"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_flank_contrast_unverified"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_flank_contrast_unverified"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_flank_contrast_unverified"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_center_unknown"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_flank_contrast_unverified"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    },
+    {
+      "front_box": {
+        "supported": false,
+        "reason": "front_flank_contrast_unverified"
+      },
+      "left_wall": {
+        "supported": false,
+        "reason": "insufficient_left_wall_span"
+      }
+    }
+  ]
+}

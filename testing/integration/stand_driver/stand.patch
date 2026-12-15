@@ -1,0 +1,485 @@
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -25,7 +25,7 @@
+ find_package(tf2_ros REQUIRED)
+ find_package(limo_msgs REQUIRED)
+ find_package(tf2_geometry_msgs)
+-find_package(turtlesim)
++
+ 
+ include_directories(
+   include
+@@ -42,41 +42,9 @@
+   "sensor_msgs"
+ )
+ 
+-add_executable(limo_base 
++add_executable(limo_stand_base
+     src/limo_base_node.cpp
+     src/limo_driver.cpp
+     src/serial_port.cpp)
+-ament_target_dependencies(limo_base  rclcpp std_msgs tf2 tf2_ros nav_msgs sensor_msgs limo_msgs tf2_geometry_msgs )
+-
+-
+-add_executable(tf_pub src/tf_pub.cpp)
+-ament_target_dependencies(
+-    tf_pub
+-    geometry_msgs
+-    rclcpp
+-    tf2
+-    tf2_ros
+-    turtlesim
+-)
+-
+-install(
+-  DIRECTORY include/
+-  DESTINATION include
+-)
+-
+-install(TARGETS  
+-  limo_base  
+-  DESTINATION lib/${PROJECT_NAME})
+-
+-  install(TARGETS  
+-  tf_pub  
+-  DESTINATION lib/${PROJECT_NAME})
+-
+-install(DIRECTORY launch src 
+-  DESTINATION share/${PROJECT_NAME}/)
+-  
+-ament_export_include_directories(
+-  include
+-)
+-
+-ament_package()
++ament_target_dependencies(limo_stand_base rclcpp std_msgs tf2 tf2_ros geometry_msgs
++    nav_msgs sensor_msgs limo_msgs tf2_geometry_msgs)
+--- a/src/limo_base_node.cpp
++++ b/src/limo_base_node.cpp
+@@ -32,7 +32,12 @@
+ std::shared_ptr<LimoDriver> robot;
+ 
+ int main(int argc, char **argv) {
+-  // setup ROS node
++  const char *approval = std::getenv("LIMO_WHEEL_STAND");
++  if (!approval || std::string(approval) != "LM-003520") {
++    std::cerr << "Refusing to start outside the LM-003520 wheel stand diagnostic.\n";
++    return 2;
++  }
++  std::cerr << "LM-003520 wheel stand only. One forward pulse, maximum 400 ms.\n";
+   rclcpp::init(argc, argv);
+   //   std::signal(SIGINT, DetachRobot);
+ 
+--- a/src/serial_port.cpp
++++ b/src/serial_port.cpp
+@@ -34,6 +34,7 @@
+ #include <cerrno>
+ #include <chrono>
+ #include <poll.h>
++#include <sys/ioctl.h>
+ 
+ namespace AgileX {
+ 
+@@ -45,7 +46,9 @@
+     if (fd_ == -1)
+         return -1;
+ 
+-    if ((fcntl(fd_, F_SETFL, 0)) < 0) {
++    // Exclusive to subsequent openers. Host preflight also checks existing owners.
++    // Keep writes nonblocking so a full UART cannot stall the stop thread.
++    if (ioctl(fd_, TIOCEXCL) < 0 || fcntl(fd_, F_SETFL, O_NONBLOCK) < 0) {
+         return -1;
+     }
+     if (tcgetattr(fd_, &termios_opt) != 0) {
+--- a/include/limo_base/limo_driver.h
++++ b/include/limo_base/limo_driver.h
+@@ -37,6 +37,11 @@
+ #include <atomic>
+ #include <cstdlib>
+ #include <chrono>
++#include <mutex>
++#include <cmath>
++#include <cerrno>
++#include <std_msgs/msg/bool.hpp>
++#include <std_msgs/msg/int32_multi_array.hpp>
+ 
+ #include "rclcpp/rclcpp.hpp"
+ #include <rclcpp/executor.hpp>
+@@ -77,7 +82,23 @@
+                           double lateral_vel, double angular_vel);
+     void enableCommandedMode();
+     void processErrorCode(uint16_t error_code);
+-    void twistCmdCallback(const geometry_msgs::msg::Twist::SharedPtr msg);
++    using Clock = std::chrono::steady_clock;
++    using Instant = Clock::time_point;
++    using Stop = std_msgs::msg::Bool;
++    using Wheels = std_msgs::msg::Int32MultiArray;
++    using Twist = geometry_msgs::msg::Twist;
++    void twistCmdCallback(Twist::ConstSharedPtr msg, const rclcpp::MessageInfo& info);
++    void stopInput(Stop::ConstSharedPtr msg);
++    void latchLocked(const char *reason);
++    void watchdog();
++    bool expiredLocked(Instant now) const;
++    std::thread watchdog_thread_;
++    std::mutex gate_;
++    Instant start_{}, command_until_{}, status_{}, motion_{}, wheels_{}, zero_due_{};
++    bool latched_ = false, controlled_ = false;
++    int64_t last_source_ = 0;
++    rclcpp::Subscription<Stop>::SharedPtr local_stop_, remote_stop_;
++    rclcpp::Publisher<Wheels>::SharedPtr wheel_pub_;
+     double normalizeAngle(double angle);
+     double degToRad(double deg);
+     double convertInnerAngleToCentral(double inner_angle);
+@@ -103,7 +124,7 @@
+ 
+     bool pub_odom_tf_ = false;
+     bool use_mcnamu_ = false;
+-    double present_theta_,last_theta_,delta_theta_,real_theta_,rad;
++    double present_theta_{},last_theta_{},delta_theta_{},real_theta_{},rad{};
+     rclcpp::Publisher<nav_msgs::msg::Odometry>::SharedPtr odom_publisher_;
+     rclcpp::Publisher<limo_msgs::msg::LimoStatus>::SharedPtr status_publisher_;
+ 
+@@ -124,8 +145,8 @@
+     double position_y_ = 0.0;
+     double theta_ = 0.0;
+ 
+-    ImuData imu_data_;
+-    uint8_t motion_mode_;  // current motion type
++    ImuData imu_data_{};
++    uint8_t motion_mode_ = MODE_UNKNOWN;  // current motion type
+ 
+     static constexpr double max_inner_angle_ = 0.48869;  // 28 degree
+     static constexpr double track_ = 0.172;           // m (left right wheel distance)
+--- a/src/limo_driver.cpp
++++ b/src/limo_driver.cpp
+@@ -33,6 +33,7 @@
+ int flag=0; 
+ 
+ namespace AgileX {
++using namespace std::chrono_literals;
+ 
+ LimoDriver::LimoDriver(std::string node_name):rclcpp::Node(node_name),keep_running_(false){
+ 
+@@ -59,8 +60,8 @@
+     std::cout << "- odom topic name: " << pub_odom_tf_ << std::endl;
+ 
+     
+-    if(use_mcnamu_) {
+-        motion_mode_ = MODE_MCNAMU;
++    if (use_mcnamu_ || port_name != "ttyTHS0" || get_parameter("use_sim_time").as_bool()) {
++        throw std::runtime_error("Stand driver requires real time, differential mode and ttyTHS0");
+     }
+     tf_broadcaster_=std::make_shared<tf2_ros::TransformBroadcaster>(*this);
+     tf_static_broadcaster_ = std::make_shared<tf2_ros::StaticTransformBroadcaster>(*this);
+@@ -69,34 +70,38 @@
+     status_publisher_ = this->create_publisher<limo_msgs::msg::LimoStatus>("/limo_status",50);
+     imu_publisher_ = this->create_publisher<sensor_msgs::msg::Imu>("/imu",10);
+ 
+-    motion_cmd_sub_= this->create_subscription<geometry_msgs::msg::Twist>(
+-        "/cmd_vel",10,std::bind(&LimoDriver::twistCmdCallback,this,std::placeholders::_1));
+- 
+-    // odom_publisher_ = nh.advertise<nav_msgs::Odometry>("/odom", 50, true);
+-    // status_publisher_ = nh.advertise<limo_base::LimoStatus>("/limo_status", 10, true);
+-    // imu_publisher_ = nh.advertise<sensor_msgs::Imu>("/imu", 10, true);
+-    // motion_cmd_sub_ = nh.subscribe<geometry_msgs::Twist>("/cmd_vel", 5, &LimoDriver::twistCmdCallback, this);
+-    
+-    // connect to the serial port
+-    if (port_name.find("tty") != port_name.npos){ 
+-        port_name = "/dev/" + port_name;
+-        keep_running_=true;
+-        this->connect(port_name, B460800);
+-        this->enableCommandedMode();
+-        RCLCPP_INFO(this->get_logger(),"Open the serial port:'%s'",port_name.c_str());
+-        
+-
+-    }
++    wheel_pub_ = create_publisher<Wheels>("/stand/wheels", 20);
++    local_stop_ = create_subscription<Stop>("/safety/estop", 10,
++        [this](Stop::ConstSharedPtr m) { stopInput(m); });
++    remote_stop_ = create_subscription<Stop>("/safety/remote_estop", 10,
++        [this](Stop::ConstSharedPtr m) { stopInput(m); });
++    motion_cmd_sub_ = create_subscription<Twist>("/cmd_vel", 10,
++        [this](Twist::ConstSharedPtr m, const rclcpp::MessageInfo& info) {
++            twistCmdCallback(m, info);
++        });
++    if (std::string(motion_cmd_sub_->get_topic_name()) != "/cmd_vel_safe" ||
++        std::string(local_stop_->get_topic_name()) != "/safety/estop" ||
++        std::string(remote_stop_->get_topic_name()) != "/safety/remote_estop") {
++        throw std::runtime_error("Unexpected stand command or stop route");
++    }
++
++    keep_running_ = true;
++    connect("/dev/" + port_name, B460800);
++    enableCommandedMode();
++    setMotionCommand(0, 0, 0, 0);
++    watchdog_thread_ = std::thread(&LimoDriver::watchdog, this);
++    read_data_thread_ = std::make_shared<std::thread>(&LimoDriver::readData, this);
+ }
+ 
+ LimoDriver::~LimoDriver() {
+-    keep_running_.store(false);
+-    if (port_ && port_->isOpen() == 0) {
+-        setMotionCommand(0.0, 0.0, 0.0, 0.0);
+-    }
+-    if (read_data_thread_ && read_data_thread_->joinable()) {
+-        read_data_thread_->join();
+-    }
++    {
++        std::lock_guard<std::mutex> lock(gate_);
++        keep_running_ = false;
++        latched_ = true;
++        setMotionCommand(0, 0, 0, 0);
++    }
++    watchdog_thread_.join();
++    read_data_thread_->join();
+ }
+ 
+ void LimoDriver::run(){
+@@ -127,17 +132,7 @@
+     RCLCPP_INFO(this->get_logger(),"connet the serial port:'%s'",dev_name.c_str());
+     port_ = std::shared_ptr<SerialPort>(new SerialPort(dev_name, bouadrate));
+     
+-    if (port_->openPort() == 0) {
+-        // RCLCPP_INFO(this->get_logger(),"connet the serial port:1");
+-        // LimoDriver::readData();
+-        read_data_thread_ = std::shared_ptr<std::thread>(
+-            new std::thread(std::bind(&LimoDriver::readData, this)));
+-        // read_data_thread_.join();
+-        // std::thread read_data_thread(std::bind(&LimoDriver::readData, this));
+-        // read_data_thread.join();
+-        // RCLCPP_INFO(this->get_logger(),"connet the serial port success :");
+-    }
+-    else {
++    if (port_->openPort() != 0) {
+             RCLCPP_ERROR(this->get_logger(),"Failed to open: '%s'",port_->getDevPath().c_str());
+         // RCLCPP_ERROR("Failed to open %s", port_->getDevPath().c_str()); waring
+         port_->closePort();
+@@ -151,8 +146,15 @@
+     while (keep_running_.load() && rclcpp::ok()) {
+         // RCLCPP_INFO(this->get_logger(),"connet the serial port:3");
+         auto len = port_->readByte(&rx_data);
+-        if (len < 1)
++        if (len < 1) {
++            if (len < 0 && errno != EAGAIN && errno != EINTR) {
++                std::lock_guard<std::mutex> lock(gate_);
++                latchLocked("UART read failed");
++                return;
++            }
++            std::this_thread::sleep_for(250us);
+             continue;
++        }
+         // RCLCPP_INFO(this->get_logger(),"connet the serial port:'%s'",port_->readByte(&rx_data));
+         // std::cout << "- the rx data: " << rx_data << std::endl;
+         processRxData(rx_data);
+@@ -225,7 +227,8 @@
+                 parseFrame(frame);
+             }
+             else {
+-                // std::cout << "Invalid frame! Check sum failed!" << std::endl;
++                std::lock_guard<std::mutex> lock(gate_);
++                latchLocked("invalid UART checksum");
+                 RCLCPP_ERROR(this->get_logger(),"Invalid frame! Check sum failed! ");
+                 // ROS_ERROR("Invalid frame! Check sum failed!");  waring
+             }
+@@ -254,6 +257,16 @@
+             else {
+                 steering_angle *= right_angle_scale_;
+             }
++            {
++                std::lock_guard<std::mutex> lock(gate_);
++                const auto now = Clock::now();
++                if (expiredLocked(now) || linear_velocity < -0.01 || linear_velocity > 0.10 ||
++                    std::abs(angular_velocity) > 0.30 || lateral_velocity != 0 ||
++                    (start_ == Instant{} && (linear_velocity != 0 || angular_velocity != 0))) {
++                    latchLocked("unexpected or late motion feedback");
++                }
++                motion_ = now;
++            }
+             publishOdometry(frame.stamp, linear_velocity, angular_velocity,
+                             lateral_velocity, steering_angle);
+             // RCLCPP_INFO(this->get_logger(),"MSG_MOTION_STATE_ID :");
+@@ -265,10 +278,19 @@
+             double battervyoltage = ((frame.data[3] & 0xff) | (frame.data[2] << 8)) * 0.1;
+             uint16_t error_code = ((frame.data[5] & 0xff) | (frame.data[4] << 8));
+ 
+-            if (!use_mcnamu_) {
++            {
++                std::lock_guard<std::mutex> lock(gate_);
++                const auto now = Clock::now();
+                 motion_mode_ = frame.data[6];
+-            }
+-
++                // The initial status may reflect passive control until takeover.
++                if (expiredLocked(now) || vehicle_state != 0 || error_code ||
++                    motion_mode_ != MODE_FOUR_DIFF ||
++                    (control_mode != 1 && (controlled_ || control_mode != 0))) {
++                    latchLocked("invalid, late or lost controller status");
++                }
++                controlled_ = control_mode == 1;
++                status_ = now;
++            }
+             processErrorCode(error_code);
+             publishLimoState(frame.stamp, vehicle_state, control_mode,
+                              battervyoltage, error_code, motion_mode_);
+@@ -301,12 +323,20 @@
+         }
+         /****************** sensor frame *****************/
+         case MSG_ODOMETRY_ID: {
+-            int32_t left_wheel_odom = (frame.data[3] & 0xff) | (frame.data[2] << 8) |
+-                                      (frame.data[1] << 16)  | (frame.data[0] << 24);
+-            int32_t right_wheel_odom = (frame.data[7] & 0xff) | (frame.data[6] << 8) |
+-                                       (frame.data[5] << 16)  | (frame.data[4] << 24);
+-            // RCLCPP_INFO(this->get_logger(),"MSG_SYSTEM_STATE_ID :");
+-            
++            {
++                std::lock_guard<std::mutex> lock(gate_);
++                const auto now = Clock::now();
++                if (expiredLocked(now)) latchLocked("late wheel feedback");
++                wheels_ = now;
++            }
++            Wheels counts;
++            for (unsigned i : {0u, 4u}) {
++                const uint32_t raw = (uint32_t(frame.data[i]) << 24) |
++                    (uint32_t(frame.data[i+1]) << 16) | (uint32_t(frame.data[i+2]) << 8) |
++                    uint32_t(frame.data[i+3]);
++                counts.data.push_back(static_cast<int32_t>(raw));
++            }
++            wheel_pub_->publish(counts);
+             break;
+         }
+         case MSG_IMU_ACCEL_ID: { // accelerate
+@@ -427,52 +457,82 @@
+     const int written = keep_running_.load() ? port_->writeData(data, frame_len)
+                                              : port_->writeBeforeClose(data, frame_len);
+     if (written != frame_len) {
++        latched_ = true;  // No further positive write, independent zero retries below.
++        zero_due_ = Instant{};
+         RCLCPP_ERROR(this->get_logger(), "Incomplete serial frame, %d of %u bytes written", written, unsigned(frame_len));
+     }
+ }
+-void LimoDriver::twistCmdCallback(const geometry_msgs::msg::Twist::SharedPtr msg)
+-{
+-    switch (motion_mode_) {
+-        case MODE_FOUR_DIFF: {
+-            setMotionCommand(msg->linear.x, msg->angular.z, 0, 0);
+-            break;
+-        }
+-        case MODE_ACKERMANN: {
+-            double r = msg->linear.x / msg->angular.z;
+-            if(fabs(r) < track_/2.0)
+-            {
+-                if(r==0)r = msg->angular.z/fabs(msg->angular.z)*(track_/2.0+0.01);
+-                else r = r/fabs(r)*(track_/2.0+0.01);
+-            }
+-            double central_angle = std::atan(wheelbase_ / r);
+-            double inner_angle = convertCentralAngleToInner(central_angle);
+-
+-            if (inner_angle > max_inner_angle_) {
+-                inner_angle = max_inner_angle_;
+-            }
+-            if (inner_angle < -max_inner_angle_) {
+-                inner_angle = -max_inner_angle_;
+-            }
+-
+-            double steering_angle;
+-            if (inner_angle > 0) {
+-                steering_angle = inner_angle / right_angle_scale_;
+-            }
+-            else {
+-                steering_angle = inner_angle / right_angle_scale_;
+-            }
+-
+-            setMotionCommand(msg->linear.x, 0, 0, steering_angle);
+-            break;
+-        }
+-        case MODE_MCNAMU: {
+-            setMotionCommand(msg->linear.x, msg->angular.z, msg->linear.y, 0);
+-            break;
+-        }
+-        default:
+-            // ROS_INFO("motion mode not supported in receive cmd_vel");waring
+-            break;
+-    }
++// gate_ serializes the reader, independent safety thread and ROS callbacks.
++// Only a fresh callback can send a positive command. No command is replayed.
++bool LimoDriver::expiredLocked(Instant now) const {
++    return (motion_ != Instant{} && now - motion_ >= 100ms) ||
++           (wheels_ != Instant{} && now - wheels_ >= 100ms) ||
++           (status_ != Instant{} && now - status_ >= 750ms) ||
++           (start_ != Instant{} && (now >= command_until_ || now - start_ >= 400ms));
++}
++
++void LimoDriver::latchLocked(const char *reason) {
++    if (latched_) return;
++    latched_ = true;
++    setMotionCommand(0, 0, 0, 0);
++    zero_due_ = Clock::now() + 50ms;
++    RCLCPP_WARN(get_logger(), "Stand permanently stopped: %s", reason);
++}
++
++void LimoDriver::watchdog() {
++    while (keep_running_) {
++        {
++            std::lock_guard<std::mutex> lock(gate_);
++            if (!keep_running_) return;
++            const auto now = Clock::now();
++            if (!rclcpp::ok() || expiredLocked(now)) latchLocked("shutdown or timed limit");
++            if (latched_ && now >= zero_due_) {
++                zero_due_ = now + 50ms;
++                setMotionCommand(0, 0, 0, 0);
++            }
++        }
++        std::this_thread::sleep_for(2ms);
++    }
++}
++
++void LimoDriver::stopInput(Stop::ConstSharedPtr msg) {
++    if (!msg->data) return;
++    std::lock_guard<std::mutex> lock(gate_);
++    latchLocked("operator stop");
++}
++
++void LimoDriver::twistCmdCallback(Twist::ConstSharedPtr msg, const rclcpp::MessageInfo& info) {
++    std::lock_guard<std::mutex> lock(gate_);
++    if (latched_) return;
++    const double v = msg->linear.x;
++    if (!std::isfinite(v) || v < 0 || v > 0.050001 || (v > 0 && v < 0.001) ||
++        msg->linear.y != 0 || msg->linear.z != 0 || msg->angular.x != 0 ||
++        msg->angular.y != 0 || msg->angular.z != 0) {
++        return latchLocked("invalid forward command");
++    }
++    if (v == 0) {
++        if (start_ != Instant{}) return latchLocked("zero after start");
++        return setMotionCommand(0, 0, 0, 0);
++    }
++
++    // DDS source stamps use epoch ns. Subtract queued time from this input's
++    // budget, then enforce both remaining limits with the steady clock.
++    const auto now = Clock::now();
++    const int64_t epoch = std::chrono::duration_cast<std::chrono::nanoseconds>(
++        std::chrono::system_clock::now().time_since_epoch()).count();
++    const int64_t src = info.get_rmw_message_info().source_timestamp;
++    if (src <= last_source_ || src > epoch || epoch - src >= 100000000) {
++        return latchLocked("stale or invalid DDS command timestamp");
++    }
++    if (!rclcpp::ok() || !controlled_ || status_ == Instant{} ||
++        wheels_ == Instant{} || motion_ == Instant{} || expiredLocked(now)) {
++        return latchLocked("controller or feedback unavailable");
++    }
++    last_source_ = src;
++    command_until_ = now + 100ms - std::chrono::nanoseconds(epoch - src);
++    if (start_ == Instant{}) start_ = now;
++    if (expiredLocked(Clock::now())) return latchLocked("command expired");
++    setMotionCommand(v, 0, 0, 0);
+ }
+ 
+ void LimoDriver::publishIMUData(double stamp) {
+@@ -653,7 +713,7 @@
+                                   double battery_voltage, uint16_t error_code, int8_t motion_mode) {
+ 
+     limo_msgs::msg::LimoStatus status_msg;
+-    status_msg.header.stamp = rclcpp::Time(stamp);
++    status_msg.header.stamp = rclcpp::Time(RCL_S_TO_NS(stamp));
+     status_msg.vehicle_state = vehicle_state;
+     status_msg.control_mode = control_mode;
+     status_msg.battery_voltage = battery_voltage;

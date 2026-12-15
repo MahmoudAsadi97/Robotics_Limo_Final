@@ -1,0 +1,1949 @@
+{
+  "seed": "limo-nav-cup-presence-v1",
+  "annotations_sha256": "e8c7f7908f1d7278341fae127d0da654f102f11bd7b21d8aeefa635b8c810b6f",
+  "category_quotas_per_split": {
+    "cup": 24,
+    "lookalike": 12,
+    "other": 12
+  },
+  "license_ids": [
+    {
+      "url": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+      "id": 1,
+      "name": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "url": "http://creativecommons.org/licenses/by-nc/2.0/",
+      "id": 2,
+      "name": "Attribution-NonCommercial License"
+    },
+    {
+      "url": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+      "id": 3,
+      "name": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "url": "http://creativecommons.org/licenses/by/2.0/",
+      "id": 4,
+      "name": "Attribution License"
+    },
+    {
+      "url": "http://creativecommons.org/licenses/by-sa/2.0/",
+      "id": 5,
+      "name": "Attribution-ShareAlike License"
+    },
+    {
+      "url": "http://creativecommons.org/licenses/by-nd/2.0/",
+      "id": 6,
+      "name": "Attribution-NoDerivs License"
+    },
+    {
+      "url": "http://flickr.com/commons/usage/",
+      "id": 7,
+      "name": "No known copyright restrictions"
+    },
+    {
+      "url": "http://www.usa.gov/copyright.shtml",
+      "id": 8,
+      "name": "United States Government Work"
+    }
+  ],
+  "images": [
+    {
+      "image_id": 93437,
+      "filename": "000000093437.jpg",
+      "width": 640,
+      "height": 361,
+      "license_id": 1,
+      "cup_boxes_xywh": [
+        [
+          575.78,
+          205.62,
+          18.31,
+          33.16
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000093437.jpg",
+      "split": "calibration",
+      "image_sha256": "7c9c2698d8cb9f2d424196cd29bed724d7f9aa9fb0e46dc152b598c94861a4ea"
+    },
+    {
+      "image_id": 25560,
+      "filename": "000000025560.jpg",
+      "width": 640,
+      "height": 480,
+      "license_id": 3,
+      "cup_boxes_xywh": [
+        [
+          0.46,
+          423.5,
+          78.27,
+          56.5
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000025560.jpg",
+      "split": "calibration",
+      "image_sha256": "14ce4ee59869b1461f30c64c09e1240edec49c820933c90830b6090d4219c416"
+    },
+    {
+      "image_id": 255165,
+      "filename": "000000255165.jpg",
+      "width": 640,
+      "height": 480,
+      "license_id": 4,
+      "cup_boxes_xywh": [
+        [
+          420.61,
+          373.58,
+          39.97,
+          41.81
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000255165.jpg",
+      "split": "calibration",
+      "image_sha256": "f7e0fd0c8f9c0bd753be75b504f0e41e3b3109259107bf7a8f27c7c950bccbe7"
+    },
+    {
+      "image_id": 102707,
+      "filename": "000000102707.jpg",
+      "width": 612,
+      "height": 612,
+      "license_id": 3,
+      "cup_boxes_xywh": [
+        [
+          477.22,
+          361.7,
+          130.65,
+          243.42
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000102707.jpg",
+      "split": "calibration",
+      "image_sha256": "a4e68e6ae9eef4884fcc8d010ceaf4f72d55c234dc68a03c027f9aef2976436e"
+    },
+    {
+      "image_id": 331569,
+      "filename": "000000331569.jpg",
+      "width": 612,
+      "height": 612,
+      "license_id": 1,
+      "cup_boxes_xywh": [
+        [
+          238.44,
+          19.08,
+          373.56,
+          546.82
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000331569.jpg",
+      "split": "calibration",
+      "image_sha256": "7f972b81f9b020e5b335b400d7e883d10be078e173cd8d4615e32ba8567e919c"
+    },
+    {
+      "image_id": 345466,
+      "filename": "000000345466.jpg",
+      "width": 500,
+      "height": 375,
+      "license_id": 4,
+      "cup_boxes_xywh": [
+        [
+          373.54,
+          4.69,
+          9.64,
+          13.52
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000345466.jpg",
+      "split": "calibration",
+      "image_sha256": "1d43f9258fdf6f974f30d14f383fe0f2bc3c412d4ee807d807b5cb90f3a45da0"
+    },
+    {
+      "image_id": 182417,
+      "filename": "000000182417.jpg",
+      "width": 640,
+      "height": 480,
+      "license_id": 4,
+      "cup_boxes_xywh": [
+        [
+          517.4,
+          0.87,
+          122.18,
+          179.53
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000182417.jpg",
+      "split": "calibration",
+      "image_sha256": "688c4a3bf75a7dd19a9401d7f105f9675d50b2b1bc01a1355320878500e4d1fd"
+    },
+    {
+      "image_id": 17899,
+      "filename": "000000017899.jpg",
+      "width": 480,
+      "height": 640,
+      "license_id": 1,
+      "cup_boxes_xywh": [
+        [
+          413.43,
+          489.59,
+          66.57,
+          117.61
+        ],
+        [
+          417.55,
+          427.96,
+          62.45,
+          71.17
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000017899.jpg",
+      "split": "calibration",
+      "image_sha256": "2e1e630f37d1f6f1b0c06941ea56431c9be8701c928df634b8dbe9121e735fbb"
+    },
+    {
+      "image_id": 120853,
+      "filename": "000000120853.jpg",
+      "width": 640,
+      "height": 428,
+      "license_id": 1,
+      "cup_boxes_xywh": [
+        [
+          209.2,
+          0.0,
+          117.08,
+          147.4
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000120853.jpg",
+      "split": "calibration",
+      "image_sha256": "ac5562d60f9f75bbe5e845ab3f737dccbacbb26c0d324ee2373ff33cb797d846"
+    },
+    {
+      "image_id": 374982,
+      "filename": "000000374982.jpg",
+      "width": 375,
+      "height": 500,
+      "license_id": 3,
+      "cup_boxes_xywh": [
+        [
+          262.23,
+          273.88,
+          57.56,
+          50.52
+        ],
+        [
+          29.4,
+          275.22,
+          51.53,
+          38.21
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000374982.jpg",
+      "split": "calibration",
+      "image_sha256": "8fa98ec7e035bd54a6f00e3f5012d716f89814666540dc0937b8adb06a3eb920"
+    },
+    {
+      "image_id": 378605,
+      "filename": "000000378605.jpg",
+      "width": 426,
+      "height": 640,
+      "license_id": 3,
+      "cup_boxes_xywh": [
+        [
+          273.26,
+          126.12,
+          151.01,
+          245.93
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000378605.jpg",
+      "split": "calibration",
+      "image_sha256": "8ad449c587e890e4a9251169f12d80de8cd7af92263b6dc4ff51fb9a8f224431"
+    },
+    {
+      "image_id": 271116,
+      "filename": "000000271116.jpg",
+      "width": 640,
+      "height": 424,
+      "license_id": 1,
+      "cup_boxes_xywh": [
+        [
+          337.78,
+          231.96,
+          27.93,
+          19.05
+        ],
+        [
+          284.93,
+          211.57,
+          14.68,
+          9.41
+        ],
+        [
+          403.07,
+          221.54,
+          23.28,
+          18.05
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000271116.jpg",
+      "split": "calibration",
+      "image_sha256": "a47262518ad052097e0bb4bc419fde579edaa35363f8e23ccec378f5e4a0f388"
+    },
+    {
+      "image_id": 535253,
+      "filename": "000000535253.jpg",
+      "width": 612,
+      "height": 612,
+      "license_id": 1,
+      "cup_boxes_xywh": [
+        [
+          42.88,
+          282.74,
+          135.91,
+          164.72
+        ],
+        [
+          19.25,
+          409.19,
+          114.97,
+          130.65
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000535253.jpg",
+      "split": "calibration",
+      "image_sha256": "509a8969d34416d527b342ae9ae68861a99272c0fd34801b0d5f46b323c00e46"
+    },
+    {
+      "image_id": 166918,
+      "filename": "000000166918.jpg",
+      "width": 480,
+      "height": 640,
+      "license_id": 4,
+      "cup_boxes_xywh": [
+        [
+          236.97,
+          333.21,
+          18.68,
+          23.85
+        ],
+        [
+          350.74,
+          479.52,
+          46.92,
+          91.19
+        ],
+        [
+          339.37,
+          405.37,
+          34.0,
+          39.28
+        ],
+        [
+          330.0,
+          368.77,
+          18.79,
+          30.11
+        ],
+        [
+          330.98,
+          444.57,
+          44.09,
+          58.89
+        ],
+        [
+          328.91,
+          395.34,
+          25.86,
+          29.6
+        ],
+        [
+          123.53,
+          368.38,
+          17.25,
+          9.82
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000166918.jpg",
+      "split": "calibration",
+      "image_sha256": "a7f8457580a2bb8635ca7acd1b2061ea7977a84418e5e8441a77ba1f861d7e22"
+    },
+    {
+      "image_id": 351609,
+      "filename": "000000351609.jpg",
+      "width": 500,
+      "height": 333,
+      "license_id": 3,
+      "cup_boxes_xywh": [
+        [
+          388.36,
+          0.0,
+          111.64,
+          200.66
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000351609.jpg",
+      "split": "calibration",
+      "image_sha256": "93aab01b240687e18da883e5ec325e4bbcd166519a557369f0eb59c07e346610"
+    },
+    {
+      "image_id": 329455,
+      "filename": "000000329455.jpg",
+      "width": 640,
+      "height": 480,
+      "license_id": 1,
+      "cup_boxes_xywh": [
+        [
+          412.35,
+          69.9,
+          41.73,
+          66.45
+        ],
+        [
+          55.47,
+          378.71,
+          111.21,
+          101.29
+        ],
+        [
+          160.46,
+          393.66,
+          110.08,
+          86.34
+        ],
+        [
+          0.0,
+          287.41,
+          23.43,
+          131.7
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000329455.jpg",
+      "split": "calibration",
+      "image_sha256": "7c37589fa891eb9aff54fd6a8ff01b7a195ec67896d5763685cac594859e263a"
+    },
+    {
+      "image_id": 290771,
+      "filename": "000000290771.jpg",
+      "width": 640,
+      "height": 477,
+      "license_id": 3,
+      "cup_boxes_xywh": [
+        [
+          240.33,
+          346.09,
+          12.9,
+          32.16
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000290771.jpg",
+      "split": "calibration",
+      "image_sha256": "7d7f83ad4594d4ccf7b2c10ffcfe063cd84cbda30713368b594ae31aa4992b6d"
+    },
+    {
+      "image_id": 182611,
+      "filename": "000000182611.jpg",
+      "width": 480,
+      "height": 640,
+      "license_id": 2,
+      "cup_boxes_xywh": [
+        [
+          320.83,
+          556.88,
+          98.08,
+          73.15
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000182611.jpg",
+      "split": "calibration",
+      "image_sha256": "c819074e44adebad82ebad4f0e86d673d710cee0f4fe7a0522249aff07d94e71"
+    },
+    {
+      "image_id": 173004,
+      "filename": "000000173004.jpg",
+      "width": 640,
+      "height": 480,
+      "license_id": 3,
+      "cup_boxes_xywh": [
+        [
+          124.84,
+          6.4,
+          89.33,
+          146.37
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000173004.jpg",
+      "split": "calibration",
+      "image_sha256": "8a95f13ac967348425eaf8a9b0d965e0197637ca107cce5c6383724ec8fb2350"
+    },
+    {
+      "image_id": 240250,
+      "filename": "000000240250.jpg",
+      "width": 612,
+      "height": 612,
+      "license_id": 4,
+      "cup_boxes_xywh": [
+        [
+          559.86,
+          306.82,
+          52.14,
+          155.06
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000240250.jpg",
+      "split": "calibration",
+      "image_sha256": "fb37c81f0e4a91f28ac009ce2ca5316e9070486afa76888548637e141d74b40a"
+    },
+    {
+      "image_id": 231527,
+      "filename": "000000231527.jpg",
+      "width": 427,
+      "height": 640,
+      "license_id": 1,
+      "cup_boxes_xywh": [
+        [
+          161.44,
+          290.45,
+          122.52,
+          171.53
+        ],
+        [
+          69.99,
+          158.56,
+          136.33,
+          179.88
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000231527.jpg",
+      "split": "calibration",
+      "image_sha256": "1c2fb3e17c9cb7f70f10c2d418a6dbb6a2a3877020c39ea7494de6c7f030f225"
+    },
+    {
+      "image_id": 550322,
+      "filename": "000000550322.jpg",
+      "width": 427,
+      "height": 640,
+      "license_id": 5,
+      "cup_boxes_xywh": [
+        [
+          74.06,
+          315.77,
+          184.09,
+          228.68
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000550322.jpg",
+      "split": "calibration",
+      "image_sha256": "9b1c6ba2505428a1636929921ec7e901afe0c7f24591c51da997d0b1f398b521"
+    },
+    {
+      "image_id": 522007,
+      "filename": "000000522007.jpg",
+      "width": 640,
+      "height": 480,
+      "license_id": 1,
+      "cup_boxes_xywh": [
+        [
+          108.75,
+          338.14,
+          25.09,
+          17.3
+        ],
+        [
+          84.2,
+          338.45,
+          21.38,
+          19.74
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000522007.jpg",
+      "split": "calibration",
+      "image_sha256": "3513636406a9e2ed8b7d465283684e01d50d52899b9401507993b7de381245e8"
+    },
+    {
+      "image_id": 12576,
+      "filename": "000000012576.jpg",
+      "width": 480,
+      "height": 640,
+      "license_id": 3,
+      "cup_boxes_xywh": [
+        [
+          140.27,
+          200.59,
+          76.9,
+          145.34
+        ],
+        [
+          364.34,
+          209.36,
+          91.48,
+          168.14
+        ],
+        [
+          272.33,
+          118.99,
+          38.87,
+          75.23
+        ],
+        [
+          381.72,
+          112.81,
+          44.53,
+          58.3
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000012576.jpg",
+      "split": "calibration",
+      "image_sha256": "e819f39d02674a83e2c3ef722e93e9b3fd6f9e6bf016dc8d873f576e31169445"
+    },
+    {
+      "image_id": 279278,
+      "filename": "000000279278.jpg",
+      "width": 640,
+      "height": 429,
+      "license_id": 2,
+      "cup_boxes_xywh": [
+        [
+          531.52,
+          0.18,
+          56.16,
+          64.67
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000279278.jpg",
+      "split": "evaluation",
+      "image_sha256": "b6f22884c1a3a21da3d4b59014ca01b672f6aa7cbf1d6a6537530528f71b391e"
+    },
+    {
+      "image_id": 287714,
+      "filename": "000000287714.jpg",
+      "width": 640,
+      "height": 480,
+      "license_id": 5,
+      "cup_boxes_xywh": [
+        [
+          607.91,
+          350.07,
+          32.09,
+          53.98
+        ],
+        [
+          409.59,
+          288.49,
+          25.67,
+          35.15
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000287714.jpg",
+      "split": "evaluation",
+      "image_sha256": "41b8b958c98da54bb4eb03b5cf5838d192b83763995f5bb40ce771811e0b0041"
+    },
+    {
+      "image_id": 9590,
+      "filename": "000000009590.jpg",
+      "width": 640,
+      "height": 427,
+      "license_id": 3,
+      "cup_boxes_xywh": [
+        [
+          347.22,
+          270.92,
+          38.58,
+          39.41
+        ],
+        [
+          522.83,
+          237.5,
+          59.42,
+          54.46
+        ],
+        [
+          541.22,
+          214.58,
+          26.49,
+          21.96
+        ],
+        [
+          466.61,
+          262.74,
+          25.21,
+          37.34
+        ],
+        [
+          184.6,
+          280.03,
+          23.15,
+          26.45
+        ],
+        [
+          423.4,
+          275.03,
+          48.26,
+          30.85
+        ],
+        [
+          325.2,
+          251.15,
+          21.0,
+          14.81
+        ],
+        [
+          478.52,
+          258.83,
+          44.08,
+          19.98
+        ],
+        [
+          251.46,
+          250.11,
+          24.59,
+          20.04
+        ],
+        [
+          301.72,
+          234.31,
+          26.11,
+          29.7
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000009590.jpg",
+      "split": "evaluation",
+      "image_sha256": "93cdd55e59cf7d32c481ca5b00b1b9c64f8b8f44020f64a97752a767fd7571ee"
+    },
+    {
+      "image_id": 558114,
+      "filename": "000000558114.jpg",
+      "width": 640,
+      "height": 480,
+      "license_id": 1,
+      "cup_boxes_xywh": [
+        [
+          155.57,
+          261.1,
+          11.08,
+          9.37
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000558114.jpg",
+      "split": "evaluation",
+      "image_sha256": "c330d08c171e9fba6c59bd717677381b0b03933e59e0c3216ffd705d8f251533"
+    },
+    {
+      "image_id": 467176,
+      "filename": "000000467176.jpg",
+      "width": 640,
+      "height": 428,
+      "license_id": 3,
+      "cup_boxes_xywh": [
+        [
+          173.39,
+          210.77,
+          10.17,
+          16.58
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000467176.jpg",
+      "split": "evaluation",
+      "image_sha256": "533fd5d3b52305fee0f1e96b258b41de137ec1de465ee5c0c3afaa599c6c8567"
+    },
+    {
+      "image_id": 356248,
+      "filename": "000000356248.jpg",
+      "width": 478,
+      "height": 640,
+      "license_id": 4,
+      "cup_boxes_xywh": [
+        [
+          107.05,
+          249.62,
+          38.73,
+          39.15
+        ],
+        [
+          161.41,
+          248.85,
+          30.15,
+          46.67
+        ],
+        [
+          73.71,
+          238.88,
+          34.88,
+          45.5
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000356248.jpg",
+      "split": "evaluation",
+      "image_sha256": "82c899741205bb8a7fb3deac0acc3fca15f81c029aaaf4d0f39aabbb090f452c"
+    },
+    {
+      "image_id": 338905,
+      "filename": "000000338905.jpg",
+      "width": 480,
+      "height": 360,
+      "license_id": 6,
+      "cup_boxes_xywh": [
+        [
+          222.83,
+          229.42,
+          9.76,
+          17.0
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000338905.jpg",
+      "split": "evaluation",
+      "image_sha256": "1f4f6bc809345702ccb92602a87cdd83421d8686c70294d5fb1da77bfc9978d3"
+    },
+    {
+      "image_id": 242946,
+      "filename": "000000242946.jpg",
+      "width": 640,
+      "height": 480,
+      "license_id": 4,
+      "cup_boxes_xywh": [
+        [
+          235.37,
+          165.57,
+          34.74,
+          49.84
+        ],
+        [
+          297.2,
+          224.93,
+          47.62,
+          54.27
+        ],
+        [
+          363.65,
+          159.49,
+          31.36,
+          48.63
+        ],
+        [
+          149.97,
+          170.3,
+          41.1,
+          28.58
+        ],
+        [
+          219.13,
+          171.26,
+          18.55,
+          31.67
+        ],
+        [
+          468.27,
+          80.16,
+          12.47,
+          23.53
+        ],
+        [
+          561.03,
+          245.02,
+          59.41,
+          58.97
+        ],
+        [
+          585.35,
+          298.82,
+          54.65,
+          112.42
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000242946.jpg",
+      "split": "evaluation",
+      "image_sha256": "79a2d1d40ed9e58bc559fcc15b0028c1aa91d22711787934e5a3f8c67109df37"
+    },
+    {
+      "image_id": 156076,
+      "filename": "000000156076.jpg",
+      "width": 640,
+      "height": 478,
+      "license_id": 1,
+      "cup_boxes_xywh": [
+        [
+          454.0,
+          125.47,
+          35.47,
+          34.24
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000156076.jpg",
+      "split": "evaluation",
+      "image_sha256": "49a087bb469f223f392b8f0b62fdf38a8022067f52e22de9f21f49cf546e56cc"
+    },
+    {
+      "image_id": 286553,
+      "filename": "000000286553.jpg",
+      "width": 640,
+      "height": 480,
+      "license_id": 4,
+      "cup_boxes_xywh": [
+        [
+          250.21,
+          329.09,
+          30.21,
+          55.66
+        ],
+        [
+          0.7,
+          392.47,
+          16.8,
+          87.31
+        ],
+        [
+          190.54,
+          447.91,
+          68.02,
+          32.09
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000286553.jpg",
+      "split": "evaluation",
+      "image_sha256": "f37863b16e8789da5ed5f768a16f651883ac31cdcd8a965d1795e0d5456b2314"
+    },
+    {
+      "image_id": 499313,
+      "filename": "000000499313.jpg",
+      "width": 640,
+      "height": 478,
+      "license_id": 1,
+      "cup_boxes_xywh": [
+        [
+          506.91,
+          0.73,
+          68.17,
+          18.82
+        ],
+        [
+          397.09,
+          1.87,
+          104.56,
+          70.95
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000499313.jpg",
+      "split": "evaluation",
+      "image_sha256": "b5100ccec30bfc57efb6c8fce4c1510de8b824dfede37c1396e3f3f6a6d74d13"
+    },
+    {
+      "image_id": 562843,
+      "filename": "000000562843.jpg",
+      "width": 500,
+      "height": 375,
+      "license_id": 3,
+      "cup_boxes_xywh": [
+        [
+          213.2,
+          8.43,
+          273.88,
+          225.0
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000562843.jpg",
+      "split": "evaluation",
+      "image_sha256": "29ddd3cfca3df3c26444f1007ba2039ba46aab5a5d9ec42942645408b8e9cfdf"
+    },
+    {
+      "image_id": 565776,
+      "filename": "000000565776.jpg",
+      "width": 640,
+      "height": 421,
+      "license_id": 4,
+      "cup_boxes_xywh": [
+        [
+          453.81,
+          205.4,
+          20.72,
+          30.14
+        ],
+        [
+          241.69,
+          197.36,
+          7.7,
+          8.59
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000565776.jpg",
+      "split": "evaluation",
+      "image_sha256": "1a680f892e0e10c0504f8cbec5f6e8fe116b80124cba694eda5f12b37b91b8b2"
+    },
+    {
+      "image_id": 435208,
+      "filename": "000000435208.jpg",
+      "width": 480,
+      "height": 640,
+      "license_id": 2,
+      "cup_boxes_xywh": [
+        [
+          13.94,
+          297.61,
+          18.41,
+          16.11
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000435208.jpg",
+      "split": "evaluation",
+      "image_sha256": "490b505d79c8fe73c3319eb3791ced9a55ddc370247d77e1db66e3482c9035d8"
+    },
+    {
+      "image_id": 423506,
+      "filename": "000000423506.jpg",
+      "width": 375,
+      "height": 500,
+      "license_id": 3,
+      "cup_boxes_xywh": [
+        [
+          276.92,
+          481.05,
+          63.09,
+          18.95
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000423506.jpg",
+      "split": "evaluation",
+      "image_sha256": "cf770793ec543c39c2c6331e6658a08738d0a576cc9f1fe8995d711eae97ce71"
+    },
+    {
+      "image_id": 277689,
+      "filename": "000000277689.jpg",
+      "width": 640,
+      "height": 424,
+      "license_id": 3,
+      "cup_boxes_xywh": [
+        [
+          139.86,
+          279.73,
+          77.57,
+          89.23
+        ],
+        [
+          83.41,
+          339.22,
+          122.39,
+          84.78
+        ],
+        [
+          205.09,
+          338.43,
+          80.78,
+          72.66
+        ],
+        [
+          557.25,
+          279.24,
+          45.75,
+          60.33
+        ],
+        [
+          602.01,
+          299.65,
+          37.64,
+          46.61
+        ],
+        [
+          600.31,
+          281.09,
+          34.05,
+          30.27
+        ],
+        [
+          322.68,
+          284.14,
+          39.65,
+          47.35
+        ],
+        [
+          276.2,
+          311.53,
+          41.23,
+          68.29
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000277689.jpg",
+      "split": "evaluation",
+      "image_sha256": "a5e4920a2dabe0368a4c67c82a7bd5bf3cc351093f2ac8dcae9ded55ced6eb00"
+    },
+    {
+      "image_id": 549674,
+      "filename": "000000549674.jpg",
+      "width": 640,
+      "height": 480,
+      "license_id": 5,
+      "cup_boxes_xywh": [
+        [
+          317.51,
+          263.76,
+          64.01,
+          79.11
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000549674.jpg",
+      "split": "evaluation",
+      "image_sha256": "2ca0a6559f0796623dbe3dc2848a3df4a0683b8038b6d49541ca730df02285de"
+    },
+    {
+      "image_id": 473869,
+      "filename": "000000473869.jpg",
+      "width": 640,
+      "height": 427,
+      "license_id": 5,
+      "cup_boxes_xywh": [
+        [
+          56.74,
+          332.5,
+          13.03,
+          26.89
+        ],
+        [
+          577.97,
+          163.48,
+          39.04,
+          114.68
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000473869.jpg",
+      "split": "evaluation",
+      "image_sha256": "d2f1193dc4c0cd50e0a233810fde1875f7211e936c35d9a3754bf71c2c8da84e"
+    },
+    {
+      "image_id": 245576,
+      "filename": "000000245576.jpg",
+      "width": 640,
+      "height": 472,
+      "license_id": 3,
+      "cup_boxes_xywh": [
+        [
+          97.25,
+          112.66,
+          48.62,
+          67.6
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000245576.jpg",
+      "split": "evaluation",
+      "image_sha256": "06a29c981a65c55c1ec621ca326937f7207890f2d062806c2d093b0e9e5a66be"
+    },
+    {
+      "image_id": 231549,
+      "filename": "000000231549.jpg",
+      "width": 640,
+      "height": 480,
+      "license_id": 5,
+      "cup_boxes_xywh": [
+        [
+          88.67,
+          411.44,
+          18.43,
+          27.32
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000231549.jpg",
+      "split": "evaluation",
+      "image_sha256": "9e6d5c06414b2a61fa85e4ac991dd8e7f43c05bdb652cbcd6045d843c16e68d8"
+    },
+    {
+      "image_id": 56127,
+      "filename": "000000056127.jpg",
+      "width": 580,
+      "height": 640,
+      "license_id": 1,
+      "cup_boxes_xywh": [
+        [
+          49.72,
+          279.92,
+          24.13,
+          27.83
+        ],
+        [
+          67.65,
+          280.11,
+          23.2,
+          26.15
+        ],
+        [
+          85.85,
+          281.33,
+          18.53,
+          24.52
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000056127.jpg",
+      "split": "evaluation",
+      "image_sha256": "14c77b33e28f12794669c699498bed38dbe6f34a43868152d806529e97288196"
+    },
+    {
+      "image_id": 462371,
+      "filename": "000000462371.jpg",
+      "width": 500,
+      "height": 401,
+      "license_id": 4,
+      "cup_boxes_xywh": [
+        [
+          305.91,
+          139.99,
+          24.79,
+          48.29
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000462371.jpg",
+      "split": "evaluation",
+      "image_sha256": "027938e6e266da5bab7d7c7f7da109aa15c251bf1a85b8bd845467435a8be3c9"
+    },
+    {
+      "image_id": 294831,
+      "filename": "000000294831.jpg",
+      "width": 640,
+      "height": 361,
+      "license_id": 1,
+      "cup_boxes_xywh": [
+        [
+          612.01,
+          4.23,
+          27.99,
+          48.89
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000294831.jpg",
+      "split": "evaluation",
+      "image_sha256": "cec543ec3b7a415a5c001e0a4d92683eb06a5b12fc532312c635436149a32b04"
+    },
+    {
+      "image_id": 260105,
+      "filename": "000000260105.jpg",
+      "width": 640,
+      "height": 480,
+      "license_id": 2,
+      "cup_boxes_xywh": [
+        [
+          275.94,
+          0.0,
+          89.84,
+          59.04
+        ]
+      ],
+      "category": "cup",
+      "label": true,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000260105.jpg",
+      "split": "evaluation",
+      "image_sha256": "a79b653aef91ed9881f3f8e7b3e383b87eb24723c73b63971e39a35a9ac1c331"
+    },
+    {
+      "image_id": 22705,
+      "filename": "000000022705.jpg",
+      "width": 482,
+      "height": 640,
+      "license_id": 4,
+      "cup_boxes_xywh": [],
+      "category": "lookalike",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000022705.jpg",
+      "split": "calibration",
+      "image_sha256": "01627a2e4b79593b0debcffcdcf9b6c795d0d9e71aa2a3e9e22a9db05a70bc85"
+    },
+    {
+      "image_id": 186632,
+      "filename": "000000186632.jpg",
+      "width": 480,
+      "height": 640,
+      "license_id": 4,
+      "cup_boxes_xywh": [],
+      "category": "lookalike",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000186632.jpg",
+      "split": "calibration",
+      "image_sha256": "a9e150a34b0f76252c2049857ed88f94368ae45ebbff65e3bfccb3a2b49ae82c"
+    },
+    {
+      "image_id": 125778,
+      "filename": "000000125778.jpg",
+      "width": 640,
+      "height": 480,
+      "license_id": 5,
+      "cup_boxes_xywh": [],
+      "category": "lookalike",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000125778.jpg",
+      "split": "calibration",
+      "image_sha256": "1b93c291b14ba4d8a559fcb08240d8d204e69f1b2e4c41ee41f13935646340dd"
+    },
+    {
+      "image_id": 500464,
+      "filename": "000000500464.jpg",
+      "width": 430,
+      "height": 640,
+      "license_id": 5,
+      "cup_boxes_xywh": [],
+      "category": "lookalike",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000500464.jpg",
+      "split": "calibration",
+      "image_sha256": "f4714db3b155caf93afa783e108381c036c759c39c2836880dece65dd020cafe"
+    },
+    {
+      "image_id": 289938,
+      "filename": "000000289938.jpg",
+      "width": 640,
+      "height": 426,
+      "license_id": 1,
+      "cup_boxes_xywh": [],
+      "category": "lookalike",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000289938.jpg",
+      "split": "calibration",
+      "image_sha256": "f6c60eada61cc6c2358599ba213e8c196eb37ce4a3bd12fdfb10932e524233cb"
+    },
+    {
+      "image_id": 375493,
+      "filename": "000000375493.jpg",
+      "width": 640,
+      "height": 480,
+      "license_id": 5,
+      "cup_boxes_xywh": [],
+      "category": "lookalike",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000375493.jpg",
+      "split": "calibration",
+      "image_sha256": "00d649a45082e0a1fada27c1c603f0ca4a70a63f34c5f1bc349ef9777bff6a70"
+    },
+    {
+      "image_id": 447169,
+      "filename": "000000447169.jpg",
+      "width": 640,
+      "height": 480,
+      "license_id": 1,
+      "cup_boxes_xywh": [],
+      "category": "lookalike",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000447169.jpg",
+      "split": "calibration",
+      "image_sha256": "5d5c521df181581e25d65c7066ec28f34efadb4dbbd1d3f805fbdfd8c782b139"
+    },
+    {
+      "image_id": 363188,
+      "filename": "000000363188.jpg",
+      "width": 640,
+      "height": 425,
+      "license_id": 1,
+      "cup_boxes_xywh": [],
+      "category": "lookalike",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000363188.jpg",
+      "split": "calibration",
+      "image_sha256": "59190452476d225d4848c3f874074340a2743456dfb95bc6e749e6b135ce862e"
+    },
+    {
+      "image_id": 47112,
+      "filename": "000000047112.jpg",
+      "width": 640,
+      "height": 480,
+      "license_id": 6,
+      "cup_boxes_xywh": [],
+      "category": "lookalike",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000047112.jpg",
+      "split": "calibration",
+      "image_sha256": "33e728e922af408a6d088927b3d85720208274feef41c1efdc2a4a6ec4e10cbb"
+    },
+    {
+      "image_id": 81738,
+      "filename": "000000081738.jpg",
+      "width": 640,
+      "height": 480,
+      "license_id": 2,
+      "cup_boxes_xywh": [],
+      "category": "lookalike",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000081738.jpg",
+      "split": "calibration",
+      "image_sha256": "274ba4cc7159539e41b10035acb6a1df199c454d3ba42af62bf0a0d7516895fe"
+    },
+    {
+      "image_id": 532058,
+      "filename": "000000532058.jpg",
+      "width": 640,
+      "height": 480,
+      "license_id": 3,
+      "cup_boxes_xywh": [],
+      "category": "lookalike",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000532058.jpg",
+      "split": "calibration",
+      "image_sha256": "3b6990cfb16374c2e2a7bf4387c2a99bdd93d85c26abaaed29ddd92dfc6487d9"
+    },
+    {
+      "image_id": 509824,
+      "filename": "000000509824.jpg",
+      "width": 640,
+      "height": 640,
+      "license_id": 4,
+      "cup_boxes_xywh": [],
+      "category": "lookalike",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000509824.jpg",
+      "split": "calibration",
+      "image_sha256": "314d60af974f7abb4935d80a6386f47a03dffcf755853ce38f293ce2449bf985"
+    },
+    {
+      "image_id": 355257,
+      "filename": "000000355257.jpg",
+      "width": 640,
+      "height": 427,
+      "license_id": 3,
+      "cup_boxes_xywh": [],
+      "category": "lookalike",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000355257.jpg",
+      "split": "evaluation",
+      "image_sha256": "58332692b23cfa5ae5a42abe2b5b3086a46f8e037b501a4fdb5d17e5413206a8"
+    },
+    {
+      "image_id": 459887,
+      "filename": "000000459887.jpg",
+      "width": 480,
+      "height": 640,
+      "license_id": 3,
+      "cup_boxes_xywh": [],
+      "category": "lookalike",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000459887.jpg",
+      "split": "evaluation",
+      "image_sha256": "91d4f983a969c27401423dcf207ce6982ddee5dd93a11a81f15b535c6508914f"
+    },
+    {
+      "image_id": 298396,
+      "filename": "000000298396.jpg",
+      "width": 640,
+      "height": 480,
+      "license_id": 5,
+      "cup_boxes_xywh": [],
+      "category": "lookalike",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000298396.jpg",
+      "split": "evaluation",
+      "image_sha256": "71bc39fad606fb0e3dc6072cedbd7c2dc1f79ae6e5964626d27dbee0a62df511"
+    },
+    {
+      "image_id": 132116,
+      "filename": "000000132116.jpg",
+      "width": 612,
+      "height": 612,
+      "license_id": 4,
+      "cup_boxes_xywh": [],
+      "category": "lookalike",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000132116.jpg",
+      "split": "evaluation",
+      "image_sha256": "5f68d0c7c06169c086a71966090c325af62cd9f13b8e60967b5559f0fc24268c"
+    },
+    {
+      "image_id": 530061,
+      "filename": "000000530061.jpg",
+      "width": 640,
+      "height": 455,
+      "license_id": 5,
+      "cup_boxes_xywh": [],
+      "category": "lookalike",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000530061.jpg",
+      "split": "evaluation",
+      "image_sha256": "9ca2ea06290c673adcae843148abc1eee40b525348fa0a6c9662fa425e1bb602"
+    },
+    {
+      "image_id": 501368,
+      "filename": "000000501368.jpg",
+      "width": 375,
+      "height": 500,
+      "license_id": 3,
+      "cup_boxes_xywh": [],
+      "category": "lookalike",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000501368.jpg",
+      "split": "evaluation",
+      "image_sha256": "dc5264fca03aa6ebde88be0fb335d7066494f09232c6d09afcb07e65b59fa824"
+    },
+    {
+      "image_id": 578871,
+      "filename": "000000578871.jpg",
+      "width": 480,
+      "height": 640,
+      "license_id": 3,
+      "cup_boxes_xywh": [],
+      "category": "lookalike",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000578871.jpg",
+      "split": "evaluation",
+      "image_sha256": "a565cac22fe2472459d238c036ca9a76c5c2a26fd6bd63d8a8ca2f56920b0577"
+    },
+    {
+      "image_id": 416885,
+      "filename": "000000416885.jpg",
+      "width": 500,
+      "height": 375,
+      "license_id": 4,
+      "cup_boxes_xywh": [],
+      "category": "lookalike",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000416885.jpg",
+      "split": "evaluation",
+      "image_sha256": "f9d0c193c7049951383bef4d39cf979223080e871e257d44e261c24899855ec1"
+    },
+    {
+      "image_id": 30213,
+      "filename": "000000030213.jpg",
+      "width": 640,
+      "height": 449,
+      "license_id": 4,
+      "cup_boxes_xywh": [],
+      "category": "lookalike",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000030213.jpg",
+      "split": "evaluation",
+      "image_sha256": "27fdc374629bb5fc3c059eb7f5516b940596f0b50087adf364b6b09922089eaf"
+    },
+    {
+      "image_id": 136355,
+      "filename": "000000136355.jpg",
+      "width": 640,
+      "height": 427,
+      "license_id": 2,
+      "cup_boxes_xywh": [],
+      "category": "lookalike",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000136355.jpg",
+      "split": "evaluation",
+      "image_sha256": "ffeafa119aa16cc556697fbc5f7a5e3c484672550fc4d397ec25e597158a2218"
+    },
+    {
+      "image_id": 18150,
+      "filename": "000000018150.jpg",
+      "width": 640,
+      "height": 480,
+      "license_id": 3,
+      "cup_boxes_xywh": [],
+      "category": "lookalike",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000018150.jpg",
+      "split": "evaluation",
+      "image_sha256": "c49c2bb7e3ea8951c997f9984d13cb9f2bf8c1a0b4f7c398c0317f36435059f0"
+    },
+    {
+      "image_id": 492362,
+      "filename": "000000492362.jpg",
+      "width": 427,
+      "height": 640,
+      "license_id": 5,
+      "cup_boxes_xywh": [],
+      "category": "lookalike",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000492362.jpg",
+      "split": "evaluation",
+      "image_sha256": "f42e9fe48bafa7571d3d862c19a2601e405eba5beb056a694e0e698eb42845a6"
+    },
+    {
+      "image_id": 204186,
+      "filename": "000000204186.jpg",
+      "width": 640,
+      "height": 513,
+      "license_id": 2,
+      "cup_boxes_xywh": [],
+      "category": "other",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000204186.jpg",
+      "split": "calibration",
+      "image_sha256": "0d322910c5db832c7a3c451ed8f793bb5db71f1b96b34acd5f4134474989d85b"
+    },
+    {
+      "image_id": 436738,
+      "filename": "000000436738.jpg",
+      "width": 500,
+      "height": 486,
+      "license_id": 3,
+      "cup_boxes_xywh": [],
+      "category": "other",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000436738.jpg",
+      "split": "calibration",
+      "image_sha256": "91da0eb090acbd725757ca27f956fd72ef680ec2ebaf5377b2a647ddb5428168"
+    },
+    {
+      "image_id": 185292,
+      "filename": "000000185292.jpg",
+      "width": 421,
+      "height": 640,
+      "license_id": 1,
+      "cup_boxes_xywh": [],
+      "category": "other",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000185292.jpg",
+      "split": "calibration",
+      "image_sha256": "4e79bb9e163ebfda9bb8dcf2d8e42979d9c8ca381afbbb58b31bed88eb285880"
+    },
+    {
+      "image_id": 515577,
+      "filename": "000000515577.jpg",
+      "width": 500,
+      "height": 334,
+      "license_id": 3,
+      "cup_boxes_xywh": [],
+      "category": "other",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000515577.jpg",
+      "split": "calibration",
+      "image_sha256": "6f610a7b45e0cd7e3bb29fceec98a4b10a23658d2ef2f03105e499561c37c0b0"
+    },
+    {
+      "image_id": 560880,
+      "filename": "000000560880.jpg",
+      "width": 640,
+      "height": 508,
+      "license_id": 7,
+      "cup_boxes_xywh": [],
+      "category": "other",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000560880.jpg",
+      "split": "calibration",
+      "image_sha256": "da716b857d3c953c702dd0776e3d118038ea84739890eb854623c31a56f53b0a"
+    },
+    {
+      "image_id": 328601,
+      "filename": "000000328601.jpg",
+      "width": 396,
+      "height": 640,
+      "license_id": 3,
+      "cup_boxes_xywh": [],
+      "category": "other",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000328601.jpg",
+      "split": "calibration",
+      "image_sha256": "d4445eacb8ee37259038d1f03dd2a58e539dd393990bfa1bc1329ecc121d2905"
+    },
+    {
+      "image_id": 571718,
+      "filename": "000000571718.jpg",
+      "width": 640,
+      "height": 427,
+      "license_id": 1,
+      "cup_boxes_xywh": [],
+      "category": "other",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000571718.jpg",
+      "split": "calibration",
+      "image_sha256": "dce1a732ac3d4a47f05c5013d25124d576d1f8b2127e75b143023f296f79c83f"
+    },
+    {
+      "image_id": 389812,
+      "filename": "000000389812.jpg",
+      "width": 640,
+      "height": 480,
+      "license_id": 4,
+      "cup_boxes_xywh": [],
+      "category": "other",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000389812.jpg",
+      "split": "calibration",
+      "image_sha256": "5faf03376e4da84ebcf9b029ccf5199d42f2956e118f27dcce743c358399b147"
+    },
+    {
+      "image_id": 530854,
+      "filename": "000000530854.jpg",
+      "width": 640,
+      "height": 425,
+      "license_id": 1,
+      "cup_boxes_xywh": [],
+      "category": "other",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000530854.jpg",
+      "split": "calibration",
+      "image_sha256": "5ade9a5f0fa7adb5d049ffe01c62bf6b660521cafc47f432445a2c32a421782c"
+    },
+    {
+      "image_id": 420069,
+      "filename": "000000420069.jpg",
+      "width": 640,
+      "height": 457,
+      "license_id": 3,
+      "cup_boxes_xywh": [],
+      "category": "other",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000420069.jpg",
+      "split": "calibration",
+      "image_sha256": "c36c27173406ed334f53013ed8fdd13991b075bcccee0350018b92e26854cb29"
+    },
+    {
+      "image_id": 190307,
+      "filename": "000000190307.jpg",
+      "width": 540,
+      "height": 640,
+      "license_id": 1,
+      "cup_boxes_xywh": [],
+      "category": "other",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000190307.jpg",
+      "split": "calibration",
+      "image_sha256": "462b4190845ca027dc5d201f98ac07b4a90dd85a68108aea85167acdf475554e"
+    },
+    {
+      "image_id": 59920,
+      "filename": "000000059920.jpg",
+      "width": 427,
+      "height": 640,
+      "license_id": 4,
+      "cup_boxes_xywh": [],
+      "category": "other",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000059920.jpg",
+      "split": "calibration",
+      "image_sha256": "07df02359db6657d4ecab4ab888e70a19042dff8897fa7faa9dfc9899565e501"
+    },
+    {
+      "image_id": 407002,
+      "filename": "000000407002.jpg",
+      "width": 480,
+      "height": 640,
+      "license_id": 4,
+      "cup_boxes_xywh": [],
+      "category": "other",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000407002.jpg",
+      "split": "evaluation",
+      "image_sha256": "bb7a986f21b54cb4d9f35cdb753e29eb5a029f60ce21260b6103a5a2e3d63a3f"
+    },
+    {
+      "image_id": 325347,
+      "filename": "000000325347.jpg",
+      "width": 640,
+      "height": 359,
+      "license_id": 3,
+      "cup_boxes_xywh": [],
+      "category": "other",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000325347.jpg",
+      "split": "evaluation",
+      "image_sha256": "18cba1effea3fe0317d2c1f67728a9d4ef8d46b3a41767b8c3bd54d1e42d4229"
+    },
+    {
+      "image_id": 297578,
+      "filename": "000000297578.jpg",
+      "width": 500,
+      "height": 281,
+      "license_id": 3,
+      "cup_boxes_xywh": [],
+      "category": "other",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000297578.jpg",
+      "split": "evaluation",
+      "image_sha256": "75910e3bad10ece753c3872a043a2a91d6b0d8c3f0fb7cbf9ec5623ae14c3e6e"
+    },
+    {
+      "image_id": 151480,
+      "filename": "000000151480.jpg",
+      "width": 640,
+      "height": 480,
+      "license_id": 4,
+      "cup_boxes_xywh": [],
+      "category": "other",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000151480.jpg",
+      "split": "evaluation",
+      "image_sha256": "139f4857667bb09c0f197bf65644e9640ad9e9111fa56e37c057e455f9ef8d6b"
+    },
+    {
+      "image_id": 481480,
+      "filename": "000000481480.jpg",
+      "width": 640,
+      "height": 444,
+      "license_id": 3,
+      "cup_boxes_xywh": [],
+      "category": "other",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000481480.jpg",
+      "split": "evaluation",
+      "image_sha256": "7912d677f0eeedde6aaab1a0fd8c01b008558d1c27eba20bbd81b2bed85911e0"
+    },
+    {
+      "image_id": 350019,
+      "filename": "000000350019.jpg",
+      "width": 426,
+      "height": 640,
+      "license_id": 3,
+      "cup_boxes_xywh": [],
+      "category": "other",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000350019.jpg",
+      "split": "evaluation",
+      "image_sha256": "98ebe617a7c88f9afce0982f487bd4fafbed00f08c24c5c2b404256e2c9e4193"
+    },
+    {
+      "image_id": 180296,
+      "filename": "000000180296.jpg",
+      "width": 640,
+      "height": 360,
+      "license_id": 5,
+      "cup_boxes_xywh": [],
+      "category": "other",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000180296.jpg",
+      "split": "evaluation",
+      "image_sha256": "710e27f9d7fa23dacb875244bab3f619dbb4a67d6c21744adae1cd47b23c4f96"
+    },
+    {
+      "image_id": 74092,
+      "filename": "000000074092.jpg",
+      "width": 332,
+      "height": 500,
+      "license_id": 3,
+      "cup_boxes_xywh": [],
+      "category": "other",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000074092.jpg",
+      "split": "evaluation",
+      "image_sha256": "d65187a244fc3b01fed6b729f95bd140fffd663868b7625802530d122cf4d3d6"
+    },
+    {
+      "image_id": 99054,
+      "filename": "000000099054.jpg",
+      "width": 427,
+      "height": 640,
+      "license_id": 5,
+      "cup_boxes_xywh": [],
+      "category": "other",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000099054.jpg",
+      "split": "evaluation",
+      "image_sha256": "1149e1ee570c476c2422eb40c3cec73156b7f7f48ef74155ade66c4b517e9c2d"
+    },
+    {
+      "image_id": 222991,
+      "filename": "000000222991.jpg",
+      "width": 480,
+      "height": 640,
+      "license_id": 1,
+      "cup_boxes_xywh": [],
+      "category": "other",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000222991.jpg",
+      "split": "evaluation",
+      "image_sha256": "669ebea2c04de6ca3ad02ed569f13bc75351e9298b69d5ff054f3c48df4b3c3a"
+    },
+    {
+      "image_id": 357941,
+      "filename": "000000357941.jpg",
+      "width": 500,
+      "height": 375,
+      "license_id": 1,
+      "cup_boxes_xywh": [],
+      "category": "other",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000357941.jpg",
+      "split": "evaluation",
+      "image_sha256": "21c85a68a74aa387b84e830c1e73bb37a2af76fb67f4eed9c30ef14d48dbf627"
+    },
+    {
+      "image_id": 206838,
+      "filename": "000000206838.jpg",
+      "width": 640,
+      "height": 480,
+      "license_id": 3,
+      "cup_boxes_xywh": [],
+      "category": "other",
+      "label": false,
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000206838.jpg",
+      "split": "evaluation",
+      "image_sha256": "df34ba96c9d0adddb008c2b795db9f4bd7577f6ed254d4c609b9549857806c0c"
+    }
+  ]
+}

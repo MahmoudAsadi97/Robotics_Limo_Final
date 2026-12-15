@@ -1,0 +1,27 @@
+{
+  "duration_s": 5.0,
+  "counts": {
+    "0x221": 251,
+    "0x311": 251,
+    "0x321": 501,
+    "0x322": 501,
+    "0x323": 501,
+    "0x241": 200,
+    "0x251": 100,
+    "0x252": 100,
+    "0x253": 100,
+    "0x254": 100,
+    "0x211": 10
+  },
+  "motion_modes": [
+    0
+  ],
+  "error_codes": [
+    0
+  ],
+  "stationary_velocity": true,
+  "wheel_counters_constant": true,
+  "max_motion_gap_s": 0.0209,
+  "feedback_complete": true,
+  "motion_authorized": false
+}

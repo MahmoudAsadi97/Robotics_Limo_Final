@@ -1,0 +1,11 @@
+test_virtual_queue (test_camera_warm.WarmSelection) ... ok
+test_causal_arrival_and_latest_result (test_evaluate.ShadowTests) ... ok
+test_clock_unknown_or_jumped (test_evaluate.ShadowTests) ... ok
+test_malformed_scan_clock_bad_hash_and_actor_identity (test_evaluate.ShadowTests) ... ok
+test_paired_frame_and_recent_output_can_still_use_stale_inputs (test_evaluate.ShadowTests) ... ok
+test_source_and_receipt_alignment_are_distinct (test_evaluate.ShadowTests) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.129s
+
+OK

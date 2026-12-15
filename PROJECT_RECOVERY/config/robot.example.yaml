@@ -1,0 +1,15 @@
+# A local deployment record. Fill from a new audit and operator verification.
+robot_label: null
+hostname: null
+board_model: null
+camera_device: null
+lidar_device: null
+ros_domain_id: null
+discovery_server: null
+base_frame: null
+camera_optical_frame: null
+scan_frame: null
+guard_node: null
+base_command_subscriber: null
+watchdog_owner: null
+hardware_stop_verified_in_session: false

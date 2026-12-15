@@ -1,0 +1,36 @@
+{
+  "thresholds": {
+    "full": 0.2,
+    "full_and_tiles": 0.5
+  },
+  "metrics": {
+    "full": {
+      "threshold": 0.2,
+      "n": 96,
+      "tp": 0,
+      "fp": 8,
+      "fn": 0,
+      "tn": 88,
+      "precision": 0.0,
+      "recall": null,
+      "localized_admitted_positives": null
+    },
+    "full_and_tiles": {
+      "threshold": 0.5,
+      "n": 96,
+      "tp": 0,
+      "fp": 5,
+      "fn": 0,
+      "tn": 91,
+      "precision": 0.0,
+      "recall": null,
+      "localized_admitted_positives": null
+    }
+  },
+  "provider": [
+    "CPUExecutionProvider"
+  ],
+  "onnxruntime": "1.16.3",
+  "opencv": "4.2.0",
+  "model_sha256": "43449de95b7c7ccf81203966c61f482c57e9c3e40982603af84bd728e08be5bc"
+}

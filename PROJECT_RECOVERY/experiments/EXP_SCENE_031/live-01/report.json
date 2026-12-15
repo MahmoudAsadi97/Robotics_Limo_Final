@@ -1,0 +1,174 @@
+{
+  "passed": true,
+  "command_publications": 0,
+  "mode": "capture-approved",
+  "queries": [
+    "a chair",
+    "a bottle",
+    "a backpack",
+    "a computer monitor",
+    "a table",
+    "a cup",
+    "a cardboard box",
+    "a laptop"
+  ],
+  "host": "limo003520",
+  "base": "70f6ad52751cb48a1f231a441df184aecdbfa43a",
+  "sources": {
+    "inspect_scene.py": "a1138a96b116e413e66d058b522970e6ed83a3c5d871c3aed4647656a4e71e40",
+    "scene_probe.py": "b631a94518e4b62ca587227a98f452d9045d39c91dd6c4a520ee2c18c5d580c7",
+    "box_gpu.sh": "ec54d2b4f3f4c6ee713e6a74d1bc9f626f4be320f7e18d24e678dfd2bd30036b",
+    "camera.sh": "6880e8f841e44d87da26ce5fd09308c009694362bbeccb5fdb67eacd29c0cb96"
+  },
+  "authorization": "Standing stationary observation, TEST_APPROVALS.md",
+  "before": {
+    "passed": true,
+    "checks": {
+      "camera": true,
+      "free": true,
+      "controllers_idle": true,
+      "services_idle": true,
+      "host": true,
+      "branch": true,
+      "origin": true
+    },
+    "usb_port": "1-3.2",
+    "device": "Dabai DC1: Dabai DC1",
+    "utc": "2026-12-14T10:05:18.120557+00:00"
+  },
+  "after": {
+    "passed": true,
+    "checks": {
+      "camera": true,
+      "free": true,
+      "controllers_idle": true,
+      "services_idle": true,
+      "host": true,
+      "branch": true,
+      "origin": true
+    },
+    "usb_port": "1-3.2",
+    "device": "Dabai DC1: Dabai DC1",
+    "utc": "2026-12-14T10:05:19.925391+00:00"
+  },
+  "gpu_process_s": 21.103274458999977,
+  "result": {
+    "queries": [
+      "a chair",
+      "a bottle",
+      "a backpack",
+      "a computer monitor",
+      "a table",
+      "a cup",
+      "a cardboard box",
+      "a laptop"
+    ],
+    "threshold": 0.1,
+    "proposals": [
+      {
+        "query": "a chair",
+        "score": 0.41309109330177307,
+        "xyxy": [
+          244.375,
+          44.23828125,
+          407.5,
+          272.109375
+        ]
+      },
+      {
+        "query": "a chair",
+        "score": 0.27535438537597656,
+        "xyxy": [
+          464.375,
+          98.26171875,
+          592.5,
+          261.09375
+        ]
+      },
+      {
+        "query": "a chair",
+        "score": 0.17691652476787567,
+        "xyxy": [
+          467.1875,
+          99.19921875,
+          576.5625,
+          259.21875
+        ]
+      },
+      {
+        "query": "a backpack",
+        "score": 0.16415847837924957,
+        "xyxy": [
+          293.125,
+          47.021484375,
+          358.75,
+          147.1875
+        ]
+      },
+      {
+        "query": "a backpack",
+        "score": 0.14243970811367035,
+        "xyxy": [
+          437.1875,
+          182.2265625,
+          485.3125,
+          241.171875
+        ]
+      },
+      {
+        "query": "a backpack",
+        "score": 0.13731713593006134,
+        "xyxy": [
+          333.75,
+          162.890625,
+          395.625,
+          232.265625
+        ]
+      },
+      {
+        "query": "a backpack",
+        "score": 0.12945833802223206,
+        "xyxy": [
+          365.0,
+          160.4296875,
+          449.375,
+          239.1796875
+        ]
+      },
+      {
+        "query": "a backpack",
+        "score": 0.12488491833209991,
+        "xyxy": [
+          345.3125,
+          87.01171875,
+          397.1875,
+          155.625
+        ]
+      },
+      {
+        "query": "a chair",
+        "score": 0.12001114338636398,
+        "xyxy": [
+          431.25,
+          161.25,
+          494.375,
+          239.296875
+        ]
+      },
+      {
+        "query": "a table",
+        "score": 0.11415258795022964,
+        "xyxy": [
+          455.625,
+          158.671875,
+          605.0,
+          242.34375
+        ]
+      }
+    ],
+    "revision": "cbc355fb364588351c5d51c7f74465e8e7ec6f72",
+    "engine": "b88716868d4f844a212f624918411236cbceb55ad6af5ff882ff468c0bce9bc6",
+    "rgb_sha256": "774ab511566476e0754de7100b9a191636081a11b4e175d498593464aa1db869",
+    "first_query_s": 0.6847997489999216
+  }
+}

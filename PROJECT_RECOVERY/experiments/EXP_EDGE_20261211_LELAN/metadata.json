@@ -1,0 +1,27 @@
+{
+  "id": "EXP_EDGE_20261211_LELAN",
+  "phase": [
+    7,
+    9
+  ],
+  "date": "2026-12-11",
+  "host": "limo003367",
+  "model": "NVIDIA Orin Nano Developer Kit",
+  "branch": "Mahmoud_Dev",
+  "base_commit": "48ab43bbb8f70ca0be0a05a1e7a314a69bafd3e7",
+  "actor": "AI-assisted Person B offline engineering",
+  "approval": "offline, no physical experiment",
+  "checkpoint_origin": "Stanford MobiPi external simulation fine-tune",
+  "local_gpu_image": "sha256:b1b713d9c0dcdb03d25a6fbe79c302f31257fe4301edccc5e8251a7cfe55b305",
+  "power_mode": "15W",
+  "cpu_threads": 2,
+  "tegrastats_interval_ms": 500,
+  "repetitions": 2,
+  "source_sha256": {
+    "lelan_baseline.py": "5211c486976677e6875deef3bf7ef846974f8acffc248a4c2c3138a05afd58de",
+    "lelan_edge.py": "f4159946acd72a437c60dcf2dbb822833ad8c1e710a7bf167e5149157dd3282e",
+    "compare_lelan_blocks.py": "36b5ea8df53b49439e4f3472b1c73ff1fd9a7588092a019d63bb326d3e6bd6c9",
+    "run_lelan_edge.sh": "11dadb5632a6f82bfa3d1af046c4a2807a93276f48d2b8b4f8bb064f17c1df21",
+    "bench.py": "cbf85c20a62e432d1d9693edbc0f5719bff9d51f6733a7c61fd02040dc3f0a09"
+  }
+}

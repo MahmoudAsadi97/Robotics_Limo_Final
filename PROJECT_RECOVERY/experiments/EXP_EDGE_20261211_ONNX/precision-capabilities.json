@@ -1,0 +1,5 @@
+{
+  "tensorrt_version": "8.5.2.2",
+  "platform_has_fast_fp16": true,
+  "platform_has_fast_int8": true
+}

@@ -1,0 +1,10 @@
+Detector Model ready after session deadline
+{"status": "blocked", "issues": ["missing map"], "target": "black box", "checked_at": 1797338401.9092007}
+{"status": "unarmed", "issues": [], "target": "black box", "checked_at": 1797338401.9125621}
+{"status": "unavailable", "issues": ["Readiness check failed. inconsistent readiness response"], "target": "black box", "checked_at": 1797338401.915192}
+Model ready. Starting 10-second stationary test.
+Stationary phase complete. Checking the separate navigation graph.
+----------------------------------------------------------------------
+Ran 47 tests in 0.397s
+
+OK

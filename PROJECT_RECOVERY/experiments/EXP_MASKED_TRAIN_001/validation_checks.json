@@ -1,0 +1,26 @@
+{
+  "source_pair_counts_by_split": {
+    "train": 348,
+    "validation": 348,
+    "test": 348
+  },
+  "heldout_check": [
+    {
+      "trajectory": "tail2",
+      "first_stop_indices": [
+        22,
+        23,
+        24,
+        25
+      ],
+      "derived_first_mae": [
+        0.062316867571610673,
+        0.018563883121197045
+      ],
+      "observed_pairs": 348
+    }
+  ],
+  "macro_matches_mean_of_trajectories": true,
+  "checkpoint_and_split_identity_match": true,
+  "checkpoint_bytes": 705175801
+}

@@ -1,0 +1,38 @@
+test_signed_sectors_wrap_unknown_beams_and_latest_veto (test_course_clearance.ClearanceTests) ... ok
+test_elapsed_limit_and_clock_step (test_course_export.CameraSamplerTest) ... ok
+test_late_depth_matches_older_color_within_window (test_course_export.CameraSamplerTest) ... ok
+test_outliers_do_not_block_following_valid_samples (test_course_export.CameraSamplerTest) ... ok
+test_only_real_samples_create_dashboard_publisher (test_course_telemetry.DashboardTelemetryTest) ... ok
+test_round_trip (test_course_telemetry.DashboardTelemetryTest) ... ok
+test_camera_projection (test_final_course.FinalCourseTests) ... ok
+test_close_ranges_and_one_frame_outlier (test_final_course.FinalCourseTests) ... ok
+test_lost_or_missing_box_has_no_drive_goal (test_final_course.FinalCourseTests) ... ok
+test_multiple_candidates_in_same_box_gate (test_final_course.FinalCourseTests) ... ok
+test_rejection_does_not_send_return (test_final_course.FinalCourseTests) ... ok
+test_return_requires_measured_home (test_final_course.FinalCourseTests) ... ok
+test_change_clears_old_detection (test_hallway.Display) ... ok
+test_frame_pairing (test_hallway.Display) ... ok
+test_overlap_conflict_and_range (test_hallway.Display) ... ok
+test_scanner_coordinates (test_hallway.Display) ... ok
+test_sensor_socket (test_hallway.Display) ... ok
+test_bearing_changes_map_goal (test_integration.HandoffTest) ... ok
+test_color_unverified (test_integration.HandoffTest) ... ok
+test_hash_and_prompt_binding (test_integration.HandoffTest) ... ok
+test_map_row_direction_and_unknown_value (test_integration.HandoffTest) ... ok
+test_multiple_candidates_are_ambiguous (test_integration.HandoffTest) ... ok
+test_unevidenced_attribute_and_absent_target (test_integration.HandoffTest) ... ok
+test_unsupported_text (test_integration.HandoffTest) ... ok
+test_empty_scene (test_nearest_box.CameraRangeTest) ... ok
+test_overlapping_range_intervals_prevent_selection (test_nearest_box.CameraRangeTest) ... ok
+test_smaller_and_lower_scoring_box_can_be_closer (test_nearest_box.CameraRangeTest) ... ok
+test_unmeasured_candidate_prevents_selection (test_nearest_box.CameraRangeTest) ... ok
+test_clipping_and_threshold (test_scene_probe.SceneTest) ... ok
+test_failed_precheck_never_captures (test_scene_probe.SceneTest) ... ok
+test_prompts (test_scene_probe.SceneTest) ... ok
+test_reject_invalid (test_scene_probe.SceneTest) ... ok
+test_rotated_grid_and_mismatched_frames (test_view_grid.DisplayPathTest) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 0.211s
+
+OK

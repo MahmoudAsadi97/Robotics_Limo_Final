@@ -1,0 +1,1018 @@
+{
+  "experiment_id": "EXP_STOP_REPLAY_010",
+  "offline": true,
+  "source_sha256": {
+    "PROJECT_RECOVERY/experiments/EXP_SCAN_009/live-20261211T113520Z-2yzahwos/result.json": "1e032d7111aaf6c008e165fb9ec603bac54cb065ab4bbfa9a94bdfb44a86fe82",
+    "PROJECT_RECOVERY/experiments/EXP_VLA_006/live-20261211T110906Z-6f2pftgu/result.json": "15ce0194ff943709b7e0df52c68ae7b151df2630410468cf3be9c0173110e12a",
+    "PROJECT_RECOVERY/config/safety.example.json": "bc1fac73acd5e87f364485879d4663d28b8438262a5770c5d79a93707158c92b",
+    "testing/replay/replay_gate.py": "3889690800ec984bdbd2b1c20c0ead07fe2a31a1667439fe1db0349a2cb33341",
+    "PROJECT_RECOVERY/experiments/EXP_STOP_REPLAY_010/replay.py": "049f20732795f2ffdb18c83240f67ae06f8ee0fdb4580d3a066c68b251872879"
+  },
+  "limits": {
+    "expected_scan_frame": "laser_link",
+    "speed_cap_m_s": 0.1,
+    "turn_cap_rad_s": 0.3,
+    "stop_range_m": 0.4,
+    "slow_range_m": 0.6,
+    "slow_ratio": 0.4,
+    "front_half_angle_deg": 30.0,
+    "max_unobserved_gap_deg": 5.0,
+    "max_age_s": 0.25,
+    "max_rgb_scan_skew_s": 0.05
+  },
+  "inputs": {
+    "scan_count": 52,
+    "camera_receipt_unix_ns": 1796987446075133230,
+    "camera_acquisition_ns": null,
+    "policy_source_stamp_ns": null,
+    "source_rgb_sha256": "30360a8bc098cad27ca216ad1f6fef9ae2d471674133c8ab45f6b01beaf210bb",
+    "prompt": "chair",
+    "model": "Stanford Mobi\u03c0 LeLaN, compact FP32 CLIP text / FP16-enabled TensorRT head",
+    "checkpoint_sha256": "654fa4f4c26f01f1c99451c1d1ed3ef9f2a470f065cf1c3681b73673963f8a48",
+    "horizon_length": 24,
+    "original_first_action": [
+      0.25568482279777527,
+      -0.10817724466323853
+    ],
+    "units": [
+      "m/s",
+      "rad/s"
+    ],
+    "scan_stamp_minus_camera_receipt_s": [
+      1480.45030977,
+      1485.34433377
+    ]
+  },
+  "trial_definitions": {
+    "recorded_inputs_only": "Original scan/header and ROS receipt. Supervisory inputs, source stamps and target proof unavailable.",
+    "source_stamps_missing": "Assume exclusive source and inactive emergency stop to expose the absent camera and policy source timestamps.",
+    "camera_receipt_as_time_proxy": "Same supervisory fixtures. Camera receipt is a proxy for exposure and for the source frame linked to the policy by RGB hash.",
+    "aligned_observations_original_turn": "Keep the original scan, receipt, prompt and all 24 actions. Assign both missing source stamps to the scan stamp and supply one hypothetical chair, exclusive source and inactive emergency stop.",
+    "aligned_observations_straight": "Same aligned fixtures and original scan, with every policy yaw replaced by zero. Keep each predicted forward component.",
+    "controls": "Generated 361-bin full-circle scans, clock, authority flags and unique chair. The straight requests are generated. Only the full-sweep turning control uses the recorded horizon. The first three controls share one gate."
+  },
+  "evaluation": "Each 52-scan comparison evaluates the first action of the horizon in a fresh gate per row. All outputs are in-memory numbers.",
+  "summary": {
+    "recorded_inputs_only": {
+      "decisions": {
+        "stop": 52
+      },
+      "reasons": {
+        "emergency_stop_or_unknown": 52
+      }
+    },
+    "source_stamps_missing": {
+      "decisions": {
+        "stop": 52
+      },
+      "reasons": {
+        "camera_missing_stale_or_future": 52
+      }
+    },
+    "camera_receipt_as_time_proxy": {
+      "decisions": {
+        "stop": 52
+      },
+      "reasons": {
+        "camera_missing_stale_or_future": 52
+      }
+    },
+    "aligned_observations_original_turn": {
+      "decisions": {
+        "stop": 52
+      },
+      "reasons": {
+        "turn_sweep_unobserved": 52
+      }
+    },
+    "aligned_observations_straight": {
+      "decisions": {
+        "stop": 52
+      },
+      "reasons": {
+        "front_unobserved": 52
+      }
+    }
+  },
+  "rows": [
+    {
+      "index": 0,
+      "scan_stamp_ns": 1796988926525443000,
+      "scan_ros_receipt_ns": 1796988926538624405,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.0460000038146973,
+        "turn": 0.4959999918937683
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 1,
+      "scan_stamp_ns": 1796988926525472000,
+      "scan_ros_receipt_ns": 1796988926588031606,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.0520000457763672,
+        "turn": 0.7039999961853027
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 2,
+      "scan_stamp_ns": 1796988926541779000,
+      "scan_ros_receipt_ns": 1796988926643878452,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.0509999990463257,
+        "turn": 0.4970000088214874
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 3,
+      "scan_stamp_ns": 1796988926643141000,
+      "scan_ros_receipt_ns": 1796988926744795422,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.0499999523162842,
+        "turn": 0.4970000088214874
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 4,
+      "scan_stamp_ns": 1796988926743961000,
+      "scan_ros_receipt_ns": 1796988926845045938,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.0700000524520874,
+        "turn": 0.49799999594688416
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 5,
+      "scan_stamp_ns": 1796988926844259000,
+      "scan_ros_receipt_ns": 1796988926944950425,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.055999994277954,
+        "turn": 0.4970000088214874
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 6,
+      "scan_stamp_ns": 1796988926943897000,
+      "scan_ros_receipt_ns": 1796988927044541526,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.055999994277954,
+        "turn": 0.4970000088214874
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 7,
+      "scan_stamp_ns": 1796988927043768000,
+      "scan_ros_receipt_ns": 1796988927144073969,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.0640000104904175,
+        "turn": 0.4970000088214874
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 8,
+      "scan_stamp_ns": 1796988927143382000,
+      "scan_ros_receipt_ns": 1796988927243787570,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.0479999780654907,
+        "turn": 0.4970000088214874
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 9,
+      "scan_stamp_ns": 1796988927243047000,
+      "scan_ros_receipt_ns": 1796988927344012644,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.0700000524520874,
+        "turn": 0.49900001287460327
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 10,
+      "scan_stamp_ns": 1796988927342847000,
+      "scan_ros_receipt_ns": 1796988927442774181,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.0529999732971191,
+        "turn": 0.49799999594688416
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 11,
+      "scan_stamp_ns": 1796988927442026000,
+      "scan_ros_receipt_ns": 1796988927542254494,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.0520000457763672,
+        "turn": 0.4970000088214874
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 12,
+      "scan_stamp_ns": 1796988927541440000,
+      "scan_ros_receipt_ns": 1796988927641837562,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.0529999732971191,
+        "turn": 0.4970000088214874
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 13,
+      "scan_stamp_ns": 1796988927640811000,
+      "scan_ros_receipt_ns": 1796988927741230064,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.0529999732971191,
+        "turn": 0.4970000088214874
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 14,
+      "scan_stamp_ns": 1796988927740184000,
+      "scan_ros_receipt_ns": 1796988927840819469,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.0509999990463257,
+        "turn": 0.49799999594688416
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 15,
+      "scan_stamp_ns": 1796988927839660000,
+      "scan_ros_receipt_ns": 1796988927939752275,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.0540000200271606,
+        "turn": 0.4959999918937683
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 16,
+      "scan_stamp_ns": 1796988927938958000,
+      "scan_ros_receipt_ns": 1796988928039316687,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.055999994277954,
+        "turn": 0.4959999918937683
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 17,
+      "scan_stamp_ns": 1796988928038347000,
+      "scan_ros_receipt_ns": 1796988928138832617,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.062000036239624,
+        "turn": 0.4970000088214874
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 18,
+      "scan_stamp_ns": 1796988928137810000,
+      "scan_ros_receipt_ns": 1796988928238275392,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.0579999685287476,
+        "turn": 0.4959999918937683
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 19,
+      "scan_stamp_ns": 1796988928237124000,
+      "scan_ros_receipt_ns": 1796988928337673047,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.0549999475479126,
+        "turn": 0.49900001287460327
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 20,
+      "scan_stamp_ns": 1796988928336705000,
+      "scan_ros_receipt_ns": 1796988928436691904,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.0470000505447388,
+        "turn": 0.4970000088214874
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 21,
+      "scan_stamp_ns": 1796988928435920000,
+      "scan_ros_receipt_ns": 1796988928536068629,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.059999942779541,
+        "turn": 0.4959999918937683
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 22,
+      "scan_stamp_ns": 1796988928535312000,
+      "scan_ros_receipt_ns": 1796988928635560398,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.0529999732971191,
+        "turn": 0.4970000088214874
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 23,
+      "scan_stamp_ns": 1796988928634696000,
+      "scan_ros_receipt_ns": 1796988928735125834,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.055999994277954,
+        "turn": 0.4970000088214874
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 24,
+      "scan_stamp_ns": 1796988928734077000,
+      "scan_ros_receipt_ns": 1796988928834279736,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.062000036239624,
+        "turn": 0.4970000088214874
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 25,
+      "scan_stamp_ns": 1796988928833498000,
+      "scan_ros_receipt_ns": 1796988928933830195,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.0579999685287476,
+        "turn": 0.4950000047683716
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 26,
+      "scan_stamp_ns": 1796988928933085000,
+      "scan_ros_receipt_ns": 1796988929033302572,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.062000036239624,
+        "turn": 0.49799999594688416
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 27,
+      "scan_stamp_ns": 1796988929032552000,
+      "scan_ros_receipt_ns": 1796988929132989772,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.0490000247955322,
+        "turn": 0.49799999594688416
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 28,
+      "scan_stamp_ns": 1796988929132162000,
+      "scan_ros_receipt_ns": 1796988929232540679,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.0720000267028809,
+        "turn": 0.4959999918937683
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 29,
+      "scan_stamp_ns": 1796988929231804000,
+      "scan_ros_receipt_ns": 1796988929331683541,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.0529999732971191,
+        "turn": 0.49799999594688416
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 30,
+      "scan_stamp_ns": 1796988929330942000,
+      "scan_ros_receipt_ns": 1796988929431274545,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.0570000410079956,
+        "turn": 0.4970000088214874
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 31,
+      "scan_stamp_ns": 1796988929430556000,
+      "scan_ros_receipt_ns": 1796988929530538083,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.0540000200271606,
+        "turn": 0.4959999918937683
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 32,
+      "scan_stamp_ns": 1796988929529725000,
+      "scan_ros_receipt_ns": 1796988929630078782,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.055999994277954,
+        "turn": 0.4970000088214874
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 33,
+      "scan_stamp_ns": 1796988929629118000,
+      "scan_ros_receipt_ns": 1796988929729232908,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.062999963760376,
+        "turn": 0.49900001287460327
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 34,
+      "scan_stamp_ns": 1796988929728504000,
+      "scan_ros_receipt_ns": 1796988929828724517,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.0579999685287476,
+        "turn": 0.4950000047683716
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 35,
+      "scan_stamp_ns": 1796988929827921000,
+      "scan_ros_receipt_ns": 1796988929928090522,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.0549999475479126,
+        "turn": 0.49799999594688416
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 36,
+      "scan_stamp_ns": 1796988929927302000,
+      "scan_ros_receipt_ns": 1796988930027774074,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.0479999780654907,
+        "turn": 0.4970000088214874
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 37,
+      "scan_stamp_ns": 1796988930026692000,
+      "scan_ros_receipt_ns": 1796988930127622431,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.0479999780654907,
+        "turn": 0.4950000047683716
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 38,
+      "scan_stamp_ns": 1796988930126439000,
+      "scan_ros_receipt_ns": 1796988930227096984,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.059999942779541,
+        "turn": 0.4959999918937683
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 39,
+      "scan_stamp_ns": 1796988930226020000,
+      "scan_ros_receipt_ns": 1796988930326920125,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.0460000038146973,
+        "turn": 0.4950000047683716
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 40,
+      "scan_stamp_ns": 1796988930325751000,
+      "scan_ros_receipt_ns": 1796988930426060714,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.0410000085830688,
+        "turn": 0.4970000088214874
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 41,
+      "scan_stamp_ns": 1796988930425318000,
+      "scan_ros_receipt_ns": 1796988930525465440,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.0540000200271606,
+        "turn": 0.49399998784065247
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 42,
+      "scan_stamp_ns": 1796988930524755000,
+      "scan_ros_receipt_ns": 1796988930624903416,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.0540000200271606,
+        "turn": 0.49399998784065247
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 43,
+      "scan_stamp_ns": 1796988930624109000,
+      "scan_ros_receipt_ns": 1796988930724369232,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.055999994277954,
+        "turn": 0.4959999918937683
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 44,
+      "scan_stamp_ns": 1796988930723528000,
+      "scan_ros_receipt_ns": 1796988930823547391,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.055999994277954,
+        "turn": 0.4959999918937683
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 45,
+      "scan_stamp_ns": 1796988930822855000,
+      "scan_ros_receipt_ns": 1796988930923492328,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.0440000295639038,
+        "turn": 0.49900001287460327
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 46,
+      "scan_stamp_ns": 1796988930922287000,
+      "scan_ros_receipt_ns": 1796988931022778778,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.0729999542236328,
+        "turn": 0.4950000047683716
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 47,
+      "scan_stamp_ns": 1796988931021623000,
+      "scan_ros_receipt_ns": 1796988931121937800,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.0549999475479126,
+        "turn": 0.49799999594688416
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 48,
+      "scan_stamp_ns": 1796988931121037000,
+      "scan_ros_receipt_ns": 1796988931221197785,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.0520000457763672,
+        "turn": 0.4959999918937683
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 49,
+      "scan_stamp_ns": 1796988931220439000,
+      "scan_ros_receipt_ns": 1796988931320536973,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.0529999732971191,
+        "turn": 0.4970000088214874
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 50,
+      "scan_stamp_ns": 1796988931319834000,
+      "scan_ros_receipt_ns": 1796988931420205613,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.0549999475479126,
+        "turn": 0.4959999918937683
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    },
+    {
+      "index": 51,
+      "scan_stamp_ns": 1796988931419467000,
+      "scan_ros_receipt_ns": 1796988931519586082,
+      "nearest_valid_in_requested_sector_m": {
+        "straight": 1.055999994277954,
+        "turn": 0.49900001287460327
+      },
+      "reasons": {
+        "recorded_inputs_only": "emergency_stop_or_unknown",
+        "source_stamps_missing": "camera_missing_stale_or_future",
+        "camera_receipt_as_time_proxy": "camera_missing_stale_or_future",
+        "aligned_observations_original_turn": "turn_sweep_unobserved",
+        "aligned_observations_straight": "front_unobserved"
+      }
+    }
+  ],
+  "controls": [
+    {
+      "case": "clear_straight",
+      "now_ns": 10000000000,
+      "scan_ns": 10000000000,
+      "outcome": {
+        "decision": "pass",
+        "reason": "clear",
+        "evaluated_m_s": 0.08,
+        "evaluated_rad_s": 0.0
+      }
+    },
+    {
+      "case": "center_return_0.25m",
+      "now_ns": 10100000000,
+      "scan_ns": 10100000000,
+      "outcome": {
+        "decision": "stop",
+        "reason": "lidar_stop",
+        "evaluated_m_s": 0.0,
+        "evaluated_rad_s": 0.0
+      }
+    },
+    {
+      "case": "clear_after_stop_same_gate",
+      "now_ns": 10200000000,
+      "scan_ns": 10200000000,
+      "outcome": {
+        "decision": "stop",
+        "reason": "lidar_stop",
+        "evaluated_m_s": 0.0,
+        "evaluated_rad_s": 0.0
+      }
+    },
+    {
+      "case": "clear_in_separate_new_trial",
+      "now_ns": 10200000000,
+      "scan_ns": 10200000000,
+      "outcome": {
+        "decision": "pass",
+        "reason": "clear",
+        "evaluated_m_s": 0.08,
+        "evaluated_rad_s": 0.0
+      }
+    },
+    {
+      "case": "stale_scan_only",
+      "now_ns": 10200000000,
+      "scan_ns": 9900000000,
+      "outcome": {
+        "decision": "stop",
+        "reason": "scan_missing_stale_or_future",
+        "evaluated_m_s": 0.0,
+        "evaluated_rad_s": 0.0
+      }
+    },
+    {
+      "case": "clear_full_sweep_original_turn",
+      "now_ns": 10200000000,
+      "scan_ns": 10200000000,
+      "outcome": {
+        "decision": "restricted",
+        "reason": "speed_cap",
+        "evaluated_m_s": 0.1,
+        "evaluated_rad_s": -0.10817724466323853
+      }
+    },
+    {
+      "case": "slow_center",
+      "now_ns": 10200000000,
+      "scan_ns": 10200000000,
+      "outcome": {
+        "decision": "restricted",
+        "reason": "lidar_slow",
+        "evaluated_m_s": 0.032,
+        "evaluated_rad_s": 0.0
+      }
+    }
+  ],
+  "control_reason_counts": {
+    "clear": 2,
+    "lidar_stop": 2,
+    "scan_missing_stale_or_future": 1,
+    "speed_cap": 1,
+    "lidar_slow": 1
+  },
+  "regression_passed": true
+}

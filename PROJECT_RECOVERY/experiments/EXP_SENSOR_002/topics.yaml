@@ -1,0 +1,9 @@
+rgb:
+  topic: /limo_pro_3367/limo_camera/color/image_raw
+  type: sensor_msgs/msg/Image
+depth:
+  topic: /limo_pro_3367/limo_camera/depth/image_raw
+  type: sensor_msgs/msg/Image
+scan:
+  topic: /limo_pro_3367/scan
+  type: sensor_msgs/msg/LaserScan

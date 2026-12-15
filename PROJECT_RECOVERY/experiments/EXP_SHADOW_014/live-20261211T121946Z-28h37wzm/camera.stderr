@@ -1,0 +1,27 @@
+{"stage": "verify_isolation", "monotonic_ns": 12707698433253}
+{"stage": "build_native_probe", "monotonic_ns": 12707713731666}
+{"stage": "native_probe", "monotonic_ns": 12708091249198}
+{"stage":"open_nonblocking","monotonic_ns":12708095045065}
+{"stage":"query_capabilities","monotonic_ns":12708168934580}
+{"stage":"set_format","monotonic_ns":12708169000118}
+{"stage":"set_rate","monotonic_ns":12708174906484}
+{"stage":"request_buffers","monotonic_ns":12708180386085}
+{"stage":"query_buffer","monotonic_ns":12708181154526}
+{"stage":"queue_buffer","monotonic_ns":12708181280354}
+{"stage":"query_buffer","monotonic_ns":12708181304482}
+{"stage":"queue_buffer","monotonic_ns":12708181366724}
+{"stage":"query_buffer","monotonic_ns":12708181509385}
+{"stage":"queue_buffer","monotonic_ns":12708181669294}
+{"stage":"query_buffer","monotonic_ns":12708181681391}
+{"stage":"queue_buffer","monotonic_ns":12708181736944}
+{"stage":"stream_on","monotonic_ns":12708181752337}
+{"stage":"select_recent_monotonic_soe","monotonic_ns":12708365005182}
+{"event":"camera_warm_buffer","ordinal":1,"sequence":0,"flags":73729,"monotonic_soe":true,"age_ns":264067780,"selected":false}
+{"stage":"requeue_warm_buffer","monotonic_ns":12708633258909}
+{"event":"camera_warm_buffer","ordinal":2,"sequence":2,"flags":73729,"monotonic_soe":true,"age_ns":32063490,"selected":true}
+{"stage":"decode_mjpeg","monotonic_ns":12708669356807}
+{"stage":"frame_digest_completed","monotonic_ns":12708676747318}
+{"stage":"stream_off","monotonic_ns":12708676770550}
+{"stage":"closed","monotonic_ns":12708777364030}
+{"event":"camera_timing","experiment":"EXP_SHADOW_014","mode":"capture-approved","origin":"v4l2_dequeue","v4l2_timestamp_ns":12708633136000,"v4l2_flags":73729,"v4l2_sequence":2,"timestamp_clock":"monotonic","timestamp_source":"soe","timestamp_quantum_ns":1000,"receipt_monotonic_before_ns":12708665199010,"receipt_unix_ns":1796991605403520035,"receipt_monotonic_after_ns":12708665199490}
+{"experiment":"EXP_SHADOW_014","mode":"capture-approved","width":640,"height":480,"fourcc":"MJPG","rgb_encoding":"RGB8","rgb_bytes":921600,"jpeg_bytes":22288,"receipt_unix_ns":1796991605403520035,"jpeg_sha256":"f0a4cc1cb80f66c0f24d514b9d8b78e8c70a07fba3f0d5598dd77768e017a82a","rgb8_sha256":"40cc3435cec11dd99fe794070304ae3031ae1af01bcef669eb20235c3e114309"}

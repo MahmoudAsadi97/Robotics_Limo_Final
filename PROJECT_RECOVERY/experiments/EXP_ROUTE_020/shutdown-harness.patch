@@ -1,0 +1,49 @@
+--- a/route.py
++++ b/route.py
+@@ -62,8 +62,10 @@
+     out['pty'] = dict(slave=str(name), alias=str(ALIAS), rdev=os.fstat(slave).st_rdev,
+                       network_interfaces=os.listdir('/sys/class/net'), runtime='runc', gpu=False)
+     out['inputs'] = {str(p):h for p,h in PINS.items()}
++    overlay = Path('/tmp/base-build/limo_base')
++    out['overlay_sha256'] = hashlib.sha256(overlay.read_bytes()).hexdigest()
+     out['sources'] = {p:hashlib.sha256(Path(p).read_bytes()).hexdigest() for p in
+-                      ('/route.py','/fixture015.py','/original.py','/scan_interlock.py','/stamped_scan_interlock.py')}
++                      ('/tmp/route.py','/fixture015.py','/original.py','/scan_interlock.py','/stamped_scan_interlock.py')}
+     rclpy.init(); executor=SingleThreadedExecutor(); guard=prior.Guard()
+     guard.destroy_publisher(guard.final)
+     guard.final=WireOutput(guard)
+@@ -77,7 +79,7 @@
+     responses=fixture.create_publisher(TwistStamped,prior.TOPICS['delivered'],10)
+     rearm=fixture.create_client(Trigger,'/fixture/rearm')
+     row=json.loads(Path('/scans.json').read_bytes())['rows'][0]
+-    proc=subprocess.Popen([str(DRIVER),'--ros-args','-p','port_name:=fixture/tty_replay','-p','use_mcnamu:=false',
++    proc=subprocess.Popen([str(overlay),'--ros-args','-p','port_name:=fixture/tty_replay','-p','use_mcnamu:=false',
+                            '-r','/cmd_vel:='+FINAL], stdout=sys.stderr,stderr=sys.stderr)
+     scan_mode='clear'; next_scan=0
+ 
+@@ -150,6 +152,9 @@
+         positive('fresh_recovery_writes_motion')
+         before,sent_before=len(packets),len(guard.final.sent); scan_mode='all_invalid';next_scan=0
+         check_case('invalid_scan_writes_zero',ZERO,before,sent_before)
++        scan_mode='clear';next_scan=0
++        pump(lambda:guard.core.reason=='ready_for_rearm','fresh scan before final rearm')
++        arm();positive('fresh_motion_immediately_before_SIGINT')
+         out['graph_final']=graph()
+         assert out['graph_final']==expected
+         assert all(c['observed_hex']==c['expected_hex'] for c in out['cases'])
+@@ -159,10 +164,15 @@
+     finally:
+         out['serial_before_shutdown']=[v.hex() for _,v in packets]
+         before=len(packets)
++        signalled=time.monotonic_ns()
+         proc.send_signal(signal.SIGINT)
+         try: proc.wait(timeout=2.)
+         except subprocess.TimeoutExpired: proc.kill();proc.wait();out['driver_forced_exit']=True
+         receive();out['driver_exit']=proc.returncode;out['extra_frames_read_during_shutdown']=[v.hex() for _,v in packets[before:]]
++        out['shutdown_elapsed_ms'] = (time.monotonic_ns()-signalled)/1e6
++        out['orderly_shutdown_passed'] = (proc.returncode==0 and not out.get('driver_forced_exit')
++                and before > 0 and packets[before-1][1]==MOTION and [v for _,v in packets[before:]]==[ZERO])
++        out['passed'] = out['passed'] and out['orderly_shutdown_passed']
+         executor.shutdown();fixture.destroy_node();guard.destroy_node();rclpy.shutdown()
+         os.close(slave);os.close(master)
+     print(json.dumps(out,indent=2,allow_nan=False))

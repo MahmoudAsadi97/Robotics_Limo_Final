@@ -1,0 +1,19 @@
+{
+  "command": [
+    "systemctl",
+    "list-units",
+    "--all",
+    "--type=service",
+    "--no-legend",
+    "--no-pager",
+    "limo*",
+    "*ydlidar*",
+    "*orbbec*",
+    "*cmd*guard*",
+    "*collision*"
+  ],
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "note": "The earlier unit-file listing included an uninstantiated systemd template. This query lists loaded unit instances directly."
+}

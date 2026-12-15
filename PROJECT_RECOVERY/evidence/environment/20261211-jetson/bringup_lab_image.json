@@ -1,0 +1,204 @@
+{
+  "config": "blobs/sha256/ba683c62c16e853ba6bd3fce0d8a1d0bbda43ef8a0ee53dab5e98bc6bef1a4fa",
+  "tags": [
+    "limo-lab:jazzy-cam"
+  ],
+  "files": {
+    "usr/lib/os-release": {
+      "sha256": "87458b3b1f1ca0e5c693ade771de7007c3783bdc692fa6b39eb6414bf2af2763",
+      "relevant_lines": [
+        {
+          "line": 1,
+          "text": "PRETTY_NAME=\"Ubuntu 24.04.5 LTS\""
+        }
+      ]
+    },
+    "opt/limo_ws/src/limo_lab/config/cmd_vel_guard.yaml": {
+      "sha256": "316bf3b303ab84e1c7be939d52320a8d37ce2d4ea034799f37f19e223226a513",
+      "relevant_lines": [
+        {
+          "line": 1,
+          "text": "cmd_vel_guard:"
+        },
+        {
+          "line": 5,
+          "text": "timeout: 0.5        # s without /cmd_vel -> stop"
+        }
+      ]
+    },
+    "opt/limo_ws/src/limo_lab/limo_lab/cmd_vel_guard.py": {
+      "sha256": "f7071ab6dcbde0fc506997b9889931e465661c15dae45888e293476d4c92b001",
+      "relevant_lines": [
+        {
+          "line": 1,
+          "text": "\"\"\"Safety layer between the students' /cmd_vel and the Limo base (/cmd_vel_safe)."
+        },
+        {
+          "line": 4,
+          "text": "- sends zero velocity when no /cmd_vel arrived for `timeout` seconds"
+        },
+        {
+          "line": 15,
+          "text": "class CmdVelGuard(Node):"
+        },
+        {
+          "line": 18,
+          "text": "super().__init__('cmd_vel_guard')"
+        },
+        {
+          "line": 21,
+          "text": "self.timeout = self.declare_parameter('timeout', 0.5).value"
+        },
+        {
+          "line": 28,
+          "text": "self._pub = self.create_publisher(Twist, '/cmd_vel_safe', 10)"
+        },
+        {
+          "line": 29,
+          "text": "self.create_subscription(Twist, '/cmd_vel', self._on_cmd, 10)"
+        },
+        {
+          "line": 32,
+          "text": "f'guarding /cmd_vel -> /cmd_vel_safe (max {self.max_linear} m/s, '"
+        },
+        {
+          "line": 33,
+          "text": "f'{self.max_angular} rad/s, timeout {self.timeout} s)')"
+        },
+        {
+          "line": 42,
+          "text": "(self.get_clock().now() - self._last_time).nanoseconds * 1e-9 < self.timeout)"
+        },
+        {
+          "line": 49,
+          "text": "self.get_logger().info('no /cmd_vel for %.1f s: stopping robot' % self.timeout)"
+        },
+        {
+          "line": 56,
+          "text": "node = CmdVelGuard()"
+        }
+      ]
+    },
+    "opt/limo_ws/install/lib/python3.12/site-packages/limo_lab/cmd_vel_guard.py": {
+      "sha256": "f7071ab6dcbde0fc506997b9889931e465661c15dae45888e293476d4c92b001",
+      "relevant_lines": [
+        {
+          "line": 1,
+          "text": "\"\"\"Safety layer between the students' /cmd_vel and the Limo base (/cmd_vel_safe)."
+        },
+        {
+          "line": 4,
+          "text": "- sends zero velocity when no /cmd_vel arrived for `timeout` seconds"
+        },
+        {
+          "line": 15,
+          "text": "class CmdVelGuard(Node):"
+        },
+        {
+          "line": 18,
+          "text": "super().__init__('cmd_vel_guard')"
+        },
+        {
+          "line": 21,
+          "text": "self.timeout = self.declare_parameter('timeout', 0.5).value"
+        },
+        {
+          "line": 28,
+          "text": "self._pub = self.create_publisher(Twist, '/cmd_vel_safe', 10)"
+        },
+        {
+          "line": 29,
+          "text": "self.create_subscription(Twist, '/cmd_vel', self._on_cmd, 10)"
+        },
+        {
+          "line": 32,
+          "text": "f'guarding /cmd_vel -> /cmd_vel_safe (max {self.max_linear} m/s, '"
+        },
+        {
+          "line": 33,
+          "text": "f'{self.max_angular} rad/s, timeout {self.timeout} s)')"
+        },
+        {
+          "line": 42,
+          "text": "(self.get_clock().now() - self._last_time).nanoseconds * 1e-9 < self.timeout)"
+        },
+        {
+          "line": 49,
+          "text": "self.get_logger().info('no /cmd_vel for %.1f s: stopping robot' % self.timeout)"
+        },
+        {
+          "line": 56,
+          "text": "node = CmdVelGuard()"
+        }
+      ]
+    },
+    "opt/limo_ws/install/share/limo_base/launch/limo_base.launch.py": {
+      "sha256": "f23de085f785a6404e9a0ad48da34903db0f6b13aab8bf7f0c4f1e3606064f7a",
+      "relevant_lines": [
+        {
+          "line": 5,
+          "text": "from ament_index_python.packages import get_package_share_directory"
+        },
+        {
+          "line": 35,
+          "text": "package='limo_base',"
+        },
+        {
+          "line": 36,
+          "text": "executable='limo_base',  #foxy executable='limo_base',"
+        }
+      ]
+    },
+    "opt/limo_ws/install/share/limo_base/launch/open_ydlidar_launch.py": {
+      "sha256": "6c8098c39d538c7443e09ff9045707867772ad7e9f95d978a1e45b732a8c3549",
+      "relevant_lines": [
+        {
+          "line": 15,
+          "text": "from ament_index_python.packages import get_package_share_directory"
+        },
+        {
+          "line": 29,
+          "text": "share_dir = get_package_share_directory('limo_bringup')"
+        },
+        {
+          "line": 39,
+          "text": "package='ydlidar_ros2_driver',"
+        },
+        {
+          "line": 40,
+          "text": "node_executable='ydlidar_ros2_driver_node',"
+        },
+        {
+          "line": 48,
+          "text": "package='tf2_ros',"
+        },
+        {
+          "line": 49,
+          "text": "node_executable='static_transform_publisher',"
+        }
+      ]
+    },
+    "opt/limo_ws/install/share/limo_base/launch/start_limo.launch.py": {
+      "sha256": "5070dd22a9afe295e4355719f3b201e49f5d553d3873830c382019f26857e533",
+      "relevant_lines": [
+        {
+          "line": 5,
+          "text": "# from ament_index_python.packages import get_package_share_directory"
+        }
+      ]
+    },
+    "opt/limo_ws/install/share/limo_lab/config/cmd_vel_guard.yaml": {
+      "sha256": "316bf3b303ab84e1c7be939d52320a8d37ce2d4ea034799f37f19e223226a513",
+      "relevant_lines": [
+        {
+          "line": 1,
+          "text": "cmd_vel_guard:"
+        },
+        {
+          "line": 5,
+          "text": "timeout: 0.5        # s without /cmd_vel -> stop"
+        }
+      ]
+    }
+  }
+}

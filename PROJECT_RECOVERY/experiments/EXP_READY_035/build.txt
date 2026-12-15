@@ -1,0 +1,23 @@
+Build image sha256:02e330184201eb334bfb20b6838e957ff10736dbf30a24d4d21c9b5dc4e19ceb
+/course/src/limo_base/src/limo_driver.cpp:304:21: warning: unused variable ‘left_wheel_odom’ [-Wunused-variable]
+/course/src/limo_base/src/limo_driver.cpp:306:21: warning: unused variable ‘right_wheel_odom’ [-Wunused-variable]
+/course/src/limo_base/src/limo_driver.cpp:499:16: warning: unused variable ‘present_theta_’ [-Wunused-variable]
+/course/src/limo_base/src/limo_driver.cpp:500:16: warning: unused variable ‘last_theta_’ [-Wunused-variable]
+Finished <<< limo_base [47.0s]
+Finished <<< limo_mapping [2.60s]
+Finished <<< twist_mux_msgs [29.7s]
+Finished <<< limo_nav2 [1.58s]
+/course/src/twist_mux/src/twist_marker.cpp:126:5: warning: ‘use_stamped’ may be used uninitialized [-Wmaybe-uninitialized]
+Finished <<< twist_mux [1min 5s]
+Finished <<< limo_safety [2.68s]
+Summary: 6 packages finished [2min 29s]
+  2 packages had stderr output: limo_base twist_mux
+limo_base limo_base
+limo_base tf_pub
+twist_mux joystick_relay.py
+twist_mux twist_marker
+twist_mux twist_mux
+263985032685125169e7032ec9b95f63d2ef9881a3a4382e8ff8ea905feb10bb  guard.yaml
+a61e357c408be6480d28b4c5aeaf65d505b5f213fa00184cd6a82a67c185b249  nav2.yaml
+5d7d0a6e5d3e013ac5949458e2abd803e28d66f37889f8339d266a69aff2fa83  install/limo_base/lib/limo_base/limo_base
+9b4f39c2136364e6cc7f770798c18a59021cdbe3e7cb2b4e1d0f022011f9fd10  install/twist_mux/lib/twist_mux/twist_mux

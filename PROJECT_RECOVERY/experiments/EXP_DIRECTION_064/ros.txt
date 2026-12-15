@@ -1,0 +1,6 @@
+----------------------------------------------------------------------
+Ran 17 tests in 0.025s
+
+OK
+Jazzy message pairs 24 nearest laser-plane evidence past nose (m) 0.1076 0.1087
+Forward navigation settings, raw scan, depth and behavior tree checked. No graph or device.

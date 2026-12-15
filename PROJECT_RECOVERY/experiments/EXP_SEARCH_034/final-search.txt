@@ -1,0 +1,30 @@
+{"event": "home_saved", "wall_utc_ns": 1797245330462259036, "pose": [0.0, 0.0, 0.0], "target": "black box"}
+{"event": "searching", "wall_utc_ns": 1797245330462495594, "target": "black box", "viewpoint": 0}
+{"event": "scanning", "wall_utc_ns": 1797245330539893695, "step": 1, "viewpoint": 0}
+{"event": "scanning", "wall_utc_ns": 1797245330662161841, "step": 2, "viewpoint": 0}
+{"event": "scanning", "wall_utc_ns": 1797245330781965422, "step": 3, "viewpoint": 0}
+{"event": "scanning", "wall_utc_ns": 1797245330902147043, "step": 4, "viewpoint": 0}
+{"event": "scanning", "wall_utc_ns": 1797245331020395043, "step": 5, "viewpoint": 0}
+{"event": "scanning", "wall_utc_ns": 1797245331142481954, "step": 6, "viewpoint": 0}
+{"event": "scanning", "wall_utc_ns": 1797245331263140108, "step": 7, "viewpoint": 0}
+{"event": "exploring", "wall_utc_ns": 1797245331398417536, "goal": [1.25, 0.0, 0.0]}
+{"event": "searching", "wall_utc_ns": 1797245331458716243, "target": "black box", "viewpoint": 1}
+{"event": "scanning", "wall_utc_ns": 1797245331539883045, "step": 1, "viewpoint": 1}
+{"event": "scanning", "wall_utc_ns": 1797245331661293244, "step": 2, "viewpoint": 1}
+{"event": "confirming_target", "wall_utc_ns": 1797245331783645547, "target_xy": [1.25, 1.35]}
+{"event": "approaching", "wall_utc_ns": 1797245331864921060, "goal": [1.25, 0.7000000000000001, 1.5707963267948966]}
+{"event": "target_reached", "wall_utc_ns": 1797245332023453604, "target": "black box", "pose": [1.25, 0.7000000000000001, 1.5707963267948963], "range_m": 0.65}
+{"event": "search_complete", "wall_utc_ns": 1797245332023625774, "outcome": "found"}
+{"event": "returning_home", "wall_utc_ns": 1797245332024570406, "goal": [1.25, 0.0, 0.0]}
+{"event": "returning_home", "wall_utc_ns": 1797245332065210369, "goal": [0.0, 0.0, 0.0]}
+{"event": "returned_home", "wall_utc_ns": 1797245332137539646, "outcome": "found", "pose": [0.0, 0.0, 0.0], "error_m": 0.0}
+{"fixture": "private ROS actions, ideal pose updates", "rotations_rad": [0.7853981852531433, 0.7853981852531433, 0.7853981852531433, 0.7853981852531433, 0.7853981852531433, 0.7853981852531433, 0.7853981852531433, 0.7853981852531433, 0.7853981852531433], "navigation_goals": [[1.25, 0.0, 0.0], [1.25, 0.7000000000000001, 1.5707963267948966], [1.25, 0.0, 0.0], [0.0, 0.0, 0.0]], "physical_wheel_commands": 0}
+{"event": "home_saved", "wall_utc_ns": 1797245332141453608, "pose": [0.0, 0.0, 0.0], "target": "black box"}
+{"event": "searching", "wall_utc_ns": 1797245332141612082, "target": "black box", "viewpoint": 0}
+{"event": "scanning", "wall_utc_ns": 1797245332219206730, "step": 1, "viewpoint": 0}
+{"event": "stopped", "wall_utc_ns": 1797245332274625078, "remote_estop_requested": true, "action_cancel_acknowledged": true}
+{"fault": "near obstacle during accepted spin", "active_spin_cancelled": true, "remote_stop_received": true}
+{"event": "home_saved", "wall_utc_ns": 1797245332302419281, "pose": [0.0, 0.0, 0.0], "target": "black box"}
+{"event": "searching", "wall_utc_ns": 1797245332302624606, "target": "black box", "viewpoint": 0}
+{"event": "stopped", "wall_utc_ns": 1797245332319940487, "remote_estop_requested": true, "action_cancel_acknowledged": false}
+{"fault": "lidar_stop", "additional_motion_goals": 0, "remote_stop_received": true}

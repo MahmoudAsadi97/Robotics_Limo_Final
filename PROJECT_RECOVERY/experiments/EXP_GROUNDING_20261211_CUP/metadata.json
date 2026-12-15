@@ -1,0 +1,32 @@
+{
+  "experiment": "EXP_GROUNDING_20261211_CUP",
+  "local_date": "2026-12-11",
+  "host": "limo003367",
+  "phase": [
+    5,
+    6,
+    7,
+    9
+  ],
+  "base_git_commit": "2c283be2e0b202f9082fa290ce66c932dfc38791",
+  "branch": "Mahmoud_Dev",
+  "physical": false,
+  "platform": "Jetson Orin Nano",
+  "container_id": "sha256:b1b713d9c0dcdb03d25a6fbe79c302f31257fe4301edccc5e8251a7cfe55b305",
+  "checkpoint_origin": "Stanford MobiPi external simulation fine-tune",
+  "prior_replay_exact_match_horizons": 8,
+  "prior_replay_referenced": "EXP_EDGE_20261211_LELAN/historical-cup/predictions.json",
+  "input_source": "LIMO-NAV-full-backup-test_V",
+  "source_archive_sha256": "af25ae3b750f9da6dd4d0b7ada341fa30ca8a6a5ecc30f75ba98aef206c894f2",
+  "artifact_sha256": {
+    "cases.json": "09165eb440577e87b06c1b4acdf1ff2a2b9a78f9901b0d580aaa4024f94fc165",
+    "run/predictions.json": "4b0bae145f6ff65de4346c890234d73e457cf3c6988e37c2b2ce86e3426fe9be",
+    "run/runtime.json": "cfc6aa80f5296599cd08208e1ead6c5249f9f0e71d73e0ef24ec8a74d03a3f4d",
+    "analysis.json": "b55e551452e4696cba814ca99eae9f7cc782894898241494d4f5525027324391"
+  },
+  "code_sha256": {
+    "lelan_baseline.py": "5211c486976677e6875deef3bf7ef846974f8acffc248a4c2c3138a05afd58de",
+    "lelan_edge.py": "f4159946acd72a437c60dcf2dbb822833ad8c1e710a7bf167e5149157dd3282e",
+    "lelan_grounding.py": "b419a7e9fb1012b64728443c9ffcab1b61597470db8cafe59d893b0e621cd3d2"
+  }
+}

@@ -1,0 +1,10 @@
+Loading parameters: 
+- port name: fixture/tty_replay
+- odom frame name: odom
+- base frame name: base_link
+- odom topic name: 0
+[INFO] [1796992019.213033221] [limo_base]: connet the serial port:'/dev/fixture/tty_replay'
+[INFO] [1796992019.213445875] [limo_base]: enableCommandedMode :
+[INFO] [1796992019.213482772] [limo_base]: Open the serial port:'/dev/fixture/tty_replay'
+[INFO] [1796992019.376872515] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+terminate called without an active exception

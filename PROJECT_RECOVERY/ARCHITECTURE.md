@@ -1,0 +1,24 @@
+# Interfaces and integration state
+
+**14 December 2026 · [EXP_MAPPING_038](experiments/EXP_MAPPING_038/procedure.md).** In named search, slam_toolbox feeds /map to live_map. Nav2, the mission and the course viewer consume /map_live. The viewer preserves /map as its internal wire key. The simulator isolates hidden geometry from the planner.
+
+**14 December 2026 · [EXP_SEARCH_034](experiments/EXP_SEARCH_034/procedure.md).** The optional instruction selects a separate /mission/search_observations channel for matched label, score and optical point arrays. The ROS action client and hardware-free dashboard share the same search planner. The dashboard cannot drive the robot.
+
+| Stage | Contract and current boundary |
+|---|---|
+| Typed target + image | One explicit prompt and one timestamped RGB image per prediction. Public tests hold an image fixed and swap two prompts. LeLaN alone has no verified confidence signal for a missing, ambiguous or unsupported target. The separate [cup presence study](analysis/presence_cup.md) found missed targets and false admissions. Withhold movement when the target is unverified. |
+| Learned policy | Frozen text encoder produces a prompt embedding. FiLM-conditioned visual encoder consumes 224×224 RGB, normalized with ImageNet statistics. Dense head predicts 24 pairs of forward v (m/s) and yaw rate w (rad/s). The model branch and variant must match the pinned weights. |
+| Runtime | Process one batch of size one; cache the prompt embedding per instruction if the measured configuration does so. Log timestamp, input IDs, precision, complete action horizon and latency. The tested hybrid uses compact eager FP32 text weights and a TensorRT visual/action head. Per-instance locking protects its prompt cache, shared execution context and output buffer. Inputs, inference and CPU copy use the bound CUDA stream, then restore the caller stream. [Concurrency test](experiments/EXP_HYBRID_STREAM_003/procedure.md). Each new observation supersedes its earlier horizon. Never replay a horizon blind. |
+| Requested velocity | Integration should submit only a fresh approved first pair to the configured AI input of the arbiter. The motion authority must reject missing/stale/nonfinite inputs, lost instructions, absent/ambiguous targets, source conflicts and stale camera/scan/odometry. No new hardware velocity publisher was introduced here. |
+| Independent guard and base | Inspect actual mux, guard, watchdog, E-stop, subscribers and motor inhibition on each robot. An upstream watchdog cannot alone prevent retained motion on downstream link or process failure. A sensor-only DDS snapshot cannot validate motor shutdown. |
+| Dataset path | Team recorder → reviewed single-trajectory MCAP → per-frame validated RGB/text/action windows → grouped split → LeLaN head fine-tune → fresh checkpoint and metadata. The opt-in v2 converter retains a contiguous prefix of actual expert actions, and training and held-out evaluation mask the remaining horizon. A loopback Jazzy recorder fixture recovered 192 synthetic messages across six roles. [Recording test](experiments/EXP_DDS_FIXTURE_001/procedure.md) |
+| Evaluation | Separate offline latencies/bearings, safety replay and supervised approach trial sheets. A seeded prospective schedule binds condition/repeat IDs to checkpoint and deployment digests. Matched configurations use common prompt, start pose, distractors, runtime scope and power conditions. |
+
+## Other branch contracts reviewed read-only
+
+* `origin/source-limo_safety@31eccdd` contains twist_mux → /cmd_vel_mux → collision_monitor → /cmd_vel. Scan/depth polygons, timeout and watchdog are in the config, launch, and Python sources. The team watchdog emits a zero after command silence on the mux path. The historical lab guard path differs. Routes are claims about particular source revisions until observed on this robot.
+* `origin/source-limo_vln_adapter@d0263b0` clamps a LightNav TwistStamped, publishes /nav/vla_cmd_vel, emits timeout zeros, and warns about stamp age. The warning path still passes the command. Direct adoption for a VLA that must reject stale input would need review.
+* `origin/source-demo_recording@729bf49` includes the MCAP recorder, bag checker, TF and instruction publisher. The recorder can publish an instruction that downstream controllers act on. Configuration includes /cmd_vel; before a real collection distinguish requested expert actions, filtered commands and measured odometry by endpoint, and collect each separately. Save the guard decisions and exact prompt.
+* The archived lab's navigation and mapping scripts and `origin/source-limo_mapping` are possible extensions; a historical arena map cannot establish present obstacles or pose.
+
+Read [device configuration](ROBOT_CONFIGURATION.md) and [candidate comparison](REFERENCES.md) before integrating. The actuating integration belongs with Tofa and requires supervised validation.

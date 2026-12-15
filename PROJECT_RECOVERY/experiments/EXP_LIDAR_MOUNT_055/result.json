@@ -1,0 +1,173 @@
+{
+  "unit": "LM-003520",
+  "scans": 505,
+  "rear_half_angle_deg": 40,
+  "rear_returns": 15215,
+  "in_nominal_outline": 15208,
+  "inside_by_20mm": 15198,
+  "scans_with_rear_point_inside_by_20mm": 505,
+  "max_exterior_rear_rays_per_scan": 1,
+  "rear_rays_beyond_stop": 4,
+  "stop_m": 0.4,
+  "gate_and_gap_checks": 505,
+  "spread": {
+    "rear": {
+      "common_bearings": 19,
+      "median_spread_mm": 4.0,
+      "max_spread_mm": 6.5
+    },
+    "front_and_sides": {
+      "common_bearings": 75,
+      "median_spread_mm": 2194.0,
+      "max_spread_mm": 8854.0
+    }
+  },
+  "captures": [
+    {
+      "log": "20261214-221746-limo-0b805cf63056.log",
+      "sha256": "c450f1563eff0f381ea58f08df2be3c0c0a9d055bcb2cc97230c9cb374660b74",
+      "forward_gaps": 101,
+      "physical_summary_checked": false,
+      "full_scans": 101,
+      "no_distant_scans": 0,
+      "beyond_m": 0.4,
+      "center_half_deg": 10,
+      "outer_half_deg": 40,
+      "median_rear_arc_deg": 102.38,
+      "bands": {
+        "left": {
+          "near_scans": 101,
+          "distant_rays": 0,
+          "three_distant_scans": 0
+        },
+        "center": {
+          "near_scans": 101,
+          "distant_rays": 2,
+          "three_distant_scans": 0
+        },
+        "right": {
+          "near_scans": 101,
+          "distant_rays": 0,
+          "three_distant_scans": 0
+        }
+      }
+    },
+    {
+      "log": "20261215-162940-limo-998cee333e73.log",
+      "sha256": "62a3002a4802d062370a5f7ad284309cb30040bc15366645b8bac6f10478f5d8",
+      "forward_gaps": 101,
+      "physical_summary_checked": false,
+      "full_scans": 101,
+      "no_distant_scans": 0,
+      "beyond_m": 0.4,
+      "center_half_deg": 10,
+      "outer_half_deg": 40,
+      "median_rear_arc_deg": 228.25,
+      "bands": {
+        "left": {
+          "near_scans": 101,
+          "distant_rays": 0,
+          "three_distant_scans": 0
+        },
+        "center": {
+          "near_scans": 101,
+          "distant_rays": 0,
+          "three_distant_scans": 0
+        },
+        "right": {
+          "near_scans": 101,
+          "distant_rays": 0,
+          "three_distant_scans": 0
+        }
+      }
+    },
+    {
+      "log": "20261215-163202-limo-15f6a3da21bc.log",
+      "sha256": "2946f69cc6345ebb6cf6cddf7c6247f95859beb552644afc8a8b3d6886b2ed5d",
+      "forward_gaps": 75,
+      "physical_summary_checked": false,
+      "full_scans": 101,
+      "no_distant_scans": 0,
+      "beyond_m": 0.4,
+      "center_half_deg": 10,
+      "outer_half_deg": 40,
+      "median_rear_arc_deg": 98.18,
+      "bands": {
+        "left": {
+          "near_scans": 101,
+          "distant_rays": 0,
+          "three_distant_scans": 0
+        },
+        "center": {
+          "near_scans": 101,
+          "distant_rays": 0,
+          "three_distant_scans": 0
+        },
+        "right": {
+          "near_scans": 101,
+          "distant_rays": 0,
+          "three_distant_scans": 0
+        }
+      }
+    },
+    {
+      "log": "20261215-164117-limo-e03ca48039bd.log",
+      "sha256": "ef73e4b22e81b2f624a6a694641ed31cac8212c80c98377af85d4d1b3401943e",
+      "forward_gaps": 101,
+      "physical_summary_checked": false,
+      "full_scans": 101,
+      "no_distant_scans": 0,
+      "beyond_m": 0.4,
+      "center_half_deg": 10,
+      "outer_half_deg": 40,
+      "median_rear_arc_deg": 98.18,
+      "bands": {
+        "left": {
+          "near_scans": 101,
+          "distant_rays": 0,
+          "three_distant_scans": 0
+        },
+        "center": {
+          "near_scans": 101,
+          "distant_rays": 1,
+          "three_distant_scans": 0
+        },
+        "right": {
+          "near_scans": 101,
+          "distant_rays": 0,
+          "three_distant_scans": 0
+        }
+      }
+    },
+    {
+      "log": "20261215-170008-limo-9a304457a401.log",
+      "sha256": "b0a2d7cea089393767c2f810f9572825b0139002c8a7dc7115f74dc9d6d537fb",
+      "forward_gaps": 101,
+      "physical_summary_checked": true,
+      "full_scans": 101,
+      "no_distant_scans": 0,
+      "beyond_m": 0.4,
+      "center_half_deg": 10,
+      "outer_half_deg": 40,
+      "median_rear_arc_deg": 98.18,
+      "bands": {
+        "left": {
+          "near_scans": 101,
+          "distant_rays": 0,
+          "three_distant_scans": 0
+        },
+        "center": {
+          "near_scans": 101,
+          "distant_rays": 1,
+          "three_distant_scans": 0
+        },
+        "right": {
+          "near_scans": 101,
+          "distant_rays": 0,
+          "three_distant_scans": 0
+        }
+      }
+    }
+  ],
+  "motion_authorized": false
+}

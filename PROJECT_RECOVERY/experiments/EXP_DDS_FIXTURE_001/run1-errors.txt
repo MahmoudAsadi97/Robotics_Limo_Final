@@ -1,0 +1,9 @@
+[WARN] [1796983845.754761014] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[WARN] [1796983845.754815577] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.
+Traceback (most recent call last):
+  File "/fixture/dds_fixture.py", line 137, in <module>
+    result = rehearsal(Path(work))
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "/fixture/dds_fixture.py", line 121, in rehearsal
+    raise ValueError("payload mismatch for " + topic)
+ValueError: payload mismatch for /limo_offline_fixture/scan

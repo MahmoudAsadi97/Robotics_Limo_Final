@@ -1,0 +1,31 @@
+{
+  "scan_sha256": "c5f4675e57b63cb7e3f77ebb1d146f827bb6cdd8e8b2fbc8719c5ea13c9bf1c4",
+  "scans": 51,
+  "valid_rear_returns_per_scan_min_max": [
+    63,
+    87
+  ],
+  "nearest_m_min_max": [
+    0.029999999329447746,
+    0.05999999865889549
+  ],
+  "nearest_bearing_deg_min_max": [
+    -164.89511006808655,
+    179.1608302517254
+  ],
+  "scans_with_rear_returns": 51,
+  "front": {
+    "front_unobserved": 51
+  },
+  "turn": {
+    "lidar_stop": 51
+  },
+  "forward_max_gap_deg_min_max": [
+    5.8741,
+    30.4196
+  ],
+  "full_max_gap_deg_min_max": [
+    12.5874,
+    53.7063
+  ]
+}

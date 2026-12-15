@@ -1,0 +1,312 @@
+[
+  {
+    "monotonic_ns": 12610835389523,
+    "urbnum": 3742,
+    "bAlternateSetting": 0
+  },
+  {
+    "monotonic_ns": 12610937995573,
+    "urbnum": 3742,
+    "bAlternateSetting": 0
+  },
+  {
+    "monotonic_ns": 12611038822879,
+    "urbnum": 3742,
+    "bAlternateSetting": 0
+  },
+  {
+    "monotonic_ns": 12611139578726,
+    "urbnum": 3742,
+    "bAlternateSetting": 0
+  },
+  {
+    "monotonic_ns": 12611240540307,
+    "urbnum": 3742,
+    "bAlternateSetting": 0
+  },
+  {
+    "monotonic_ns": 12611341304091,
+    "urbnum": 3742,
+    "bAlternateSetting": 0
+  },
+  {
+    "monotonic_ns": 12611442125636,
+    "urbnum": 3742,
+    "bAlternateSetting": 0
+  },
+  {
+    "monotonic_ns": 12611543028240,
+    "urbnum": 3756,
+    "bAlternateSetting": 0
+  },
+  {
+    "monotonic_ns": 12611643755927,
+    "urbnum": 3756,
+    "bAlternateSetting": 0
+  },
+  {
+    "monotonic_ns": 12611744460957,
+    "urbnum": 3778,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12611845048479,
+    "urbnum": 3803,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12611945658529,
+    "urbnum": 3828,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12612046348007,
+    "urbnum": 3853,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12612146948105,
+    "urbnum": 3878,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12612247774739,
+    "urbnum": 3904,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12612349380726,
+    "urbnum": 3929,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12612450058971,
+    "urbnum": 3954,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12612550773602,
+    "urbnum": 3979,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12612651434694,
+    "urbnum": 4004,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12612752062858,
+    "urbnum": 4029,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12612852797873,
+    "urbnum": 4055,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12612953411477,
+    "urbnum": 4080,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12613054040792,
+    "urbnum": 4105,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12613154803296,
+    "urbnum": 4130,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12613255372802,
+    "urbnum": 4155,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12613355939461,
+    "urbnum": 4180,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12613456549192,
+    "urbnum": 4206,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12613557112938,
+    "urbnum": 4231,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12613657680621,
+    "urbnum": 4256,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12613758215374,
+    "urbnum": 4281,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12613858797104,
+    "urbnum": 4306,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12613959387827,
+    "urbnum": 4331,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12614060062457,
+    "urbnum": 4356,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12614160724574,
+    "urbnum": 4382,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12614261353571,
+    "urbnum": 4407,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12614361976903,
+    "urbnum": 4432,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12614463035641,
+    "urbnum": 4457,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12614564617148,
+    "urbnum": 4483,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12614665295075,
+    "urbnum": 4508,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12614765930055,
+    "urbnum": 4533,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12614866563948,
+    "urbnum": 4558,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12614967208049,
+    "urbnum": 4583,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12615067832758,
+    "urbnum": 4608,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12615168559805,
+    "urbnum": 4634,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12615269360712,
+    "urbnum": 4659,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12615369974892,
+    "urbnum": 4684,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12615470591217,
+    "urbnum": 4709,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12615571387707,
+    "urbnum": 4734,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12615672446894,
+    "urbnum": 4760,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12615774580611,
+    "urbnum": 4785,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12615875299531,
+    "urbnum": 4810,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12615975977458,
+    "urbnum": 4835,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12616076904896,
+    "urbnum": 4861,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12616177568838,
+    "urbnum": 4886,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12616278222412,
+    "urbnum": 4911,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12616379051192,
+    "urbnum": 4936,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12616480936645,
+    "urbnum": 4962,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12616581596332,
+    "urbnum": 4987,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12616682263251,
+    "urbnum": 5012,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12616782922649,
+    "urbnum": 5037,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12616883560959,
+    "urbnum": 5062,
+    "bAlternateSetting": 3
+  },
+  {
+    "monotonic_ns": 12616984235110,
+    "urbnum": 5062,
+    "bAlternateSetting": 0
+  }
+]

@@ -1,0 +1,3 @@
+{"stage": "verify_isolation", "monotonic_ns": 7926472342448}
+{"stage": "build_native_probe", "monotonic_ns": 7926486057221}
+{"stage": "native_probe", "monotonic_ns": 7926803806261}

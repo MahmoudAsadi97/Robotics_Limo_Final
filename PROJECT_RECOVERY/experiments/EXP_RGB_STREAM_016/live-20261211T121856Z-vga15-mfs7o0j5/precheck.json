@@ -1,0 +1,48 @@
+{
+  "host": "limo003367",
+  "branch": "Mahmoud_Dev",
+  "checks": {
+    "identity": true,
+    "robot": true,
+    "private_worktree": true,
+    "image": true,
+    "no_active_controllers": true,
+    "fixture": true,
+    "free_space": true
+  },
+  "device": {
+    "identity_ok": true,
+    "visible_owners_clear": true,
+    "usb_vid_pid": [
+      "2bc5",
+      "0557"
+    ],
+    "camera_name": "Dabai DC1: Dabai DC1",
+    "camera_index": "0",
+    "usb_port": "1-3.2",
+    "targets": [
+      "/dev/video0",
+      "/dev/video1",
+      "/dev/bus/usb/001/005",
+      "/dev/ttyTHS0"
+    ],
+    "owner_pids": "",
+    "owner_diagnostics": "",
+    "fuser_exit": 1,
+    "conflicting_containers": []
+  },
+  "unit_matches": "",
+  "process_matches": [],
+  "git_head": "2c283be2e0b202f9082fa290ce66c932dfc38791",
+  "image": "sha256:75078d6ed68c0018eae1059954509fb9ee7721e0c8497e16b244a1c5d7f69401",
+  "source_sha256": {
+    "stream.c": "b12418315697e1837179f10b9cbd861a8dc40137e1714db1da60fe80ba6e2f75",
+    "mock.c": "c6047d897f36fb51ec60e317ae21d06e8590cf30a7e7c989cd098ca8b335d3f1",
+    "isolated.py": "2b6130f5239b44915782b89edd686eca7057905ec4198cfca71a73b848def41f",
+    "run.sh": "d919df12499b3a57a369c109ca6fc4a4e40059a0e4c6f92abd3d647949b9e044",
+    "run_profile.py": "1f69272192434b706e770e34e3d6aa4a5bfcee06c139045395d208d8dc2d03c5"
+  },
+  "authorization": "ok good that is correct what is next , you must not wait for my approval. if there is no movement on the robot , you must autonomously conitue working on it. you must only ask me th watch over robot when you plan to comaand it to run or move",
+  "scope": "Dabai metadata only; zero chassis actuation; no saved pixels",
+  "profile": "vga15"
+}

@@ -1,0 +1,64 @@
+--- native.c
++++ native.c
+@@ -57,7 +57,7 @@
+ }
+ 
+ /* Check physical EOI consumption, clean entropy decoding and full RGB output. */
+-static int rgb_digest(const unsigned char *buf, size_t len, char hex[65]) {
++static int rgb_digest(const unsigned char *buf, size_t len, char hex[65], unsigned char *rgb) {
+     if (len < 4 || buf[0] != 0xff || buf[1] != 0xd8) return -1;
+     struct decoder *d = calloc(1, sizeof(*d));
+     if (d == NULL) return -1;
+@@ -77,8 +77,6 @@
+     d->jpeg.out_color_space = JCS_RGB;
+     if (!jpeg_start_decompress(&d->jpeg) || d->jpeg.output_components != 3 ||
+         d->jpeg.output_width != WIDTH || d->jpeg.output_height != HEIGHT) goto done;
+-    unsigned char *rgb = (*d->jpeg.mem->alloc_large)((j_common_ptr)&d->jpeg, JPOOL_PERMANENT,
+-                                                     WIDTH * HEIGHT * 3);
+     while (d->jpeg.output_scanline < HEIGHT) {
+         JSAMPROW row = rgb + d->jpeg.output_scanline * WIDTH * 3;
+         if (jpeg_read_scanlines(&d->jpeg, &row, 1) != 1) goto done;
+@@ -97,15 +95,11 @@
+ }
+ 
+ 
++#include "frame_transfer.h"
++
+ int main(int argc, char **argv) {
+     if (argc != 2) return 2;
+-    if (strcmp(argv[1], "check") == 0) {
+-        char hex[65];
+-        if (digest((const unsigned char *)"abc", 3, hex) ||
+-            strcmp(hex, "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad")) return 1;
+-        puts("{\"experiment\":\"EXP_RGB_005\",\"mode\":\"check\",\"frames_read\":0,\"native_sha256_check\":true}");
+-        return 0;
+-    }
++    if (strcmp(argv[1], "fixture") == 0) return fixture_frame();
+     if (strcmp(argv[1], "capture-approved") != 0) return 2;
+     stage("open_nonblocking");
+     int fd = open("/dev/video0", O_RDWR | O_NONBLOCK | O_CLOEXEC);
+@@ -172,7 +166,7 @@
+     }
+     if (digest(map[b.index].base, b.bytesused, hex)) goto cleanup;
+     stage("decode_mjpeg");
+-    if (rgb_digest(map[b.index].base, b.bytesused, rgb_hex)) {
++    if (rgb_digest(map[b.index].base, b.bytesused, rgb_hex, rgb_frame)) {
+         fputs("invalid or incomplete 640x480 JPEG\n", stderr); goto cleanup;
+     }
+     stage("frame_digest_completed");
+@@ -180,11 +174,11 @@
+ cleanup:
+     if (started && control(fd, VIDIOC_STREAMOFF, &type, "stream_off") < 0) rc = 1;
+     for (size_t i = 0; i < BUFFERS; ++i)
+-        if (map[i].base && map[i].base != MAP_FAILED) munmap(map[i].base, map[i].len);
++        if (map[i].base && map[i].base != MAP_FAILED && munmap(map[i].base, map[i].len)) {
++            perror("munmap"); rc = 1;
++        }
+     if (close(fd)) { perror("close"); rc = 1; }
+     stage("closed");
+-    if (rc == 0) printf("{\"experiment\":\"EXP_RGB_005\",\"mode\":\"capture-approved\","
+-        "\"frames_dequeued\":1,\"width\":%u,\"height\":%u,\"fourcc\":\"MJPG\",\"fps\":30,"
+-        "\"bytes\":%u,\"receipt_unix_ns\":%lld,\"jpeg_sha256\":\"%s\",\"rgb_bytes\":921600,\"rgb8_sha256\":\"%s\"}\n", WIDTH, HEIGHT, b.bytesused, receipt, hex, rgb_hex);
++    if (rc == 0) rc = send_frame("capture-approved", b.bytesused, receipt, hex, rgb_hex);
+     return rc;
+ }

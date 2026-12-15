@@ -1,0 +1,6 @@
+2026-12-14T19:28:42+08:00
+limo003520
+d90e1c020825eb4581e29e1fb8c946cf1de0fb4e
+Stationary authorization per PROJECT_RECOVERY/TEST_APPROVALS.md. Read-only course graph, no devices, check mode returns before actuation. Domain 93, black box.
+exit 2
+2026-12-14T19:28:47+08:00

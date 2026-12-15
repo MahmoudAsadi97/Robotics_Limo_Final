@@ -1,0 +1,29 @@
+{
+  "prompt": "Approach the bottle.",
+  "source_image_sha256": "4535ee0edaded345bacef5be988ea6299611f0514bd02189bd78b3b6baf5976c",
+  "rgb_sha256": "eee653f4bbbaaa1481e156e0c3e72f3cd978a701999a666d12d88bf5ef0f1c15",
+  "model_sha256": "43449de95b7c7ccf81203966c61f482c57e9c3e40982603af84bd728e08be5bc",
+  "candidates": [
+    {
+      "name": "cup",
+      "score": 0.8235735297203064,
+      "side": "center",
+      "center_x": 0.5295254945755005,
+      "xywh_normalized": [
+        0.44384355545043946,
+        0.7122522989908854,
+        0.17136387825012206,
+        0.28223546346028644
+      ],
+      "color": null,
+      "color_pixel_fractions": {
+        "red": 0.04776119402985075,
+        "blue": 0.0
+      }
+    }
+  ],
+  "target_status": "target_missing",
+  "selected": null,
+  "policy": null,
+  "command_publications": 0
+}

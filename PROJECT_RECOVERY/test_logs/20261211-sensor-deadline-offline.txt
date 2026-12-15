@@ -1,0 +1,127 @@
+test_external_adapter_and_failure_before_writing (test_bench.TestCLI) ... ok
+test_mismatched_header_is_preserved (test_bench.TestCLI) ... ok
+test_smoke_appends_one_row_per_run (test_bench.TestCLI) ... ok
+test_preload_order_restarts_after_warmup_and_gpu_sync_is_timed (test_bench.TestTiming) ... ok
+test_stable_input_order_content_and_extension (test_bench.TestTiming) ... ok
+test_statistics_and_single_sample (test_bench.TestTiming) ... ok
+test_complete_ordered_cycles_and_warmup_exclusion (test_hybrid_cache.CacheTests) ... ok
+test_comparison_retains_device_units_and_counts_frames (test_lelan_comparison.ComparisonTests) ... ok
+test_dead_band_boundary (test_lelan_comparison.ComparisonTests) ... ok
+test_refuses_unmatched_prompt_or_invalid_durations (test_lelan_comparison.ComparisonTests) ... ok
+test_corrupted_pairs_and_invented_absence_rejected (test_lelan_grounding.GroundingTests) ... ok
+test_only_annotated_targets_are_scored_and_mirrors_are_paired (test_lelan_grounding.GroundingTests) ... ok
+test_each_clip_starts_a_fresh_vln_episode (test_lightnav_adapter.LightNavTests) ... ok
+test_rejects_bad_waypoints (test_lightnav_adapter.LightNavTests) ... ok
+test_disabled_does_not_invoke_tool (test_telemetry.TelemetryTests) ... ok
+test_process_ends_during_run_discards_partial_peak (test_telemetry.TelemetryTests) ... ok
+test_samples_and_teardown (test_telemetry.TelemetryTests) ... ok
+test_short_run_yields_missing_peak (test_telemetry.TelemetryTests) ... ok
+test_timeout_cleans_up_process (test_telemetry.TelemetryTests) ... ok
+test_tool_exits_without_ram (test_telemetry.TelemetryTests) ... ok
+test_unavailable (test_telemetry.TelemetryTests) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.856s
+
+OK
+test_foxy_policy_names (test_command_route.RoutingTest) ... ok
+test_metadata_missing_and_node_name_collision (test_command_route.RoutingTest) ... ok
+test_other_actuator_on_mux_output (test_command_route.RoutingTest) ... ok
+test_rejects_repeated_topic_source_node_and_observer_disguise (test_command_route.RoutingTest) ... ok
+test_scope_and_unknown_qos (test_command_route.RoutingTest) ... ok
+test_side_channel_even_with_another_command_type (test_command_route.RoutingTest) ... ok
+test_source_disappearance_and_wrong_sensor_qos (test_command_route.RoutingTest) ... ok
+test_synthetic_route_and_declared_stop_only_writer (test_command_route.RoutingTest) ... ok
+test_unexpected_post_filter_writer (test_command_route.RoutingTest) ... ok
+test_capture_deadline_excludes_late_callbacks_and_preserves_earlier_fault (test_sensor_health.HealthTests) ... ok
+test_graph_discovery_does_not_infer_endpoint_from_name (test_sensor_health.HealthTests) ... ok
+test_image_truncation (test_sensor_health.HealthTests) ... ok
+test_imu_covariance_sentinel_and_nonfinite_odometry (test_sensor_health.HealthTests) ... ok
+test_interleaved_rate_and_nearest_skew (test_sensor_health.HealthTests) ... ok
+test_laser_requires_return_in_verified_front (test_sensor_health.HealthTests) ... ok
+test_missing_stale_regressing_and_trailing_gap (test_sensor_health.HealthTests) ... ok
+test_nvpmodel_partial_query_cannot_look_fully_observed (test_sensor_health.HealthTests) ... ok
+test_alignment_failure_returns_storage_without_counting_it (test_trt_memory.AllocatorTests) ... ok
+test_peak_over_overlapping_allocations_and_cleanup (test_trt_memory.AllocatorTests) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.093s
+
+OK
+test_format_v1_and_v2_require_consistent_horizons_and_stamps (test_prepare.ObservedPrefixTests) ... ok
+test_no_bridge_over_mid_grid_gap_and_no_pre_prompt_or_post_end_extrapolation (test_prepare.ObservedPrefixTests) ... ok
+test_alignment_and_trajectory_integrity (test_prepare.PreparationTests) ... ok
+test_group_assignment_is_independent_of_row_order (test_prepare.PreparationTests) ... ok
+test_group_whitespace_cannot_split_a_layout (test_prepare.PreparationTests) ... ok
+test_no_padding_after_short_recording (test_prepare.PreparationTests) ... ok
+test_refuse_mismatched_instruction (test_prepare.PreparationTests) ... ok
+test_reject_checkpoint_scored_on_changed_split (test_prepare.PreparationTests) ... ok
+test_reject_duplicate_observation_across_splits (test_prepare.PreparationTests) ... ok
+test_reject_duplicate_recording (test_prepare.PreparationTests) ... ok
+test_short_trial_keeps_observed_terminal_stop (test_prepare.PreparationTests) ... ok
+test_distinct_compatible_expert_labels (test_record_plan.RecordPlanTests) ... ok
+test_explicit_mcap_arguments_roundtrip_without_starting_recorder (test_record_plan.RecordPlanTests) ... ok
+test_record_command_never_contains_prompt_and_changes_are_traceable (test_record_plan.RecordPlanTests) ... ok
+test_unset_inputs_and_invalid_topic_paths (test_record_plan.RecordPlanTests) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.309s
+
+OK
+test_duplicate_pair_in_configuration_is_rejected (test_approaches.ApproachTests) ... ok
+test_first_target_followed_by_wrong_stop (test_approaches.ApproachTests) ... ok
+test_missing_first_object_removed_from_paired_denominator (test_approaches.ApproachTests) ... ok
+test_paired_results (test_approaches.ApproachTests) ... ok
+test_passing_target_without_stopping_fails_navigation (test_approaches.ApproachTests) ... ok
+test_safety_rate_distinguishes_zero_from_missing_coverage (test_approaches.ApproachTests) ... ok
+test_timeout_and_no_object_are_observed_failures (test_approaches.ApproachTests) ... ok
+test_annotated_abort_overrides_inferred_search_success (test_mcap_import.McapImportTests) ... ok
+test_extract_and_score (test_mcap_import.McapImportTests) ... ok
+test_failed_state_does_not_infer_search_exhaustion (test_mcap_import.McapImportTests) ... ok
+test_invalid_safety_message_fails_without_partial_csv (test_mcap_import.McapImportTests) ... ok
+test_absent_target_is_a_correct_search_outcome (test_metrics.MissionMetricsTests) ... ok
+test_incomplete_safety_log_is_unknown (test_metrics.MissionMetricsTests) ... ok
+test_keep_up_measures_both_stops (test_metrics.MissionMetricsTests) ... ok
+test_missing_tape_measurement_is_unknown (test_metrics.MissionMetricsTests) ... ok
+test_navigation_abort_is_not_correct_absent_search (test_metrics.MissionMetricsTests) ... ok
+test_out_of_order_time_and_orphan_run_rejected (test_metrics.MissionMetricsTests) ... ok
+test_successful_full_mission (test_metrics.MissionMetricsTests) ... ok
+test_summary_separates_present_and_absent_targets (test_metrics.MissionMetricsTests) ... ok
+test_unmatched_follow_loss_is_retained (test_metrics.MissionMetricsTests) ... ok
+test_invalid_identity_condition_and_edited_schedule (test_trial_planner.PlanTests) ... ok
+test_no_phantom_attempts_and_missing_distinct_from_unknown_outcome (test_trial_planner.PlanTests) ... ok
+test_reject_out_of_plan_or_inconsistent_records (test_trial_planner.PlanTests) ... ok
+test_seeded_block_design_and_counterbalance (test_trial_planner.PlanTests) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 2.226s
+
+OK
+test_actuation_bounds_and_slowdown (test_replay_gate.ReplayTests) ... ok
+test_blind_sector_front_and_turn (test_replay_gate.ReplayTests) ... ok
+test_close_point_overrides_policy_and_latches (test_replay_gate.ReplayTests) ... ok
+test_instruction_and_uniqueness (test_replay_gate.ReplayTests) ... ok
+test_malformed_action_or_scan (test_replay_gate.ReplayTests) ... ok
+test_recorded_instruction_requires_forward_target_and_arrival_evidence (test_replay_gate.ReplayTests) ... ok
+test_time_and_source_faults (test_replay_gate.ReplayTests) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.008s
+
+OK
+test_evaluation_labels_do_not_change_thresholds_and_duplicate_images_fail (test_cup_presence.PresenceTests) ... ok
+test_threshold_calibrated_with_no_false_positives_ties_towards_higher_threshold (test_cup_presence.PresenceTests) ... ok
+test_window_boundaries_and_spatial_overlap (test_cup_presence.PresenceTests) ... ok
+test_strata_and_negative_reserve_are_disjoint_and_order_invariant (test_prepare_coco_cup.SamplingTests) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.007s
+
+OK
+test_only_portable_sources_and_scoped_figure (test_backup.BackupTests) ... ok
+test_verify_detects_content_change (test_backup.BackupTests) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.004s
+
+OK

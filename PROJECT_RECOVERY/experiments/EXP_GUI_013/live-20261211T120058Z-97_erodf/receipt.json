@@ -1,0 +1,32 @@
+{
+  "experiment": "EXP_GUI_013",
+  "mode": "capture-approved",
+  "passed": true,
+  "started_utc": "2026-12-11T12:01:22.036264+00:00",
+  "camera": {
+    "experiment": "EXP_VLA_006",
+    "mode": "capture-approved",
+    "width": 640,
+    "height": 480,
+    "fourcc": "MJPG",
+    "rgb_encoding": "RGB8",
+    "rgb_bytes": 921600,
+    "jpeg_bytes": 22600,
+    "receipt_unix_ns": 1796990483359232508,
+    "jpeg_sha256": "f55d628862eca8be7e0cb52c0a685f3eb9e103bca48a509c2d32d18525ae4713",
+    "rgb8_sha256": "70cdac9c728e2211dc34658c7bfacc533cdbb1ea45f1eefb90bbe7462d995190"
+  },
+  "viewer": {
+    "renderer": "Qt5 offscreen screen grab",
+    "platform": "offscreen",
+    "width": 640,
+    "height": 480,
+    "input_rgb_sha256": "70cdac9c728e2211dc34658c7bfacc533cdbb1ea45f1eefb90bbe7462d995190",
+    "rendered_rgb_sha256": "70cdac9c728e2211dc34658c7bfacc533cdbb1ea45f1eefb90bbe7462d995190",
+    "pixels_match": true,
+    "png_sha256": "8ba4e875e960bd5ba9508903734f153a929c8c8915577a4421d0318c69f7d7a1"
+  },
+  "postcheck_exit": 0,
+  "elapsed_s": 2.009163480001007,
+  "completed_utc": "2026-12-11T12:01:24.045366+00:00"
+}

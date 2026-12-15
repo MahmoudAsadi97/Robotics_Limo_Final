@@ -1,0 +1,58 @@
+[
+  {
+    "scope": "device-resident RGB and cached FP32 instruction embedding to GPU actions",
+    "precision": "fp32",
+    "blocks": [
+      "eager-a",
+      "eager-b"
+    ],
+    "total_calls": 160,
+    "case_count": 8,
+    "agreement_per_block": 8.0,
+    "max_abs_linear_delta_m_s": 0.0,
+    "max_abs_angular_delta_rad_s": 0.0,
+    "first_linear_mae_m_s": 0.0,
+    "first_angular_mae_rad_s": 0.0,
+    "min_horizon_cosine": 1.0,
+    "peak_torch_allocated_mb": null,
+    "bearing_matches_per_block": [
+      4,
+      4
+    ],
+    "latency_mean_ms": 30.588859175,
+    "latency_median_ms": 30.373659,
+    "latency_p90_ms": 32.3128015,
+    "latency_p95_ms": 32.4213088,
+    "latency_p99_ms": 34.10342279999999,
+    "latency_std_ms": 1.215331895604322,
+    "hz": 32.69164091014192
+  },
+  {
+    "scope": "device-resident RGB and cached FP32 instruction embedding to GPU actions",
+    "precision": "tensorrt-fp16",
+    "blocks": [
+      "engine-a",
+      "engine-b"
+    ],
+    "total_calls": 160,
+    "case_count": 8,
+    "agreement_per_block": 8.0,
+    "max_abs_linear_delta_m_s": 0.0006813406944274902,
+    "max_abs_angular_delta_rad_s": 0.0025310516357421875,
+    "first_linear_mae_m_s": 0.00017759576439857483,
+    "first_angular_mae_rad_s": 0.0007474720478057861,
+    "min_horizon_cosine": 0.9999464596061831,
+    "peak_torch_allocated_mb": null,
+    "bearing_matches_per_block": [
+      4,
+      4
+    ],
+    "latency_mean_ms": 5.82254114375,
+    "latency_median_ms": 5.848389,
+    "latency_p90_ms": 6.052159199999999,
+    "latency_p95_ms": 6.0814104,
+    "latency_p99_ms": 6.394912069999999,
+    "latency_std_ms": 0.2333387452694539,
+    "hz": 171.74631751179888
+  }
+]

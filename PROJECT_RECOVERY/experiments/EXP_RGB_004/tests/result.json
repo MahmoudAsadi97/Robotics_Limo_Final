@@ -1,0 +1,31 @@
+{
+  "kind": "software-only linked synthetic camera fixture",
+  "native_sha256": "d4b280e16be0f022d585b28d6fd59623fe9c1f424993e08fc69fa4698ab28950",
+  "hardware_devices_accessed": 0,
+  "cases": {
+    "exact": {
+      "expected_exit": 0,
+      "actual_exit": 0
+    },
+    "lower_tick": {
+      "expected_exit": 0,
+      "actual_exit": 0
+    },
+    "upper_tick": {
+      "expected_exit": 0,
+      "actual_exit": 0
+    },
+    "outside_tolerance": {
+      "expected_exit": 1,
+      "actual_exit": 1
+    },
+    "poll_timeout": {
+      "expected_exit": 1,
+      "actual_exit": 1
+    },
+    "short_frame": {
+      "expected_exit": 1,
+      "actual_exit": 1
+    }
+  }
+}

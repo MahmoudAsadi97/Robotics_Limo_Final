@@ -1,0 +1,82 @@
+[
+  {
+    "scene": "000000004495",
+    "image_url": "https://raw.githubusercontent.com/lightly-ai/coco128_yolo/597a114549f376f20ab93a84f776f588c99163e3/object_detection/images/val2017/000000004495.jpg",
+    "labels_url": "https://raw.githubusercontent.com/lightly-ai/coco128_yolo/597a114549f376f20ab93a84f776f588c99163e3/object_detection/labels/val2017/000000004495.txt",
+    "prompt": "chair",
+    "image_sha256": "cf670ca35fb16e59ecce82eecf9bf1f60d2ee333be81b61c4ea390be2c7e7b2b",
+    "mirrored": false,
+    "annotated_center_x": 0.15855,
+    "expected": "left"
+  },
+  {
+    "scene": "000000004495",
+    "image_url": "https://raw.githubusercontent.com/lightly-ai/coco128_yolo/597a114549f376f20ab93a84f776f588c99163e3/object_detection/images/val2017/000000004495.jpg",
+    "labels_url": "https://raw.githubusercontent.com/lightly-ai/coco128_yolo/597a114549f376f20ab93a84f776f588c99163e3/object_detection/labels/val2017/000000004495.txt",
+    "prompt": "chair",
+    "image_sha256": "cf670ca35fb16e59ecce82eecf9bf1f60d2ee333be81b61c4ea390be2c7e7b2b",
+    "mirrored": true,
+    "annotated_center_x": 0.84145,
+    "expected": "right"
+  },
+  {
+    "scene": "000000004495",
+    "image_url": "https://raw.githubusercontent.com/lightly-ai/coco128_yolo/597a114549f376f20ab93a84f776f588c99163e3/object_detection/images/val2017/000000004495.jpg",
+    "labels_url": "https://raw.githubusercontent.com/lightly-ai/coco128_yolo/597a114549f376f20ab93a84f776f588c99163e3/object_detection/labels/val2017/000000004495.txt",
+    "prompt": "couch",
+    "image_sha256": "cf670ca35fb16e59ecce82eecf9bf1f60d2ee333be81b61c4ea390be2c7e7b2b",
+    "mirrored": false,
+    "annotated_center_x": 0.69946,
+    "expected": "right"
+  },
+  {
+    "scene": "000000004495",
+    "image_url": "https://raw.githubusercontent.com/lightly-ai/coco128_yolo/597a114549f376f20ab93a84f776f588c99163e3/object_detection/images/val2017/000000004495.jpg",
+    "labels_url": "https://raw.githubusercontent.com/lightly-ai/coco128_yolo/597a114549f376f20ab93a84f776f588c99163e3/object_detection/labels/val2017/000000004495.txt",
+    "prompt": "couch",
+    "image_sha256": "cf670ca35fb16e59ecce82eecf9bf1f60d2ee333be81b61c4ea390be2c7e7b2b",
+    "mirrored": true,
+    "annotated_center_x": 0.30054000000000003,
+    "expected": "left"
+  },
+  {
+    "scene": "000000000802",
+    "image_url": "https://raw.githubusercontent.com/lightly-ai/coco128_yolo/597a114549f376f20ab93a84f776f588c99163e3/object_detection/images/val2017/000000000802.jpg",
+    "labels_url": "https://raw.githubusercontent.com/lightly-ai/coco128_yolo/597a114549f376f20ab93a84f776f588c99163e3/object_detection/labels/val2017/000000000802.txt",
+    "prompt": "oven",
+    "image_sha256": "d5b79e7fa716f85ca86f46e5f518da9b6c5e26414925624d76e6476861aec495",
+    "mirrored": false,
+    "annotated_center_x": 0.227264,
+    "expected": "left"
+  },
+  {
+    "scene": "000000000802",
+    "image_url": "https://raw.githubusercontent.com/lightly-ai/coco128_yolo/597a114549f376f20ab93a84f776f588c99163e3/object_detection/images/val2017/000000000802.jpg",
+    "labels_url": "https://raw.githubusercontent.com/lightly-ai/coco128_yolo/597a114549f376f20ab93a84f776f588c99163e3/object_detection/labels/val2017/000000000802.txt",
+    "prompt": "oven",
+    "image_sha256": "d5b79e7fa716f85ca86f46e5f518da9b6c5e26414925624d76e6476861aec495",
+    "mirrored": true,
+    "annotated_center_x": 0.772736,
+    "expected": "right"
+  },
+  {
+    "scene": "000000000802",
+    "image_url": "https://raw.githubusercontent.com/lightly-ai/coco128_yolo/597a114549f376f20ab93a84f776f588c99163e3/object_detection/images/val2017/000000000802.jpg",
+    "labels_url": "https://raw.githubusercontent.com/lightly-ai/coco128_yolo/597a114549f376f20ab93a84f776f588c99163e3/object_detection/labels/val2017/000000000802.txt",
+    "prompt": "refrigerator",
+    "image_sha256": "d5b79e7fa716f85ca86f46e5f518da9b6c5e26414925624d76e6476861aec495",
+    "mirrored": false,
+    "annotated_center_x": 0.77342,
+    "expected": "right"
+  },
+  {
+    "scene": "000000000802",
+    "image_url": "https://raw.githubusercontent.com/lightly-ai/coco128_yolo/597a114549f376f20ab93a84f776f588c99163e3/object_detection/images/val2017/000000000802.jpg",
+    "labels_url": "https://raw.githubusercontent.com/lightly-ai/coco128_yolo/597a114549f376f20ab93a84f776f588c99163e3/object_detection/labels/val2017/000000000802.txt",
+    "prompt": "refrigerator",
+    "image_sha256": "d5b79e7fa716f85ca86f46e5f518da9b6c5e26414925624d76e6476861aec495",
+    "mirrored": true,
+    "annotated_center_x": 0.22658,
+    "expected": "left"
+  }
+]

@@ -1,0 +1,75 @@
+{
+  "label": "LM-003520",
+  "input_sha256": "c450f1563eff0f381ea58f08df2be3c0c0a9d055bcb2cc97230c9cb374660b74",
+  "scans": 101,
+  "slots_per_scan": 430,
+  "scan_stale": 0,
+  "nominal_height_mm": 116,
+  "near": 3686,
+  "inside_outline": 3686,
+  "below_spec": 76,
+  "near_inside_drawn_arc": 3686,
+  "far_inside_drawn_arc": 1745,
+  "drawn_face_rear_arc_deg": [
+    -58.67,
+    58.69
+  ],
+  "drawn_face_offset_mm": 35.11,
+  "median_full_gap_deg": 16.78,
+  "beyond_40cm_gap_deg_min_median_max": [
+    64.62,
+    102.38,
+    106.57
+  ],
+  "rear_10deg_scans_over_40cm": 2,
+  "rear_10deg_scans_three_over_40cm": 0,
+  "rear_10deg_scans_with_close_return": 101,
+  "forward_gap_deg": [
+    6.71,
+    10.91,
+    15.1
+  ],
+  "clustered_returns": [
+    {
+      "degrees": [
+        -179.5,
+        -175
+      ],
+      "scans": 101,
+      "median_mm": 110.0
+    },
+    {
+      "degrees": [
+        -170,
+        -160
+      ],
+      "scans": 101,
+      "median_mm": 56.0
+    },
+    {
+      "degrees": [
+        -145,
+        -138
+      ],
+      "scans": 101,
+      "median_mm": 107.0
+    },
+    {
+      "degrees": [
+        138,
+        145
+      ],
+      "scans": 100,
+      "median_mm": 106.0
+    },
+    {
+      "degrees": [
+        167,
+        170
+      ],
+      "scans": 56,
+      "median_mm": 39.0
+    }
+  ],
+  "nominal_geometry_only": true
+}

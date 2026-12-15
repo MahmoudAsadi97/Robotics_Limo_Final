@@ -1,0 +1,153 @@
+{
+  "experiment": "EXP_SOURCE_017",
+  "mode": "file_only",
+  "passed": true,
+  "dds_publications": 0,
+  "inputs": {
+    "PROJECT_RECOVERY/experiments/EXP_SOURCE_017/replay.py": "f880ba7964e400f1fa4416361f5452adaf73204747e910ef8c78883580aab09e",
+    "code/edge_deploy/lelan_stamped_source.py": "128287be581745dbbeeac35f9af533931584172d0747342818d46a7036ba8aea",
+    "code/edge_deploy/stamped_scan_interlock.py": "141c855cd6d6d8289c5fee5f1e9816fd54bf40c615b40da4811738695c26b4e7",
+    "code/edge_deploy/scan_interlock.py": "c7544dee67cff0057d23a97a08afba63338a6fec4aecad78b06d7b1a7ae255f8",
+    "testing/replay/replay_gate.py": "3889690800ec984bdbd2b1c20c0ead07fe2a31a1667439fe1db0349a2cb33341",
+    "PROJECT_RECOVERY/experiments/EXP_SHADOW_014/evaluate.py": "74ab99ddaa9da294ec86786ce0d279d59efa04a8debaa3c102bc7880e442ba36",
+    "PROJECT_RECOVERY/experiments/EXP_SHADOW_014/test_evaluate.py": "94d2ac960bf21f1892abed6e1290d53d1899de0b27fb19e9d598bd2e180506be",
+    "PROJECT_RECOVERY/config/safety.example.json": "bc1fac73acd5e87f364485879d4663d28b8438262a5770c5d79a93707158c92b",
+    "PROJECT_RECOVERY/experiments/EXP_SHADOW_014/live-20261211T120913Z-f3dsuns4/bundle.json": "84877c66687883255a6cdc4e12ae022654997804ed4062bafb064438eff62a53"
+  },
+  "actual_014_cold": {
+    "intent": null,
+    "vetoes": [
+      "camera_observation_stale_or_future",
+      "scan_stale_or_future",
+      "turn_sweep_unobserved",
+      "observation_expired_or_future_at_handoff",
+      "target_unverified",
+      "authority_snapshot_missing_stale_or_future",
+      "drive_source_authority_unverified",
+      "emergency_stop_active_or_unknown"
+    ],
+    "source_ros_bounds_ns": [
+      1796990973434894585,
+      1796990973434902569
+    ],
+    "source_age_at_handoff_ns": 414357162,
+    "evaluated_monotonic_ns": 12077110933162,
+    "publications": 0
+  },
+  "synthetic_positive": {
+    "intent": {
+      "frame_id": "base_link",
+      "stamp_ns": 1790000001499998500,
+      "original_v4l2_monotonic_ns": 1500000000,
+      "input_rgb_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "components": [
+        0.1,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "vetoes": [],
+    "source_ros_bounds_ns": [
+      1790000001499998500,
+      1790000001500001500
+    ],
+    "source_age_at_handoff_ns": 140000000,
+    "evaluated_monotonic_ns": 1640000000,
+    "publications": 0,
+    "governor": {
+      "decision": "restricted",
+      "reason": "speed_cap",
+      "evaluated_m_s": 0.1,
+      "evaluated_rad_s": 0.0
+    }
+  },
+  "synthetic_015_integration": {
+    "first_arm_ros_ns": 1790000001490000001,
+    "generated_source_ros_stamp_ns": 1790000001499998500,
+    "delayed_arm_ros_ns": 1790000001570000000,
+    "handoff_ros_ns": 1790000001640000000,
+    "observed_source_stamp_crossed_later_arm": false,
+    "source_offer": [
+      0.1,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "synthetic_monitor_response": [
+      0.04,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "delayed_offer": null,
+    "delayed_stop_vector": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "negative_controls": [
+    {
+      "case": "unknown_v4l2_clock",
+      "matched_veto": "invalid_camera_source_clock"
+    },
+    {
+      "case": "clock_step",
+      "matched_veto": "clock_bridge_uncertain"
+    },
+    {
+      "case": "frame_digest_mismatch",
+      "matched_veto": "policy_frame_or_timing_unverified"
+    },
+    {
+      "case": "wrong_checkpoint",
+      "matched_veto": "policy_frame_or_timing_unverified"
+    },
+    {
+      "case": "delayed_sender",
+      "matched_veto": "observation_expired_or_future_at_handoff"
+    },
+    {
+      "case": "wrong_target_frame",
+      "matched_veto": "target_unverified"
+    },
+    {
+      "case": "absent_target",
+      "matched_veto": "target_missing"
+    },
+    {
+      "case": "ambiguous_target",
+      "matched_veto": "target_ambiguous"
+    },
+    {
+      "case": "absent_authority",
+      "matched_veto": "drive_source_authority_unverified"
+    },
+    {
+      "case": "stale_authority",
+      "matched_veto": "authority_snapshot_missing_stale_or_future"
+    },
+    {
+      "case": "active_estop",
+      "matched_veto": "emergency_stop_active_or_unknown"
+    },
+    {
+      "case": "turn_blind_area",
+      "matched_veto": "turn_sweep_unobserved"
+    },
+    {
+      "case": "fixture_provenance_cannot_enter_physical_mode",
+      "matched_veto": "wrong_mode_or_regressed_handoff_clock"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "cases": 8,
+  "precision": "FP32 text / FP16-enabled TensorRT head",
+  "checkpoint_sha256": "654fa4f4c26f01f1c99451c1d1ed3ef9f2a470f065cf1c3681b73673963f8a48",
+  "engine_sha256": "a96727c4667b6ec8c1fc2c0f84d75ed788def1e5e6bb90e19ca1a282fe1d91d0",
+  "cases_sha256": "89536f3aa85b238c3e690d7ec1ea3f1c8db2bf408ae390101b926371ceac1a2d",
+  "cache_hits": 4,
+  "bearing_matches": 4
+}

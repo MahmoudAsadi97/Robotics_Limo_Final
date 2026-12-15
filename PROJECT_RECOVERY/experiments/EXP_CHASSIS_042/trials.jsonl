@@ -1,0 +1,4 @@
+{"test": "isolated PTY", "odom_samples": 99, "simulated_x_m": 0.05369434356689453, "requested_m_s": 0.18, "limited_m_s": 0.1, "zero_packet_after_s": 0.54942236900024, "hardware_verified": false}
+{"test": "isolated PTY", "odom_samples": 103, "simulated_x_m": 0.04991075992584229, "requested_m_s": 0.18, "limited_m_s": 0.1, "zero_packet_after_s": 0.5566094290006731, "hardware_verified": false}
+{"test": "isolated PTY", "odom_samples": 102, "simulated_x_m": 0.04948244094848633, "requested_m_s": 0.18, "limited_m_s": 0.1, "zero_packet_after_s": 0.5524768710001808, "hardware_verified": false}
+{"test": "isolated PTY", "odom_samples": 100, "simulated_x_m": 0.053877282142639156, "requested_m_s": 0.18, "limited_m_s": 0.1, "zero_packet_after_s": 0.551529094000216, "hardware_verified": false}

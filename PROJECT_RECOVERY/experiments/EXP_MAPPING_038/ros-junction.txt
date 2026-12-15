@@ -1,0 +1,74 @@
+{"event": "stationary_check", "wall_utc_ns": 1797247366030060380, "remaining_s": 10}
+{"event": "stationary_check", "wall_utc_ns": 1797247367018380421, "remaining_s": 9}
+{"event": "stationary_check", "wall_utc_ns": 1797247368027800107, "remaining_s": 8}
+{"event": "stationary_check", "wall_utc_ns": 1797247369018351815, "remaining_s": 7}
+{"event": "stationary_check", "wall_utc_ns": 1797247370018282207, "remaining_s": 6}
+{"event": "stationary_check", "wall_utc_ns": 1797247371028051558, "remaining_s": 5}
+{"event": "stationary_check", "wall_utc_ns": 1797247372030226578, "remaining_s": 4}
+{"event": "stationary_check", "wall_utc_ns": 1797247373026256806, "remaining_s": 3}
+{"event": "stationary_check", "wall_utc_ns": 1797247374019458492, "remaining_s": 2}
+{"event": "stationary_check", "wall_utc_ns": 1797247375017784775, "remaining_s": 1}
+{"event": "stationary_complete", "wall_utc_ns": 1797247376029189784, "elapsed_s": 10.011453658999926}
+{"event": "home_saved", "wall_utc_ns": 1797247376030011326, "pose": [0.0, 0.0, 0.0], "target": "my backpack"}
+{"event": "searching", "wall_utc_ns": 1797247376030136420, "target": "my backpack", "viewpoint": 0}
+{"event": "scanning", "wall_utc_ns": 1797247376091527686, "step": 1, "viewpoint": 0}
+{"event": "scanning", "wall_utc_ns": 1797247376210710821, "step": 2, "viewpoint": 0}
+{"event": "scanning", "wall_utc_ns": 1797247376332053512, "step": 3, "viewpoint": 0}
+{"event": "scanning", "wall_utc_ns": 1797247376452114607, "step": 4, "viewpoint": 0}
+{"event": "scanning", "wall_utc_ns": 1797247376584603864, "step": 5, "viewpoint": 0}
+{"event": "scanning", "wall_utc_ns": 1797247376730769563, "step": 6, "viewpoint": 0}
+{"event": "scanning", "wall_utc_ns": 1797247376852245092, "step": 7, "viewpoint": 0}
+{"event": "exploring", "wall_utc_ns": 1797247376998255265, "goal": [0.55, 0.0, 0.0]}
+{"event": "searching", "wall_utc_ns": 1797247377171131640, "target": "my backpack", "viewpoint": 1}
+{"event": "scanning", "wall_utc_ns": 1797247377251952447, "step": 1, "viewpoint": 1}
+{"event": "scanning", "wall_utc_ns": 1797247377385320109, "step": 2, "viewpoint": 1}
+{"event": "scanning", "wall_utc_ns": 1797247377532062376, "step": 3, "viewpoint": 1}
+{"event": "scanning", "wall_utc_ns": 1797247377652376952, "step": 4, "viewpoint": 1}
+{"event": "scanning", "wall_utc_ns": 1797247377785976112, "step": 5, "viewpoint": 1}
+{"event": "scanning", "wall_utc_ns": 1797247377892969078, "step": 6, "viewpoint": 1}
+{"event": "scanning", "wall_utc_ns": 1797247378011425839, "step": 7, "viewpoint": 1}
+{"event": "exploring", "wall_utc_ns": 1797247378150529476, "goal": [1.4, 0.0, 0.0]}
+{"event": "searching", "wall_utc_ns": 1797247378370272885, "target": "my backpack", "viewpoint": 2}
+{"event": "scanning", "wall_utc_ns": 1797247378451880094, "step": 1, "viewpoint": 2}
+{"event": "scanning", "wall_utc_ns": 1797247378585388943, "step": 2, "viewpoint": 2}
+{"event": "scanning", "wall_utc_ns": 1797247378735255703, "step": 3, "viewpoint": 2}
+{"event": "scanning", "wall_utc_ns": 1797247378853450434, "step": 4, "viewpoint": 2}
+{"event": "scanning", "wall_utc_ns": 1797247378983679994, "step": 5, "viewpoint": 2}
+{"event": "scanning", "wall_utc_ns": 1797247379133361142, "step": 6, "viewpoint": 2}
+{"event": "confirming_target", "wall_utc_ns": 1797247379255606906, "target_xy": [1.3999999999999992, -1.6000000000000005]}
+{"event": "approaching", "wall_utc_ns": 1797247379336589572, "goal": [1.3999999999999995, -0.9500000000000005, -1.570796326794897]}
+{"event": "target_reached", "wall_utc_ns": 1797247379654609371, "target": "my backpack", "pose": [1.3999999999999995, -0.9500000000000005, -1.570796326794897], "range_m": 0.65}
+{"event": "search_complete", "wall_utc_ns": 1797247379654835462, "outcome": "found"}
+{"event": "returning_home", "wall_utc_ns": 1797247379655888887, "goal": [1.4, 0.0, 0.0]}
+{"event": "returning_home", "wall_utc_ns": 1797247379777145548, "goal": [0.55, 0.0, 0.0]}
+{"event": "returning_home", "wall_utc_ns": 1797247379968809154, "goal": [0.0, 0.0, 0.0]}
+{"event": "returned_home", "wall_utc_ns": 1797247380171676571, "outcome": "found", "pose": [0.0, 0.0, 0.0], "error_m": 0.0}
+{"initial_known_cells": 1639, "final_known_cells": 2927}
+{"first_goal_after_s": 10.082219441000234}
+{"layout": "junction", "target": "my backpack"}
+{"fixture": "private ROS actions, ideal pose updates", "rotations_rad": [0.7853981852531433, 0.7853981852531433, 0.7853981852531433, 0.7853981852531433, 0.7853981852531433, 0.7853981852531433, 0.7853981852531433, 0.7853981852531433, 0.7853981852531433, 0.7853981852531433, 0.7853981852531433, 0.7853981852531433, 0.7853981852531433, 0.7853981852531433, 0.7853981852531433, 0.7853981852531433, 0.7853981852531433, 0.7853981852531433, 0.7853981852531433, 0.7853981852531433], "navigation_goals": [[0.55, 0.0, 0.0], [1.4, 0.0, 0.0], [1.3999999999999995, -0.9500000000000005, -1.570796326794897], [1.4, 0.0, 0.0], [0.55, 0.0, 0.0], [0.0, 0.0, 0.0]], "physical_wheel_commands": 0}
+{"event": "stationary_check", "wall_utc_ns": 1797247380183587970, "remaining_s": 10}
+{"event": "stationary_check", "wall_utc_ns": 1797247381181884462, "remaining_s": 9}
+{"event": "stationary_check", "wall_utc_ns": 1797247382180891360, "remaining_s": 8}
+{"event": "stationary_check", "wall_utc_ns": 1797247383185966610, "remaining_s": 7}
+{"event": "stationary_check", "wall_utc_ns": 1797247384180624265, "remaining_s": 6}
+{"event": "stationary_check", "wall_utc_ns": 1797247385180906890, "remaining_s": 5}
+{"event": "stationary_check", "wall_utc_ns": 1797247386181234324, "remaining_s": 4}
+{"event": "stationary_check", "wall_utc_ns": 1797247387180934184, "remaining_s": 3}
+{"event": "stationary_check", "wall_utc_ns": 1797247388181401446, "remaining_s": 2}
+{"event": "stationary_check", "wall_utc_ns": 1797247389182055315, "remaining_s": 1}
+{"event": "stationary_complete", "wall_utc_ns": 1797247390180868659, "elapsed_s": 10.000437314999544}
+{"event": "home_saved", "wall_utc_ns": 1797247390181587284, "pose": [0.0, 0.0, 0.0], "target": "my backpack"}
+{"event": "searching", "wall_utc_ns": 1797247390181724826, "target": "my backpack", "viewpoint": 0}
+{"event": "scanning", "wall_utc_ns": 1797247390252090661, "step": 1, "viewpoint": 0}
+{"event": "scanning", "wall_utc_ns": 1797247390382213809, "step": 2, "viewpoint": 0}
+{"event": "scanning", "wall_utc_ns": 1797247390492113145, "step": 3, "viewpoint": 0}
+{"event": "scanning", "wall_utc_ns": 1797247390614073293, "step": 4, "viewpoint": 0}
+{"event": "scanning", "wall_utc_ns": 1797247390731859329, "step": 5, "viewpoint": 0}
+{"event": "scanning", "wall_utc_ns": 1797247390851492266, "step": 6, "viewpoint": 0}
+{"event": "scanning", "wall_utc_ns": 1797247390988007197, "step": 7, "viewpoint": 0}
+{"event": "exploring", "wall_utc_ns": 1797247391154457327, "goal": [0.85, 0.0, 0.0]}
+{"event": "stopped", "wall_utc_ns": 1797247391401105967, "remote_estop_requested": true, "action_cancel_acknowledged": true}
+{"fault": "live map closed the active corridor", "active_navigation_cancelled": true, "remote_stop_received": true}
+{"event": "stopped", "wall_utc_ns": 1797247391476441308, "remote_estop_requested": true, "action_cancel_acknowledged": false}
+{"fault": "lidar_stop", "additional_motion_goals": 0, "remote_stop_received": true}

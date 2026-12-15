@@ -1,0 +1,41 @@
+{
+  "id": "EXP_PRESENCE_20261211_CUP",
+  "local_date": "2026-12-11",
+  "host": "limo003367",
+  "phase": [
+    5,
+    9
+  ],
+  "base_git_commit": "2c283be2e0b202f9082fa290ce66c932dfc38791",
+  "branch": "Mahmoud_Dev",
+  "physical": false,
+  "inference_provider": "CPUExecutionProvider",
+  "cpu_limits": "ORT intra 2 / inter 1 sequential, OpenCV/OpenBLAS/OMP threads 1, supplementary reserve pinned to cores 0\u20131",
+  "model_sha256": "43449de95b7c7ccf81203966c61f482c57e9c3e40982603af84bd728e08be5bc",
+  "model_name": "archived YOLO26n ONNX at 320 square input",
+  "model_source_member": "Labo_ROS_Mahmoud_Tofa_Oscar/saved_image_test/detector.onnx",
+  "archive_url": "https://s3.amazonaws.com/images.cocodataset.org/annotations/annotations_trainval2017.zip",
+  "annotations_zip_sha256": "113a836d90195ee1f884e704da6304dfaaecff1f023f49b6ca93c4aaae470268",
+  "annotation_sha256": "e8c7f7908f1d7278341fae127d0da654f102f11bd7b21d8aeefa635b8c810b6f",
+  "external_directory": "/home/student/.local/share/limo-coco-presence.ehGhrdQJ",
+  "initial_coco_images": 96,
+  "additional_coco_images": 96,
+  "robot_images": 8,
+  "model_calls": 1467,
+  "source_sha256": {
+    "test_cup_presence.py": "912876614cd2ebfe89b3dd5d33f0038a198a110d04e7467a0bfb8c897ec8fcfd",
+    "inspect_presence_errors.py": "70c4d8c4ccecb8001e909a9afbb86a60ab43c26cfc9a524cab47cf669e485586",
+    "test_prepare_coco_cup.py": "ca8ee30135d058c57318b8b46deb72416eeba77659026194338fd5707e19940a",
+    "cup_presence.py": "cdf016f8d9257459ba55c170b9310f55ca2c9ebfd6eb78e1abd9e7898331cc56",
+    "prepare_coco_cup.py": "831e1d355aa843f7cea3302321b82f4da9a1340c1f21c170a728d429716d22bf"
+  },
+  "evidence_sha256": {
+    "coco_manifest.json": "3447db7cf1e77684c2a3d15236b1a83660ac57693a662d597943f591fc1f43a1",
+    "reserve_manifest.json": "03a9bf7494218722022421c0ed2c39ee9f04c1ea2a7b9e5fa7dd5b5390a63db5",
+    "run/metrics.json": "92bce5a5df9cfa283bf90aff41c75787899c6d3e36a3cbbe829460d603d8f85f",
+    "run/scores.jsonl": "efb55ab19ea2b1c3331080e744bc2cb1a10a1c7c51d4ef75fabc00160523959c",
+    "reserve/metrics.json": "3e08e5b3b21b3bdbaa918e9bf71530931de64c76508f35cd480f6c5c6fb59574",
+    "reserve/scores.jsonl": "d153cbb66ce47324274974a23219e5bc653b051db5dca3fbd8a4e653c2e21816",
+    "reserve/false_admissions.json": "784b392a6fbc3d1833d4530a508e86d5f096afb36faaa14ecb7a31f55dd9ea1f"
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "text_format": "checkpoint",
+  "source_sha256": "654fa4f4c26f01f1c99451c1d1ed3ef9f2a470f065cf1c3681b73673963f8a48",
+  "engine_sha256": "a96727c4667b6ec8c1fc2c0f84d75ed788def1e5e6bb90e19ca1a282fe1d91d0",
+  "source_bytes": 453508920,
+  "engine_bytes": 54315010,
+  "static_context_requirement_bytes": 7033344,
+  "reference_sha256": "703127b1307ccdd53dcc09b7bbf6c82e5dce4a057c7cebce296550e29c4e33ef",
+  "case_file_sha256": "89536f3aa85b238c3e690d7ec1ea3f1c8db2bf408ae390101b926371ceac1a2d",
+  "torch": "2.2.0",
+  "tensorrt": "8.5.2.2",
+  "cuda": "11.4",
+  "hardware": "Orin",
+  "allocator_self_check_bytes": 8388608,
+  "intercepted_trt_allocations": 7,
+  "resize_requests": 0,
+  "allocator_errors": [],
+  "trt_allocations_remaining": 0,
+  "initialization_s": 11.359529671000018,
+  "cache_hits": 4,
+  "cases": 8,
+  "max_abs_action_delta": [
+    0.0,
+    0.0
+  ],
+  "bearing_parity": true,
+  "passed": true,
+  "snapshots": [
+    {
+      "stage": "before_load",
+      "torch_allocated": 0,
+      "torch_peak_allocated": 0,
+      "torch_reserved": 0,
+      "torch_peak_reserved": 0,
+      "trt_requested": 0,
+      "trt_peak_requested": 0
+    },
+    {
+      "stage": "loaded",
+      "torch_allocated": 669298176,
+      "torch_peak_allocated": 669298176,
+      "torch_reserved": 719323136,
+      "torch_peak_reserved": 719323136,
+      "trt_requested": 60645892,
+      "trt_peak_requested": 60645892
+    },
+    {
+      "stage": "case_0",
+      "torch_allocated": 678108672,
+      "torch_peak_allocated": 680630272,
+      "torch_reserved": 742391808,
+      "torch_peak_reserved": 742391808,
+      "trt_requested": 60645892,
+      "trt_peak_requested": 60645892
+    },
+    {
+      "stage": "case_1",
+      "torch_allocated": 678108672,
+      "torch_peak_allocated": 680630272,
+      "torch_reserved": 742391808,
+      "torch_peak_reserved": 742391808,
+      "trt_requested": 60645892,
+      "trt_peak_requested": 60645892
+    },
+    {
+      "stage": "case_2",
+      "torch_allocated": 678108672,
+      "torch_peak_allocated": 680632320,
+      "torch_reserved": 742391808,
+      "torch_peak_reserved": 742391808,
+      "trt_requested": 60645892,
+      "trt_peak_requested": 60645892
+    },
+    {
+      "stage": "case_3",
+      "torch_allocated": 678108672,
+      "torch_peak_allocated": 680632320,
+      "torch_reserved": 742391808,
+      "torch_peak_reserved": 742391808,
+      "trt_requested": 60645892,
+      "trt_peak_requested": 60645892
+    },
+    {
+      "stage": "case_4",
+      "torch_allocated": 678108672,
+      "torch_peak_allocated": 680632320,
+      "torch_reserved": 742391808,
+      "torch_peak_reserved": 742391808,
+      "trt_requested": 60645892,
+      "trt_peak_requested": 60645892
+    },
+    {
+      "stage": "case_5",
+      "torch_allocated": 678108672,
+      "torch_peak_allocated": 680632320,
+      "torch_reserved": 742391808,
+      "torch_peak_reserved": 742391808,
+      "trt_requested": 60645892,
+      "trt_peak_requested": 60645892
+    },
+    {
+      "stage": "case_6",
+      "torch_allocated": 678108672,
+      "torch_peak_allocated": 680632320,
+      "torch_reserved": 742391808,
+      "torch_peak_reserved": 742391808,
+      "trt_requested": 60645892,
+      "trt_peak_requested": 60645892
+    },
+    {
+      "stage": "case_7",
+      "torch_allocated": 678108672,
+      "torch_peak_allocated": 680632320,
+      "torch_reserved": 742391808,
+      "torch_peak_reserved": 742391808,
+      "trt_requested": 60645892,
+      "trt_peak_requested": 60645892
+    },
+    {
+      "stage": "released",
+      "torch_allocated": 8519680,
+      "torch_peak_allocated": 680632320,
+      "torch_reserved": 742391808,
+      "torch_peak_reserved": 742391808,
+      "trt_requested": 0,
+      "trt_peak_requested": 60645892
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "experiment": "EXP_SCAN_WIDTH_023",
+  "checks": {
+    "host": true,
+    "camera": true,
+    "camera_free": true,
+    "scanner_free": true,
+    "scanner": true,
+    "controllers": true,
+    "images": true,
+    "workspace": true
+  },
+  "checked_utc": "2026-12-11T13:07:17.382669+00:00",
+  "host": "limo003367",
+  "authorization": "standing stationary instruction following EXP_GUI_013",
+  "procedure_sha256": "f127528a1578ef7200c998912c86d9e15b6b004a2a38a3c9c35759efc148662f"
+}

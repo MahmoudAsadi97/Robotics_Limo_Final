@@ -1,0 +1,4 @@
+run_id,config,scenario,expected_class,start_x,start_y,return_x,return_y,object_x,object_y,estimated_x,estimated_y,stop_x,stop_y,guide_completed,collision,takeover,safety_log_complete
+synthetic-full,synthetic,full,bottle,0,0,0.06,0.08,4,3,4.12,3.16,3.70,3,1,0,0,1
+synthetic-absent,synthetic,absent,chair,1,1,1.10,1,,,,,,,,0,0,1
+synthetic-keep,synthetic,keep_up,cup,0,0,0.10,0,2,1,2.1,1,2.30,1,1,0,0,1

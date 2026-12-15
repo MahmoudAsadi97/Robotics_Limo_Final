@@ -1,0 +1,13 @@
+{
+  "base": "2c283be2e0b202f9082fa290ce66c932dfc38791",
+  "files_sha256": {
+    "code/demonstrations/prepare.py": "bb085abfecd00bdfea06d73a23fb1e1e78f2f1f913390a4c41baf8e1dd28229b",
+    "code/demonstrations/finetune.py": "4141059e3e11fad5abd70cefc496d6641ab529dad2119845666c5a6a9393bded",
+    "code/demonstrations/evaluate_actions.py": "a0af2f1c5053100913bf024731fc9faab8c7f587c487472288dac3f53e0f220b",
+    "code/edge_benchmark/lelan_baseline.py": "5211c486976677e6875deef3bf7ef846974f8acffc248a4c2c3138a05afd58de"
+  },
+  "external_snapshot": "/home/student/.local/share/limo-mask-fit.0jbkuvf7/source",
+  "external_run": "/home/student/.local/share/limo-mask-fit.0jbkuvf7/fit",
+  "external_dataset": "/home/student/.local/share/limo-synthetic-tail.lr773cfz/masked",
+  "image": "sha256:b1b713d9c0dcdb03d25a6fbe79c302f31257fe4301edccc5e8251a7cfe55b305"
+}

@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/home/student/limo_nav_mahmoud_session/PROJECT_RECOVERY/experiments/EXP_SCAN_WIDTH_023/scan_claim.py", line 31, in <module>
+    claim(sys.argv[1])
+  File "/home/student/limo_nav_mahmoud_session/PROJECT_RECOVERY/experiments/EXP_SCAN_WIDTH_023/scan_claim.py", line 18, in claim
+    inspect = runpy.run_path(str(HERE.parent / 'EXP_SHADOW_014/run.py'))['inspect_host']
+  File "/usr/lib/python3.8/runpy.py", line 265, in run_path
+    return _run_module_code(code, init_globals, run_name,
+  File "/usr/lib/python3.8/runpy.py", line 97, in _run_module_code
+    _run_code(code, mod_globals, init_globals,
+  File "/usr/lib/python3.8/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "/home/student/limo_nav_mahmoud_session/PROJECT_RECOVERY/experiments/EXP_SHADOW_014/run.py", line 13, in <module>
+    from evaluate import evaluate
+ModuleNotFoundError: No module named 'evaluate'

@@ -1,0 +1,11 @@
+{
+  "prompt": "Approach the cup.",
+  "source_image_sha256": "8ff74c1bd475871e81ba0d4199e80de3eed46cef6fc25c2af4b2369b58007f9c",
+  "rgb_sha256": "68d325ad2d35aad6c0ce83521bc70232549c6a20b91680c6377afba5fa6ca802",
+  "model_sha256": "43449de95b7c7ccf81203966c61f482c57e9c3e40982603af84bd728e08be5bc",
+  "candidates": [],
+  "target_status": "target_missing",
+  "selected": null,
+  "policy": null,
+  "command_publications": 0
+}

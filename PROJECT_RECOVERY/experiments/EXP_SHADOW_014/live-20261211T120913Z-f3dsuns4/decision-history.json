@@ -1,0 +1,1 @@
+[{"decision_monotonic_ns":12077110933162,"available_rows":17,"numeric_time_checks_passed":false,"vetoes":["camera_observation_stale_or_future","scan_stale_or_future","target_unverified","drive_source_authority_unverified","emergency_stop_state_unknown","turn_sweep_unobserved"]}]

@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LIMO · Hallway monitor</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#14243b;background:white;font:14px/1.45 system-ui,sans-serif;--blue:#1959d1;--line:#dfe6ee;--sub:#576980}
+main,header{width:min(1440px,96%);margin:auto}header,.row,.title,.tools,form{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{height:74px;border-bottom:1px solid var(--line);margin-bottom:20px}header b{font-size:20px;letter-spacing:-.7px}header svg{background:#164fcb;border-radius:11px;padding:6px}
+.spacer{flex:1}.muted,small{color:var(--sub)}small{font-size:12px}strong,.num{font-variant-numeric:tabular-nums}h1,h2,p{margin:0}h1{font-size:23px;letter-spacing:-.65px}h2{font-size:16px;letter-spacing:-.28px}
+.badge{font-size:12px;font-weight:650;padding:5px 10px;border-radius:7px;background:#eef3fb;color:#405574}.good{color:#05765f;background:#e4f8ef}.warn{color:#944106;background:#fff2d6}
+button,input,select{font:inherit;color:inherit;min-height:36px;border-radius:8px;border:1px solid #d5deea;background:white;padding:7px 12px}
+button{cursor:pointer;font-weight:600;font-size:13px}button:hover{background:#eef4fc}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #98bfff}button.primary{color:white;background:var(--blue);border-color:var(--blue)}button:disabled{opacity:.5;cursor:default}
+.tools{margin:0 0 16px}.tools form{gap:7px}input[type=text]{min-width:215px}input[type=range]{width:105px;min-height:20px;accent-color:var(--blue);padding:0;vertical-align:middle}
+.grid{display:grid;grid-template-columns:1.16fr 1fr;gap:18px}article{min-width:0;border:1px solid var(--line);border-radius:16px;box-shadow:0 3px 12px #203b5a06;overflow:hidden}
+.title{padding:14px 18px;min-height:63px}.stage{position:relative;margin:0 15px;border-radius:10px;overflow:hidden;background:#f2f6fb;display:grid;place-items:center}
+#frameNote{bottom:12px}#image{width:100%;display:block}.note{position:absolute;background:#172b44db;color:#fff;padding:6px 12px;border-radius:6px;font-size:13px;max-width:90%}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);padding:17px 4px;gap:2px}.stats div{padding:0 14px;border-right:1px solid var(--line)}.stats div:last-child{border:0}.stats strong{font-size:clamp(16px,1.45vw,22px);display:block;letter-spacing:-.5px;margin-top:3px}
+#spatial{display:flex;flex-direction:column}.tabs{display:flex;margin:0 15px 10px;gap:4px;padding:4px;background:#f0f4f9;border-radius:10px}.tabs button{border:0;background:transparent;flex:1;color:#546781;padding:6px;min-height:30px}
+.tabs button[aria-pressed=true]{color:var(--blue);background:white;box-shadow:0 1px 5px #172f5420}
+.mapholder{flex:1;min-height:290px;background:#f7fafe}#map{position:absolute;width:100%;height:100%;inset:0}.foot{padding:11px 17px;color:var(--sub);font-size:12px}
+#alerts{margin:12px 0}.bottom{margin-top:18px;margin-bottom:12px}.strip{padding:0 18px 16px}#trend{width:100%;height:54px}.markers{display:flex;gap:14px;align-items:center;flex-wrap:wrap}#rows{margin:10px 0 0;padding:0;list-style:none}li{display:flex;align-items:center;gap:12px;padding:9px 0;border-top:1px solid var(--line);font-size:13px}
+#mode{letter-spacing:.3px}#nav .stats{padding-top:2px}#nav p{padding:0 18px 14px}.compact{font-size:12px}.tip{font-size:12px;margin:12px 0 28px;color:var(--sub)}
+@media(max-width:930px){.grid{grid-template-columns:1fr}.mapholder{min-height:350px}.tools form{flex:1}header{height:auto;min-height:66px;padding:10px 0}.stats div{padding:0 7px}.stats strong{font-size:16px}.title{padding:12px}.tools{gap:10px}.tools input[type=text]{min-width:140px;width:50%;flex:1}.stage{margin:0 9px}}
+@media(max-width:510px){.stats{grid-template-columns:1fr 1fr;row-gap:12px}.stats div:nth-child(even){border:0}#host{display:none}.tabs button{font-size:12px}header{gap:7px}form{min-width:100%}.foot{padding:10px}.title{gap:8px}}
+#checkPanel{margin:0 0 12px;padding:10px 14px;border:1px solid #d5e3fc;background:#f3f8ff;border-radius:10px}
+#checkPanel.blocked{background:#fff8eb;color:#754002;border-color:#f6dfa9}
+#checkPanel summary{cursor:pointer;font-weight:650}#checkPanel ul{margin:8px 0;padding-left:22px;max-height:none;list-style:disc}
+#stopPanel{position:sticky;top:0;z-index:10;background:white;padding:10px 0;border-bottom:1px solid #ecd2d2}
+#stopMission{background:#b91c1c;color:white;border:0;font-weight:800;margin-right:12px}
+#stopNote{color:#861b1b}
+</style>
+<header><svg width="38" height="38" viewBox="0 0 26 26" fill="none" stroke="white" stroke-width="2.1" stroke-linejoin="round"><path d="M13 2 24 23 13 18 2 23Z"/><path d="M13 10v7"/></svg><b>LIMO <span style="color:#1959d1">NAV</span></b><span id="host" class="muted"></span><span class="spacer"></span><span id="mode" class="badge">Connecting</span><strong id="clock"></strong></header>
+<main>
+<section id="stopPanel" hidden><button type="button" id="stopMission">■ STOP MISSION</button><label id="capPanel" hidden>Forward limit
+<select id="cap" aria-label="Forward speed limit in metres per second">
+<option value="50">0.05 m/s</option><option value="60">0.06 m/s</option>
+<option value="70">0.07 m/s</option><option value="80">0.08 m/s</option>
+<option value="90">0.09 m/s</option><option value="100">0.10 m/s</option></select></label>
+<strong id="capResult" role="status"></strong> <strong id="stopNote" role="status"></strong>
+<span id="panelStatus" class="badge" hidden></span></section>
+<section class="tools"><h1>Hallway monitor</h1><span class="spacer"></span>
+<form id="search"><label for="target">Find</label><input id="target" type="text" value="black box" maxlength="48" required><button class="primary">Apply target</button></form>
+<label>Display min score <input id="cut" type="range" min="5" max="90" value="10" step="1"> <strong id="level">0.10</strong></label></section>
+<details id="checkPanel" hidden><summary id="checkStatus"></summary><p id="checkNote"></p><ul id="checkList"></ul></details>
+<div id="alerts" class="badge warn" hidden></div>
+<div class="grid">
+<article>
+<div class="title"><h2>Detection camera</h2><span class="badge" id="health">Waiting</span><span class="spacer"></span><button id="freeze" disabled>Freeze</button><button id="save" disabled>Save PNG</button></div>
+<div class="stage"><canvas id="image" width="640" height="480"></canvas><div class="note" id="frameNote">Waiting for the first frame</div></div>
+<div class="stats"><div><small>Model score</small><strong id="score">—</strong></div><div><small>Surface range</small><strong id="distance">—</strong></div><div><small>Frame age</small><strong id="age">—</strong></div><div><small>Inference + I/O</small><strong id="latency">—</strong></div></div>
+<div class="foot" id="filterNote" hidden></div>
+</article>
+<article id="spatial">
+<div class="title"><h2>Spatial view</h2><span class="badge" id="scanState">Waiting</span><span class="spacer"></span><select id="scale" aria-label="View radius"><option value="2">2 m radius</option><option value="4" selected>4 m radius</option><option value="8">8 m radius</option></select></div>
+<div class="tabs" id="tabs"><button aria-pressed="true">LiDAR</button><button>Targets</button><button>Room map</button><button>Travel</button></div>
+<div class="stage mapholder"><canvas id="map"></canvas><div id="mapNote" class="note" hidden></div></div>
+<div class="foot" id="legend">Scanner coordinates · Forward is up</div>
+</article>
+</div>
+<div class="grid bottom">
+<article><div class="title"><h2 id="query">Black box</h2><span id="count" class="badge"></span><span class="spacer"></span><small>Best score · last 90 frames</small></div>
+<div class="strip"><canvas id="trend"></canvas><ul id="rows"></ul><small>Scores are model outputs, not probabilities. Amber marks competing labels. Range uses registered depth from the camera.</small></div></article>
+<article id="nav"><div class="title"><h2>Navigation</h2><span class="badge" id="mission">Waiting</span><span class="spacer"></span><small id="odom"></small></div>
+<div class="stats"><div><small>Speed</small><strong id="speed">—</strong></div><div><small>Yaw rate</small><strong id="yaw">—</strong></div><div><small>Path poses</small><strong id="poses">—</strong></div><div><small>Front return</small><strong id="front">—</strong></div></div>
+<div id="directions" class="strip" hidden>
+  <div class="row"><span id="aheadCheck" class="badge"></span><span id="turnCheck" class="badge"></span><span class="badge">Reverse disabled</span></div>
+  <small id="pairNote"></small>
+</div>
+<p class="muted" id="navNote"></p><p><button id="export">Export readings</button> <button id="clear">Clear history</button></p></article>
+</div>
+<div class="tip">Freezing the screen does not pause hardware. A stale sample is historical. Unobserved space is unknown.</div>
+</main>
+<script>
+const $=id=>document.getElementById(id), txt=(id,v)=>$(id).textContent=v, ctx=id=>$(id).getContext('2d');
+const units=(x,n,u)=>Number.isFinite(x)?x.toFixed(n)+u:'—', age=t=>t<1?Math.round(t*1000)+' ms':t.toFixed(1)+' s';
+const badge=(id,s,kind='')=>{txt(id,s);$(id).className='badge '+kind};
+function note(id,s){txt(id,s);$(id).hidden=!s}
+let tab=0, frozen=false, online=false, state=null, frame=null, room=null, gen=0, history=[], trace=[], seen='', lastOdom='', localError='';
+let stopPending=false,stopResult='',lastStopStatus='';
+function showStop(status){
+ if(!status)return;
+ $('stopPanel').hidden=false;
+ if(status!==lastStopStatus && !stopPending)stopResult='';
+ lastStopStatus=status;
+ if(status==='requested')stopResult='Stop requested. Verify motion has stopped locally.';
+ $('stopNote').textContent=stopPending?'Sending stop request…':stopResult||
+  (status==='available'?'Software stop only · Keep the physical stop within reach':'No supervised mission linked · Use physical stop');
+}
+$('stopMission').onclick=async()=>{
+ stopPending=true;showStop('available');
+ const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),1200);
+ try{
+  const r=await fetch('/stop',{method:'POST',headers:{'X-Limo':'viewer'},signal:controller.signal});
+  if(!r.ok||!(await r.json()).requested)throw Error();
+  stopResult='Stop requested. Verify motion has stopped locally.';
+ }catch(e){stopResult='Stop unconfirmed · Use physical stop now';}
+ finally{clearTimeout(timer);stopPending=false;$('stopNote').textContent=stopResult}
+};
+function download(url,name){const a=document.createElement('a');a.href=url;a.download=name;a.click()}
+function wipe(){history=[];seen='';trace=[];lastOdom=''}
+$('clear').onclick=()=>{wipe();draw()};
+$('save').onclick=()=>download($('image').toDataURL(),'limo-'+state.channels.vision.stamp+'.png');
+$('export').onclick=()=>download('data:text/csv;charset=utf-8,'+encodeURIComponent('frame_ns,score,surface_m,bearing_deg,round_trip_ms\n'+history.map(r=>r.join(',')).join('\n')),'limo-readings.csv');
+$('freeze').onclick=()=>{frozen=!frozen;txt('freeze',frozen?'Resume':'Freeze');draw()};
+$('search').onsubmit=async e=>{e.preventDefault();try{
+ const res=await fetch('/target',{method:'POST',headers:{'X-Limo':'viewer','Content-Type':'application/json'},body:JSON.stringify($('target').value)});
+ if(!res.ok)throw Error((await res.json()).error); localError='';if(frozen)$('freeze').click()
+ }catch(err){localError=err.message;draw()}};
+$('cut').oninput=()=>{txt('level',($('cut').value/100).toFixed(2));draw()};
+$('scale').onchange=()=>draw();
+const tabs=Array.from($('tabs').children);
+tabs.forEach((b,i)=>b.onclick=()=>{tab=i;tabs.forEach((k,j)=>k.setAttribute('aria-pressed',j===i));draw()});
+function fit(id){const c=$(id),w=c.clientWidth,h=c.clientHeight,d=Math.min(2,window.devicePixelRatio||1);c.width=w*d;c.height=h*d;const g=ctx(id);g.scale(d,d);return [g,w,h]}
+function dot(g,x,y,r,color){g.fillStyle=color;g.beginPath();g.arc(x,y,r,0,Math.PI*2);g.fill()}
+function spatial(c,rows){
+ const [g,w,h]=fit('map'),s=c.scan,r=+$('scale').value,m=c.map,o=c.odom;
+ $('scale').disabled=tab===2;
+ note('mapNote','');
+ if(tab===2){
+   if(m&&room){const z=Math.min(w/room.width,h/room.height);g.imageSmoothingEnabled=false;g.drawImage(room,(w-room.width*z)/2,(h-room.height*z)/2,room.width*z,room.height*z)}
+   else note('mapNote',state.mode==='observe'?'Waiting for /map_live from online mapping':'Room mapping requires an active navigation session');
+   txt('legend',m?'Grid age '+age(m.age)+' · '+m.resolution+' m/cell · '+m.plan+(c.plan?' · Path age '+age(c.plan.age):''):'Occupancy grid and matched Nav2 path');return
+ }
+ const x=w/2,y=h/2,z=(Math.min(w,h)/2-25)/r;
+ g.strokeStyle='#dbe4f0';g.fillStyle='#627692';g.font='11px system-ui';g.lineWidth=1;
+ for(let j=1;j<=4;j++){let v=j*r/4;g.beginPath();g.arc(x,y,v*z,0,Math.PI*2);g.stroke();g.fillText(v+' m',x+5,y-v*z-3)}
+ g.beginPath();g.moveTo(x,0);g.lineTo(x,h);g.moveTo(0,y);g.lineTo(w,y);g.stroke();
+ if(tab===0){
+   const current=online&&!frozen&&s&&s.age<=.25&&s.turn_issue!=='stale_scan';
+   if(current&&s.rear_arc&&s.stop_range<r){
+     const [,start,end]=s.rear_arc,angle=a=>-Math.PI/2-a*Math.PI/180;
+     g.beginPath();g.arc(x,y,r*z,angle(end),angle(start));
+     g.arc(x,y,s.stop_range*z,angle(start),angle(end),true);g.closePath();
+     g.fillStyle='rgba(139,95,184,.13)';g.fill();
+     g.lineWidth=1;g.strokeStyle='#8962af';g.stroke()
+   }
+   if(current&&s.forward_gap){
+     const [,start,end]=s.forward_gap,angle=a=>-Math.PI/2-a*Math.PI/180;
+     g.beginPath();g.moveTo(x,y);g.arc(x,y,r*z,angle(end),angle(start));g.closePath();
+     g.fillStyle='rgba(224,137,17,.19)';g.fill();
+     g.lineWidth=1;g.strokeStyle='#c78015';g.stroke()
+   }
+   if(s&&s.stop_range){g.strokeStyle='#c73c38';g.beginPath();g.arc(x,y,s.stop_range*z,0,Math.PI*2);g.stroke()}
+   if(s)for(const p of s.points){const d=Math.hypot(...p);if(d<=r)dot(g,x+z*p[0],y-z*p[1],d<=s.stop_range?3:2.2,d<=s.stop_range?'#c73c38':'#087a78')}
+   note('mapNote',!s?'Waiting for /scan':!s.points.length?'No valid returns':s.age>1?'Last scan · '+age(s.age)+' old':'');
+   const rear=current&&s.rear_arc?' · Purple arc '+units(s.rear_arc[0],1,'°')+' with no return beyond '+units(s.stop_range,2,' m'):'';
+   txt('legend','Forward ↑ · '+(s?s.points.length+' valid returns · '+age(s.age)+' old':'No scan')+(current&&s.forward_gap?' · Amber gap ahead':'')+rear);
+ }else if(tab===1){
+   let count=0;
+   rows.forEach((a,i)=>{if(!a.range||a.range>r)return;count++;const t=a.bearing*Math.PI/180,u=x+z*a.range*Math.sin(t),v=y-z*a.range*Math.cos(t);
+    dot(g,u,v,10,a.conflict?'#bf6509':'#1959d1');g.fillStyle='white';g.fillText(i+1,u-3,v+4)});
+   if(!count)note('mapNote','No resolved surface within this radius');
+   txt('legend','Camera frame · Forward ↑ · Surface range and horizontal bearing · '+(c.vision?age(c.vision.age)+' old':'Waiting'));
+ }else{
+   if(o&&trace.length){g.beginPath();trace.forEach(p=>g.lineTo(x+(p.x-o.x)*z,y-(p.y-o.y)*z));g.strokeStyle='#1959d1';g.lineWidth=3;g.stroke()}
+   if(!o||o.age>1)note('mapNote',o?'Last odometry · '+age(o.age)+' old':'Waiting for /odom');
+   txt('legend',o?o.frame+' · +X right, +Y up · Robot at '+o.x.toFixed(2)+', '+o.y.toFixed(2)+' m':'Measured odometry history');if(!o)return
+ }
+ g.translate(x,y);if(tab===3)g.rotate(Math.PI/2-o.yaw);
+ g.fillStyle='#1b4cbe';g.beginPath();g.moveTo(0,-12);g.lineTo(9,9);g.lineTo(0,6);g.lineTo(-9,9);g.closePath();g.fill()
+}
+function filterNote(v){
+ const f=v?.search;
+ if(!f)return 'Waiting for the mission camera filter';
+ const detail=f.error?f.error:!f.score_met?'No target meets the score minimum':
+   !f.points?'No target passed the appearance checks':f.points+' target'+(f.points===1?'':'s')+' with depth';
+ return 'Mission filter ≥ '+f.minimum.toFixed(2)+' · '+detail+' · Display slider only changes the view';
+}
+function turnNote(s){
+ if(s.age>.25||s.turn_issue==='stale_scan')return 'Turn blocked · Stale LiDAR scan';
+ const gap=s.forward_gap?'Forward gap '+units(s.forward_gap[0],1,'°')+' exceeds '+units(s.gap_limit,1,'°'):'';
+ if(!s.turn_issue)return gap;
+ if(s.turn_issue!=='lidar_stop')return ['Turn blocked',s.turn_issue.replaceAll('_',' '),gap].filter(Boolean).join(' · ');
+ const sector=s.nearest_sector?' · '+s.nearest_sector.replaceAll('_',' ')+' of scanner':'';
+ return ['Turn blocked','Nearest LiDAR return '+units(s.nearest,3,' m')+sector,'Turn threshold '+units(s.stop_range,2,' m'),gap].filter(Boolean).join(' · ');
+}
+function drawDirections(pair){
+ $('directions').hidden=!pair;
+ if(!pair)return;
+ const expired=!online||frozen||!(pair.age>=0&&pair.age<.25);
+ const reason=x=>String(x).replaceAll('_',' ');
+ for(const [id,title,issue] of [['aheadCheck','Forward',pair.forward_issue],['turnCheck','Turns',pair.turn_issue]]){
+   const detail=expired?'No current check':issue?reason(issue):'Sensor check passed';
+   badge(id,title+' · '+detail,expired?'':issue?'warn':'good');
+ }
+ const timing=pair.skew_ms==null?reason(pair.forward_issue):'Sensor skew '+units(pair.skew_ms,1,' ms');
+ txt('pairNote',expired?'No live clearance evidence':[
+   timing, pair.front_gaps?'Depth verified '+pair.covered_gaps+' of '+pair.front_gaps+' front gaps':'Front gaps 0',
+   'Side gaps '+pair.side_gaps, pair.depth_issue?'Depth · '+reason(pair.depth_issue):''
+ ].filter(Boolean).join(' · '));
+}
+function draw(){
+ if(!state)return;
+ const c=state.channels,v=c.vision||c.preview,s=c.scan,o=c.odom,limit=$('cut').value/100,rows=v?v.rows.filter(a=>a.score>=limit):[],best=rows[0];
+ const stale=!online||frozen||(v&&v.age>1);
+ badge('health',!online?'Disconnected':frozen?'Frozen':!v||v.preview?state.worker:stale?'Stale':state.mode==='demo'?'Fixture':'Receiving',stale?'warn':v?'good':'');
+ const alerts=Object.values(state.errors);
+ drawDirections(c.direction);
+ if(s&&s.stop_range&&online&&!frozen){const issue=turnNote(s);if(issue)alerts.push(issue)}
+ note('filterNote',state.mapping||state.live?filterNote(v):'');
+ if(localError)alerts.push(localError);
+ if(frozen)alerts.push('Frozen snapshot. All displayed ages refer to the freeze instant.');if(!online)alerts.push('Connection lost. Showing the last received sample.');
+ if(!frozen&&online&&v&&v.age>.25)alerts.push('Frame exceeds 250 ms. Use for inspection only.');
+ note('alerts',alerts.join(' · '));
+ txt('query',state.target);badge('count',v&&!v.preview?rows.length+' candidate'+(rows.length===1?'':'s'):'Waiting');
+ txt('score',best?best.score.toFixed(3):'—');txt('age',v?age(v.age):'—');txt('distance',best?units(best.range,2,' m'):'—');txt('latency',v&&!v.preview?v.ms+' ms':'—');
+ $('freeze').disabled=$('save').disabled=!v;
+ note('frameNote',!v?state.worker+' · Waiting for RGB-D':stale?'Historical frame':v.preview?'RGB-D preview · '+state.worker:rows.length?'':'No match above '+limit.toFixed(2));
+ const g=ctx('image');g.clearRect(0,0,640,480);
+ if(v&&frame){
+   g.drawImage(frame,0,0);g.font='bold 14px system-ui';g.lineWidth=3;
+   rows.forEach((a,i)=>{const [x,y,u,b]=a.box,color=a.conflict?'#bc5800':'#0057d9';
+     const label=(i+1)+'   '+a.label+'   '+a.score.toFixed(3)+(a.range?'   '+a.range.toFixed(2)+' m':'');
+     const width=Math.min(630,g.measureText(label).width+18),left=Math.min(x,640-width),top=y>28?y-27:y;
+     g.strokeStyle=g.fillStyle=color;g.strokeRect(x,y,u-x,b-y);g.fillRect(left,top,width,27);g.fillStyle='white';g.fillText(label,left+8,top+18,width-12)
+   })
+ }
+ $('rows').replaceChildren();
+ rows.forEach((a,i)=>{const li=document.createElement('li');li.textContent=(i+1)+'   '+a.label+' · '+a.score.toFixed(3)+' · '+units(a.range,2,' m')+' · '+units(a.bearing,1,'°')+(a.conflict?' · competing label':'');$('rows').append(li)});
+ const [p,w,h]=fit('trend'),hist=history.slice(-90);
+ p.fillStyle='#f6f9ff';p.fillRect(0,0,w,h);p.strokeStyle='#185bd7';p.lineWidth=2;p.beginPath();
+ hist.forEach((row,i)=>p.lineTo(i*w/90,h-2-row[1]*(h-4)));p.stroke();p.setLineDash([4,3]);p.strokeStyle='#b98134';p.lineWidth=1;p.beginPath();p.moveTo(0,h*(1-limit));p.lineTo(w,h*(1-limit));p.stroke();
+ const freshScan=online&&!frozen&&s&&s.points.length&&s.age<=.25&&s.turn_issue!=='stale_scan';
+ badge('scanState',!s?'No scan':!online||frozen?'Last scan':!s.points.length?'No valid returns':(freshScan?'Scan · ':'Stale · ')+age(s.age),freshScan?'good':'warn');
+ txt('front',s&&s.age<=1?units(s.front,2,' m'):'—');
+ txt('speed',o&&o.age<=1?units(o.v,2,' m/s'):'—');txt('yaw',o&&o.age<=1?units(o.w,2,' rad/s'):'—');
+ txt('poses',c.plan?c.plan.count:'—');txt('odom',o?'Odom · '+age(o.age):'No odometry');
+ badge('mission',c.state?c.state.name+' · '+age(c.state.age):state.mode==='hallway'?'Stationary test':'No mission');
+ txt('navNote',state.mapping?'Stationary mapping · '+(o?'Read-only wheel feedback':'Waiting for wheel feedback')+' · Camera aligned to LiDAR · Chassis mount unverified · Physical drive disconnected':state.mode==='hallway'?'Only the camera and LiDAR are started. Room maps, routes and travel require a separate navigation session.':'Room map shows the planned route. Travel shows measured odometry. Missing feeds remain blank.');
+ if(state.live){
+   badge('mission',c.state?c.state.name:state.live.phase,state.live.issues.length?'warn':'');
+   txt('navNote',state.live.stand?(state.live.powered?'Single wheel pulse on stand · No floor travel':'Stand check · Motor commands disabled'):state.live.issues.join(' · ')||(state.live.active?'Supervised physical search · Live map and wheel feedback':'Stationary sensor check · No drive commands'));
+ }
+ spatial(c,rows);
+}
+function decode(src){return new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=src})}
+function showCheck(data){
+ const panel=$('checkPanel'),check=data.readiness;
+ panel.hidden=!data.stationary_check&&!check;
+ if(panel.hidden)return;
+ panel.classList.toggle('blocked',Boolean(check&&check.status!=='checking'));
+ let status='Loading model · Robot stationary';
+ if(data.stationary_check&&data.seconds!==null)status='Stationary check · '+data.seconds+' s until navigation readiness check';
+ if(check){
+  const summary={checking:'Checking navigation',blocked:'Search blocked',unavailable:'Readiness check unavailable',unarmed:'Navigation graph available · Mission unarmed'};
+  status=summary[check.status]+' · '+check.target+(check.issues.length?' · '+check.issues.length+' issues':'')+' · Read only';
+ }
+ txt('checkStatus',status);
+ txt('checkNote','The camera and LiDAR use the stationary session. Navigation readiness is checked once on the separate course network. This monitor cannot start motion.');
+ $('checkList').replaceChildren(...(check?check.issues:[]).map(issue=>{const li=document.createElement('li');li.textContent=issue;return li}));
+}
+let changing=false;
+$('cap').onchange=async()=>{
+ changing=true;
+ try{
+  const r=await fetch('/speed',{method:'POST',headers:{'X-Limo':'viewer','Content-Type':'application/json'},body:JSON.stringify(+$('cap').value)});
+  txt('capResult',r.ok?'Limit requested':'Limit rejected');
+ }catch(e){txt('capResult','Limit unconfirmed')}
+ finally{changing=false}
+};
+async function tick(){
+ try{
+  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),3500);
+  const res=await fetch('/state',{signal:controller.signal});clearTimeout(timer);if(!res.ok)throw Error();
+  const data=await res.json();online=true;
+  showStop(data.stop);
+  $('panelStatus').hidden=!data.live;
+  if(data.live?.stand){
+   badge('panelStatus','Touch robot screen or use STOP','warn');
+  }else if(data.live){
+   const safety=data.channels.safety,stop=safety?.stop;
+   const fresh=safety?.age<.25&&safety?.stop_sources?.length===1&&safety.stop_sources[0]==='limo_touch_stop'&&
+     stop?.stamp_ns>0&&safety.age+(safety.stamp_ns-stop.stamp_ns)/1e9<.25;
+   const latched=stop?.asserted||stop?.latched;
+   badge('panelStatus',latched?'Onboard stop latched':fresh?'Touch robot screen to stop':'Onboard stop unconfirmed',fresh&&!latched?'good':'warn');
+  }
+  $('capPanel').hidden=!Number.isInteger(data.limit);
+  if(!changing&&data.limit&&document.activeElement!==$('cap'))$('cap').value=data.limit;
+  $('search').style.display=data.stop||data.mapping?'none':'';
+  if(data.mode==='bench')document.querySelector('h1').textContent='Nav2 simulation';
+  if(data.mapping)document.querySelector('h1').textContent='Stationary mapping';
+  if(data.live)document.querySelector('h1').textContent=data.live.stand?'Wheel stand test':data.live.active?'Physical mission':'Physical preflight';
+  showCheck(data);
+  txt('host',data.host);txt('clock',data.seconds===null?'Loading model…':Math.floor(data.seconds/60)+':'+String(data.seconds%60).padStart(2,'0'));
+  badge('mode',data.mode==='bench'?'SIMULATED NAVIGATION':data.mode==='demo'?'SYNTHETIC DEMO':data.mode==='hallway'?'STATIONARY · READ ONLY':data.stop?'ROS · SUPERVISED':'ROS · READ ONLY',['demo','bench'].includes(data.mode)?'warn':'good');
+  if(data.live)badge('mode',data.live.stand?(data.live.powered?'POWERED · STAND ONLY':'STAND · READ ONLY'):data.live.active?'SUPERVISED · PHYSICAL':'PREFLIGHT · STATIONARY','warn');
+  if(!frozen){
+    const c=data.channels,v=c.vision||c.preview,o=c.odom;
+    const next=v?await decode('data:image/jpeg;base64,'+v.jpg):null;
+    const map=c.map?await decode('data:image/png;base64,'+c.map.png):null;
+    if(data.generation!==gen){gen=data.generation;history=[];seen='';$('target').value=data.target}
+    if(v&&!v.preview&&seen!==v.stamp){seen=v.stamp;const best=v.rows[0]||{};history.push([v.stamp,best.score||0,best.range,best.bearing,v.ms]);if(history.length>3000)history.shift()}
+    if(o&&o.age<1){if(lastOdom!==o.frame)trace=[];lastOdom=o.frame;trace.push(o);if(trace.length>1200)trace.shift()}
+    state=data;frame=next;room=map;draw()
+  }
+ }catch(err){online=false;$('panelStatus').hidden=true;if(!$('stopPanel').hidden)$('stopNote').textContent='Offline · Use physical stop now';$('checkPanel').hidden=true;txt('clock','—');badge('mode','OFFLINE','warn');if(!state)note('alerts','No viewer connection. Check the terminal and port forward.');draw()}
+ setTimeout(tick,180)
+}
+window.onresize=draw;tick()
+</script></html>

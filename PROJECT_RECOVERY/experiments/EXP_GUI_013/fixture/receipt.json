@@ -1,0 +1,31 @@
+{
+  "experiment": "EXP_GUI_013",
+  "mode": "fixture",
+  "passed": true,
+  "started_utc": "2026-12-11T12:01:20.439200+00:00",
+  "camera": {
+    "experiment": "EXP_VLA_006",
+    "mode": "fixture",
+    "width": 640,
+    "height": 480,
+    "fourcc": "MJPG",
+    "rgb_encoding": "RGB8",
+    "rgb_bytes": 921600,
+    "jpeg_bytes": 15441,
+    "receipt_unix_ns": 1796990481231989602,
+    "jpeg_sha256": "56252a3c65b05b4d97f79c93c1d09b70822f27154bf60a0ec7d1a39ab0f19374",
+    "rgb8_sha256": "58406e162401bc70212af83b77cda0de8401ba733278c2894048168cc7eed675"
+  },
+  "viewer": {
+    "renderer": "Qt5 offscreen screen grab",
+    "platform": "offscreen",
+    "width": 640,
+    "height": 480,
+    "input_rgb_sha256": "58406e162401bc70212af83b77cda0de8401ba733278c2894048168cc7eed675",
+    "rendered_rgb_sha256": "58406e162401bc70212af83b77cda0de8401ba733278c2894048168cc7eed675",
+    "pixels_match": true,
+    "png_sha256": "edec1055e9748c57150f2a9240a2ce1cfb573ecd30490f1328e56f0dc469fdee"
+  },
+  "elapsed_s": 1.2436281330010388,
+  "completed_utc": "2026-12-11T12:01:21.682824+00:00"
+}

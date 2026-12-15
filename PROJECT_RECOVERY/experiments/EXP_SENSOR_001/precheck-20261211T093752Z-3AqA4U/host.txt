@@ -1,0 +1,42 @@
+2026-12-11T09:37:52+00:00
+limo003367
+SSH transport context present
+/home/student/limo_nav_mahmoud_session
+Mahmoud_Dev
+48ab43bbb8f70ca0be0a05a1e7a314a69bafd3e7
+origin	https://github.com/mahmoud-oscar-tofa/limo_nav.git (fetch)
+origin	https://github.com/mahmoud-oscar-tofa/limo_nav.git (push)
+## Mahmoud_Dev...origin/Mahmoud_Dev
+ M code/edge_benchmark/lelan_baseline.py
+ M code/edge_deploy/README.md
+ M code/edge_deploy/preflight.py
+ M testing/evaluation/APPROACH.md
+ M testing/evaluation/score_approaches.py
+ M testing/evaluation/test_approaches.py
+?? PROJECT_RECOVERY/
+?? code/demonstrations/
+?? code/edge_benchmark/lelan_edge.py
+?? code/edge_benchmark/run_lelan_edge.sh
+?? testing/evaluation/replay_stationary.py
+student:student 700 .
+student:student 700 .git
+ROBOT_NAME=LM-003367
+ROS_DOMAIN_ID=16
+LIMO_NAMESPACE="limo_pro_3367"
+ROS_DOMAIN_ID=42
+LIMO_COMPONENTS="base lidar camera compressor description"
+
+Container inventory including stopped containers
+jovial_kepler b1b713d9c0dc Created
+
+LIMO service inventory
+
+Active DDS lab discovery port 11811
+
+Relevant process names
+watchdogd
+crw-rw----+ 1 root video 81, 0 Dec  7 23:35 /dev/video0
+crw-rw----+ 1 root video 81, 1 Dec  7 23:35 /dev/video1
+lrwxrwxrwx  1 root root      7 Dec  7 23:35 /dev/ydlidar -> ttyUSB0
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p1   98G   73G   21G  79% /

@@ -1,0 +1,33 @@
+[INFO] [1796991248.707870657] [collision_monitor]: 
+	collision_monitor lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796991248.870904447] [collision_monitor]: Configuring
+[INFO] [1796991248.882984110] [collision_monitor]: [scan]: Creating Scan
+[INFO] [1796991248.888470101] [collision_monitor]: [depth_low]: Creating PointCloud
+[INFO] [1796991248.890743898] [collision_monitor]: [stop_zone]: Creating Polygon
+[INFO] [1796991248.890796444] [collision_monitor]: [stop_zone]: Creating VelocityPolygon
+[INFO] [1796991248.893594993] [collision_monitor]: [slowdown_zone]: Creating Polygon
+[INFO] [1796991248.893645842] [collision_monitor]: [slowdown_zone]: Creating VelocityPolygon
+[INFO] [1796991248.895596206] [collision_monitor]: [low_stop_zone]: Creating Polygon
+[INFO] [1796991248.895666928] [collision_monitor]: [low_stop_zone]: Creating VelocityPolygon
+[INFO] [1796991248.932965246] [collision_monitor]: Activating
+[INFO] [1796991248.933184645] [collision_monitor]: Creating bond (collision_monitor) to lifecycle manager.
+[INFO] [1796991249.420149185] [collision_monitor]: Robot to slowdown for 40.000000 percents due to slowdown_zone polygon
+[INFO] [1796991249.578018051] [collision_monitor]: Robot to stop due to stop_zone polygon
+[INFO] [1796991249.734718177] [collision_monitor]: Robot to continue normal operation
+[INFO] [1796991250.329103396] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [1796991250.329418285] [collision_monitor]: Running Nav2 LifecycleNode rcl preshutdown (collision_monitor)
+[INFO] [1796991250.329579474] [collision_monitor]: Deactivating
+[INFO] [1796991250.329638740] [collision_monitor]: Destroying bond (collision_monitor) to lifecycle manager.
+[INFO] [1796991250.340039120] [collision_monitor]: Cleaning up
+[INFO] [1796991250.340127795] [collision_monitor]: [stop_zone]: Destroying VelocityPolygon
+[INFO] [1796991250.340161748] [collision_monitor]: [stop_zone]: Destroying Polygon
+[INFO] [1796991250.340193941] [collision_monitor]: [slowdown_zone]: Destroying VelocityPolygon
+[INFO] [1796991250.340222550] [collision_monitor]: [slowdown_zone]: Destroying Polygon
+[INFO] [1796991250.340248599] [collision_monitor]: [low_stop_zone]: Destroying VelocityPolygon
+[INFO] [1796991250.340270871] [collision_monitor]: [low_stop_zone]: Destroying Polygon
+[INFO] [1796991250.340294776] [collision_monitor]: [scan]: Destroying Scan
+[INFO] [1796991250.340321625] [collision_monitor]: [depth_low]: Destroying PointCloud
+[INFO] [1796991250.342194226] [collision_monitor]: Destroying bond (collision_monitor) to lifecycle manager.
+[INFO] [1796991250.349700822] [collision_monitor]: Destroying

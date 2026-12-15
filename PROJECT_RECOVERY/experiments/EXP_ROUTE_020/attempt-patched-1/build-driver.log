@@ -1,0 +1,73 @@
+patching file include/limo_base/serial_port.h
+patching file src/serial_port.cpp
+patching file src/limo_driver.cpp
+patching file route.py
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Found rclcpp: 28.1.22 (/opt/ros/jazzy/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.13")  
+-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found std_msgs: 5.3.8 (/opt/ros/jazzy/share/std_msgs/cmake)
+-- Found geometry_msgs: 5.3.8 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+-- Found nav_msgs: 5.3.8 (/opt/ros/jazzy/share/nav_msgs/cmake)
+-- Found sensor_msgs: 5.3.8 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+-- Found tf2: 0.36.23 (/opt/ros/jazzy/share/tf2/cmake)
+-- Found tf2_ros: 0.36.23 (/opt/ros/jazzy/share/tf2_ros/cmake)
+-- Found limo_msgs: 0.0.0 (/opt/limo_ws/install/share/limo_msgs/cmake)
+-- Found tf2_geometry_msgs: 0.36.23 (/opt/ros/jazzy/share/tf2_geometry_msgs/cmake)
+-- Found eigen3_cmake_module: 0.3.1 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)
+-- Found Eigen3: TRUE (found version "3.4.0") 
+-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+-- Found turtlesim: 1.8.4 (/opt/ros/jazzy/share/turtlesim/cmake)
+-- Configuring done (3.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/base-build
+[ 25%] Building CXX object CMakeFiles/limo_base.dir/src/limo_base_node.cpp.o
+[ 50%] Building CXX object CMakeFiles/limo_base.dir/src/limo_driver.cpp.o
+/tmp/base-src/src/limo_driver.cpp: In member function ‘void AgileX::LimoDriver::parseFrame(const AgileX::LimoFrame&)’:
+/tmp/base-src/src/limo_driver.cpp:304:21: warning: unused variable ‘left_wheel_odom’ [-Wunused-variable]
+  304 |             int32_t left_wheel_odom = (frame.data[3] & 0xff) | (frame.data[2] << 8) |
+      |                     ^~~~~~~~~~~~~~~
+/tmp/base-src/src/limo_driver.cpp:306:21: warning: unused variable ‘right_wheel_odom’ [-Wunused-variable]
+  306 |             int32_t right_wheel_odom = (frame.data[7] & 0xff) | (frame.data[6] << 8) |
+      |                     ^~~~~~~~~~~~~~~~
+/tmp/base-src/src/limo_driver.cpp: In member function ‘void AgileX::LimoDriver::publishIMUData(double)’:
+/tmp/base-src/src/limo_driver.cpp:499:16: warning: unused variable ‘present_theta_’ [-Wunused-variable]
+  499 |         double present_theta_ =imu_data_.yaw;
+      |                ^~~~~~~~~~~~~~
+/tmp/base-src/src/limo_driver.cpp:500:16: warning: unused variable ‘last_theta_’ [-Wunused-variable]
+  500 |         double last_theta_ = imu_data_.yaw;
+      |                ^~~~~~~~~~~
+[ 75%] Building CXX object CMakeFiles/limo_base.dir/src/serial_port.cpp.o
+[100%] Linking CXX executable limo_base
+[100%] Built target limo_base
+Loading parameters: 
+- port name: fixture/tty_replay
+- odom frame name: odom
+- base frame name: base_link
+- odom topic name: 0
+[INFO] [1796992300.445767092] [limo_base]: connet the serial port:'/dev/fixture/tty_replay'
+[INFO] [1796992300.446163329] [limo_base]: enableCommandedMode :
+[INFO] [1796992300.446199170] [limo_base]: Open the serial port:'/dev/fixture/tty_replay'
+[INFO] [1796992300.595893405] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+terminate called after throwing an instance of 'std::runtime_error'
+  what():  context cannot be slept with because it's invalid

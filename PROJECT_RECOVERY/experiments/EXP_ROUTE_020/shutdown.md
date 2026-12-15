@@ -1,0 +1,23 @@
+# EXP_ROUTE_020 · Orderly shutdown on the private serial link
+
+The final frozen wrapper and patched driver both exited **zero**. All five private PTY route cases passed. The driver had just sent the positive test packet `550e01110064ffce000000000031` when the experiment signaled it. The guard executor had stopped processing callbacks. The PTY recorded exactly one further packet, `550e011100000000000000000000`, the all-zero motion command. The harness observed process termination after 164.072 ms. This duration includes host process shutdown. The successful rebuild produced the same executable SHA-256 as the preceding build, `338a128d398f7e05b93b81a73c243dddd4a7082c2a981a210d625ef596f1d62c`. [Final result](attempt-patched-3/result.json) · [Final build and driver output](attempt-patched-3/build-driver.log) · [Patch, binary, result and wrapper exit identities](overlay-identity.json)
+
+## Installed driver and first source patch
+
+The installed classroom executable passed the four private command-route tests. On SIGINT it exited with `SIGABRT` and sent no extra frame. Its last frame before SIGINT was already zero. The unmodified `LimoDriver` owns a joinable reader thread and has an empty destructor. Its serial reader can wait indefinitely for a new byte. The class that closes the serial descriptor has no shutdown command. [Installed-driver results](attempt-1/result.json) · [Installed-driver log](attempt-1/driver.log)
+
+The first source patch changed `limo_driver.cpp`, `serial_port.cpp` and `serial_port.h`. It used the existing atomic run flag to stop the reader and joined the thread before destruction. Serial reads still return immediately when data is available. Setting `VMIN=0` and `VTIME=1` gives an idle reader a 100 ms timeout. Orderly destruction issues an explicit all-zero motion command while the port is open. The terminal write uses a nonblocking descriptor and a 100 ms steady-clock deadline, retries interrupted or partial writes, and logs an incomplete frame. Normal motion callbacks retain the original command encoding and blocking serial write. [Exact first patch](attempt-patched-1/revision.patch)
+
+The test harness rearmed on a fresh replay scan, verified a fresh positive motion packet on the PTY, and then sent SIGINT. It accepted orderly teardown only with exactly one subsequent all-zero motion packet, exit code zero, and no forced kill. The first patch delivered the final zero. The driver still aborted because `limo_base_node.cpp` called `rclcpp::Rate::sleep()` on the invalidated ROS context after `spin` returned. [First overlay result](attempt-patched-1/result.json) · [Exception in the first overlay](attempt-patched-1/build-driver.log) · [Harness changes relative to the installed-driver test](shutdown-harness.patch)
+
+## Final source change and test scope
+
+The final patch also removes the post-spin sleep. It calls `rclcpp::shutdown()` only while the context remains active. All four original route cases and the added positive-before-SIGINT case use the same guard, DDS route, synthetic four-wheel drive status and anonymous PTY as the initial test. The stock classroom image is the immutable build input. The fixture copies its source into tmpfs and builds only the `limo_base` target with one compiler job. It executes that binary inside the same disposable container. The run leaves the installed executable and image untouched. [Final driver patch](orderly-shutdown.patch) · [Disposable build and test launcher](run-patched.sh)
+
+The second run of the experiment produced the expected zero after motion and the driver exited zero. The host wrapper then exited 127. During that run the wrapper file was edited to add a first-patch reproduction option, and the still-running Bash process misread its trailing line. The PTY evidence and the wrapper failure are recorded separately. [Second overlay result](attempt-patched-2/result.json) · [Second wrapper log](attempt-patched-2/build-driver.log)
+
+PTY bytes establish how the tested software handled an orderly signal on a healthy local serial link. Chassis firmware acceptance, motor cessation, stopping distance and behavior after power loss or SIGKILL remain unverified. A disconnected or saturated serial port can reject the bounded final write. Independent chassis timeout and commissioning remain open.
+
+## Reproduction
+
+`bash PROJECT_RECOVERY/experiments/EXP_ROUTE_020/run.sh` exercises the installed driver. `bash PROJECT_RECOVERY/experiments/EXP_ROUTE_020/run-patched.sh first` replays the first patch and returns failure for its abnormal driver exit. `bash PROJECT_RECOVERY/experiments/EXP_ROUTE_020/run-patched.sh fixed` builds the complete private fix, checks the captured packets and verifies orderly exit.

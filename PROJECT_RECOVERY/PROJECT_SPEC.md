@@ -1,0 +1,11 @@
+# Official project specification
+
+LIMO-NAV must run on an AgileX LIMO Pro with Jetson Orin Nano. Given RGB observations (one image or a short history) and a typed request such as “Navigate to the blue bottle,” a learned VLA predicts navigation actions. A separate LiDAR safety layer restricts the translated planar velocity. Target selection and short-range approach take place on a controlled indoor course. Depth may supplement the policy when supported. IMU and odometry support validation.
+
+Use LeLaN as the primary candidate, or ViNT with sufficient added language conditioning. Weight availability, trainability, device memory, speed and ROS integration determine suitability. Initialize from documented pretrained weights, fine-tune on approximately 30–60 real teleoperated LIMO demonstrations containing synchronized RGB, text, actions and timestamps. Split entire trajectories into train, validation and held-out test sets. Freeze the splits, compare repeated matched trials of the pretrained policy, fine-tuned FP32 policy and edge-optimized policy. Publish selection, successful approach, collision and intervention rates, mean/p95 latency, Hz, model bytes and GPU memory. Evaluate FP16 and investigate further quantization when supported.
+
+The team sheet assigns Tofa the ROS/navigation/safety interfaces, Person A the model and training pipeline, and Person B the edge runtime, efficiency and evaluation. Collection, integration, troubleshooting, demonstration and presentation are shared. This session adds isolated engineering support for Person B and integration; teammate review precedes adoption.
+
+The proposal excludes exploration, voice and human-following from the core. The full team sheet makes mapping and autonomous exploration optional. Historical mission/search/guide scripts and detector-only control have a different objective. A separate checkpoint fine-tuned by another group is a useful diagnostic with its own provenance. Release weights, LIMO fine-tuning, safety validation and the three-way evaluation retain distinct acceptance criteria. No change to the academic objective was approved.
+
+See [five input records](REFERENCE_INVENTORY.md), [coverage and open evidence](REQUIREMENTS_TRACEABILITY.md) and [additional operating conditions](PROJECT_OPERATING_SPEC.md).

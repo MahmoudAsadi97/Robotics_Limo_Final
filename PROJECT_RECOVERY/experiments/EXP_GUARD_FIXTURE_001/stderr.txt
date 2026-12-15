@@ -1,0 +1,2 @@
+[INFO] [1796985752.348721506] [cmd_vel_guard]: guarding /cmd_vel -> /cmd_vel_safe (max 0.4 m/s, 1.5 rad/s, timeout 0.5 s)
+[INFO] [1796985752.902106411] [cmd_vel_guard]: no /cmd_vel for 0.5 s: stopping robot

@@ -1,0 +1,90 @@
+{
+  "source": "historical snapshots from the supplied backup",
+  "observer_sha256": "f5fe5b19b739939c33d0faffd1123fde9b12cdd9bccd64afe38c5be5fb2b2a75",
+  "total_scans": 8,
+  "passed_payload_checks": 8,
+  "total_beams": 2104,
+  "total_in_range": 1838,
+  "scans": [
+    {
+      "scene": "cup-20261209-231221/cup-absent",
+      "input_sha256": "c08cd02d2012b433bee40568c7aad12a1d8738e90c77c800464a8e0904275191",
+      "stamp_ns": 1796829270147433000,
+      "frame_id": "laser_link",
+      "beams": 263,
+      "in_range": 231,
+      "recorded_nulls": 32,
+      "payload_ok": true
+    },
+    {
+      "scene": "cup-20261209-231221/cup-center",
+      "input_sha256": "9bb3c8d33a544977060525ea312e91ab25189b5afe8d886d6cbc8269d2320892",
+      "stamp_ns": 1796829191159206000,
+      "frame_id": "laser_link",
+      "beams": 263,
+      "in_range": 229,
+      "recorded_nulls": 34,
+      "payload_ok": true
+    },
+    {
+      "scene": "cup-20261209-231221/cup-left",
+      "input_sha256": "6530c47e1beea9acb83a93d93ea12984131f3c4ff096574034db6d19f576b831",
+      "stamp_ns": 1796829206318897000,
+      "frame_id": "laser_link",
+      "beams": 263,
+      "in_range": 225,
+      "recorded_nulls": 38,
+      "payload_ok": true
+    },
+    {
+      "scene": "cup-20261209-231221/cup-right",
+      "input_sha256": "80d9b5323ee6a6a6659bbe7115abcb0ccb35a31bba67e525e8c6b3adf6df9f04",
+      "stamp_ns": 1796829255186592000,
+      "frame_id": "laser_link",
+      "beams": 263,
+      "in_range": 237,
+      "recorded_nulls": 26,
+      "payload_ok": true
+    },
+    {
+      "scene": "cup-close-20261209-233845/center",
+      "input_sha256": "a5d3bf1e42572c7d7b8876046e4d7050d77576b3612ffbda4c8240bbf7c81850",
+      "stamp_ns": 1796830729345655000,
+      "frame_id": "laser_link",
+      "beams": 263,
+      "in_range": 229,
+      "recorded_nulls": 34,
+      "payload_ok": true
+    },
+    {
+      "scene": "cup-near-20261209-233347/near-center",
+      "input_sha256": "cf882f8a86b9cf78eb56d61e490cf0da638ddc9aaddb660c2c4b6b3619f668ad",
+      "stamp_ns": 1796830433241540000,
+      "frame_id": "laser_link",
+      "beams": 263,
+      "in_range": 228,
+      "recorded_nulls": 35,
+      "payload_ok": true
+    },
+    {
+      "scene": "cup-visible-20261209-234024/center",
+      "input_sha256": "46ef2cdf5618895f4c6eaf1598162b807a81e9c741cfc05b9d1f1f3e579c74f6",
+      "stamp_ns": 1796830828484268000,
+      "frame_id": "laser_link",
+      "beams": 263,
+      "in_range": 229,
+      "recorded_nulls": 34,
+      "payload_ok": true
+    },
+    {
+      "scene": "cup-visible-20261209-234054/center",
+      "input_sha256": "a6f1bbe5131e0bc424913a187a98fc5fe0355cc457bd96c714bd4c9694942524",
+      "stamp_ns": 1796830858404627000,
+      "frame_id": "laser_link",
+      "beams": 263,
+      "in_range": 230,
+      "recorded_nulls": 33,
+      "payload_ok": true
+    }
+  ]
+}

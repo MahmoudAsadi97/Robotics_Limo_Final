@@ -1,0 +1,6 @@
+{
+  "experiment": "EXP_GUI_013",
+  "passed": false,
+  "error": "rehearsed source changed: PROJECT_RECOVERY/experiments/EXP_GUI_013/preview_precheck.py",
+  "checked_utc": "2026-12-11T12:00:59.147722+00:00"
+}

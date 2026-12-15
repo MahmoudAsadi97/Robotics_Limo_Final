@@ -1,0 +1,92 @@
+{
+  "kind": "generated RGB, depth and scan; offline isolated DDS",
+  "metadata": {
+    "experiment_id": "EXP_SENSOR_FIXTURE_003",
+    "hostname": "sensor-observer-fixture",
+    "ros_domain_id": 92,
+    "topics": {
+      "rgb": "/offline_sensor_fixture/rgb",
+      "depth": "/offline_sensor_fixture/depth",
+      "scan": "/offline_sensor_fixture/scan"
+    },
+    "captured_utc": "2026-12-11T10:43:20.601229+00:00",
+    "requested_duration_s": 20,
+    "max_age_s": 0.5,
+    "max_gap_s": 0.5,
+    "qos": "sensor_data",
+    "front_angle_deg": 0,
+    "front_half_angle_deg": 180,
+    "begin_receipt_ns": 6906135289398,
+    "deadline_receipt_ns": 6926135289398,
+    "end_reason": "duration_reached",
+    "end_receipt_ns": 6926135289398,
+    "capture_loop_finished_ns": 6926135633436
+  },
+  "duration_s": 20.0,
+  "counts": {
+    "rgb": 197,
+    "depth": 197,
+    "scan": 197
+  },
+  "report": {
+    "streams": {
+      "rgb": {
+        "samples": 197,
+        "mean_received_hz": 9.930405819109508,
+        "max_gap_s_including_window_edges": 0.174231979,
+        "min_age_s": 0.000599509,
+        "max_age_s": 0.001421618,
+        "frames": [
+          "fixture_rgb"
+        ],
+        "invalid_stamp": 0,
+        "nonincreasing_stamp": 0,
+        "invalid_payload": 0,
+        "stale": 0,
+        "future": 0,
+        "passed": true
+      },
+      "depth": {
+        "samples": 197,
+        "mean_received_hz": 9.930265841998796,
+        "max_gap_s_including_window_edges": 0.174945412,
+        "min_age_s": 0.001438963,
+        "max_age_s": 0.002818532,
+        "frames": [
+          "fixture_depth"
+        ],
+        "invalid_stamp": 0,
+        "nonincreasing_stamp": 0,
+        "invalid_payload": 0,
+        "stale": 0,
+        "future": 0,
+        "passed": true
+      },
+      "scan": {
+        "samples": 197,
+        "mean_received_hz": 9.930174506166171,
+        "max_gap_s_including_window_edges": 0.175256943,
+        "min_age_s": 0.001725757,
+        "max_age_s": 0.003374359,
+        "frames": [
+          "fixture_scan"
+        ],
+        "invalid_stamp": 0,
+        "nonincreasing_stamp": 0,
+        "invalid_payload": 0,
+        "stale": 0,
+        "future": 0,
+        "passed": true
+      }
+    },
+    "passed": true,
+    "rgb_to_nearest_scan_skew_ms": {
+      "pairs": 197,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "end_reason": "duration_reached"
+  },
+  "observer_sha256": "f5fe5b19b739939c33d0faffd1123fde9b12cdd9bccd64afe38c5be5fb2b2a75",
+  "fixture_sha256": "051e5d9a2e1beae73681846e68cbbf6e3ad00310ade10900c9db5ba35b2981e5"
+}

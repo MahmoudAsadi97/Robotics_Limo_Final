@@ -1,0 +1,20 @@
+{
+  "source_sha256": "654fa4f4c26f01f1c99451c1d1ed3ef9f2a470f065cf1c3681b73673963f8a48",
+  "artifact_sha256": "ddb0b9fdf523741829e42ce51d4e1d32bdff4f6fe0b57dcc65c9a8191c79bb5c",
+  "bytes": 253795926,
+  "torch": "2.2.0",
+  "inputs": "1 \u00d7 77 CLIP tokens, int64",
+  "output": "1 \u00d7 512 FP32",
+  "prompts": [
+    "cup",
+    "Go to the blue bottle in front and stop.",
+    "refrigerator",
+    "chair"
+  ],
+  "max_abs_cpu_embedding_errors": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ]
+}

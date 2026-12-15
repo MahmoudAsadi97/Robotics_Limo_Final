@@ -1,0 +1,14 @@
+test_foxy_policy_names (test_command_route.RoutingTest) ... ok
+test_metadata_missing_and_node_name_collision (test_command_route.RoutingTest) ... ok
+test_other_actuator_on_mux_output (test_command_route.RoutingTest) ... ok
+test_rejects_repeated_topic_source_node_and_observer_disguise (test_command_route.RoutingTest) ... ok
+test_scope_and_unknown_qos (test_command_route.RoutingTest) ... ok
+test_side_channel_even_with_another_command_type (test_command_route.RoutingTest) ... ok
+test_source_disappearance_and_wrong_sensor_qos (test_command_route.RoutingTest) ... ok
+test_synthetic_route_and_declared_stop_only_writer (test_command_route.RoutingTest) ... ok
+test_unexpected_post_filter_writer (test_command_route.RoutingTest) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.006s
+
+OK

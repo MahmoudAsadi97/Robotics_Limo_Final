@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/code/edge_deploy/trt_memory.py", line 160, in <module>
+    profile(parser.parse_args())
+  File "/code/edge_deploy/trt_memory.py", line 105, in profile
+    policy = HybridPolicy(args.text_source, args.text_sha256, args.engine, args.engine_sha256,
+  File "/code/edge_benchmark/lelan_hybrid.py", line 17, in __init__
+    if sha256_file(checkpoint) != checkpoint_hash or sha256_file(engine) != engine_hash:
+  File "/code/edge_benchmark/lelan_baseline.py", line 70, in sha256_file
+    with path.open("rb") as stream:
+  File "/usr/lib/python3.8/pathlib.py", line 1222, in open
+    return io.open(self, mode, buffering, encoding, errors, newline,
+  File "/usr/lib/python3.8/pathlib.py", line 1078, in _opener
+    return self._accessor.open(self, flags, mode)
+FileNotFoundError: [Errno 2] No such file or directory: '/compact/clip_text_fp32.pt'
