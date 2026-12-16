@@ -53,9 +53,9 @@ The proposal ([specification](../PROJECT_RECOVERY/PROJECT_SPEC.md)) asks for a L
 | Split by whole trajectories, fine-tune LeLaN | Done | **To do** |
 | FP16 optimization | Done | Done and timed on recorded images |
 | Further quantization (INT8) | Not done | **To investigate**, optional if FP16 is enough |
-| Repeated matched trials of pretrained, fine-tuned and optimized | Running | **To do** |
-| Metrics 1–4: target selection, navigation success, collision rate, intervention rate | Running | **To do** |
-| Metrics 5–9: mean and p95 latency, rate, model size, GPU memory | Running | [Measured on the Jetson for the pretrained model](../PROJECT_RECOVERY/RESULTS.md); repeat for the model trained on real data |
+| Repeated matched trials of pretrained, fine-tuned and optimized | Paused, 27 of 96 done | **To do** |
+| Metrics 1–4: target selection, navigation success, collision rate, intervention rate | When the trials are finished | **To do** |
+| Metrics 5–9: mean and p95 latency, rate, model size, GPU memory | When the trials are finished | [Measured on the Jetson for the pretrained model](../PROJECT_RECOVERY/RESULTS.md); repeat for the model trained on real data |
 | Live demonstration and presentation | – | **To do** |
 
 Optional in the plan and not required for the goal: search for hidden objects, mapping and return to start. Their software exists and was rehearsed with generated inputs; it was never run as a physical mission. Earlier plans are kept in the [roadmap](../PROJECT_RECOVERY/ROADMAP.md), the [requirement tracking](../PROJECT_RECOVERY/REQUIREMENTS_TRACEABILITY.md) and the [integration plan](../PROJECT_RECOVERY/FINAL_INTEGRATION.md).
@@ -71,7 +71,7 @@ Optional in the plan and not required for the goal: search for hidden objects, m
 | Demonstration recorder and training pipeline | Written; used for 48 simulated demonstrations | [`code/demonstrations`](../code/demonstrations/) |
 | Gazebo model of LM-003367 with the lab's safety layer | Done | [`simulation`](../simulation/README.md) |
 | Fine-tuning LeLaN | Done on simulated demonstrations | [Results](../simulation/results/finetune/) |
-| Pretrained / fine-tuned / FP16 comparison | Running: 96 trials on a plan frozen beforehand | [Method](../simulation/README.md) |
+| Pretrained / fine-tuned / FP16 comparison | Paused: 27 of 96 planned trials done | [Method](../simulation/README.md) |
 
 ## 4. What has been achieved
 
@@ -91,12 +91,12 @@ Optional in the plan and not required for the goal: search for hidden objects, m
 Imitating demonstrations better does not prove better navigation. That is what the closed-loop comparison measures.
 
 <!-- study -->
-**Closed-loop comparison (running).** 32 new scenes are driven by each of the three models, followed by a control in which the same scenes name a different object. The control is needed because the named object is also the nearest one in 24 of the 32 scenes, so a model that ignores the words could still score well. No result is quoted until all trials are finished.
+**Closed-loop comparison (paused, 27 of 96 trials done).** 32 new scenes are to be driven by each of the three models, followed by a control in which the same scenes name a different object. The control is needed because the named object is also the nearest one in 24 of the 32 scenes, so a model that ignores the words could still score well. No result is quoted until all trials are finished. To continue from where it stopped: `bash simulation/supervise.sh ~/sim-work/study-01 run`, then the same with `control`.
 <!-- /study -->
 
 ## 5. Next steps to make it fully work
 
-Steps 1 to 6 need a person beside the real robot with the hardware stop in hand. Commands are in the [final runbook](FINAL_RUNBOOK.md).
+Finish the simulated comparison and its control first; that needs no robot. Steps 1, 2, 4 and 6 need a person beside the real robot with the hardware stop in hand. Commands are in the [final runbook](FINAL_RUNBOOK.md).
 
 | # | Step | Done when |
 | --- | --- | --- |
