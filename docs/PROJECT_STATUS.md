@@ -1,6 +1,6 @@
 # LIMO-NAV: how it works, what is done, what is next
 
-Status on 16 December 2026. This page is the starting point. Details are linked.
+Status on 16 December 2026. This page is the starting point. Details are linked. To continue the work, see [NEXT_SESSION.md](NEXT_SESSION.md).
 
 **In one paragraph.** A person types an instruction such as "go to the chair". A vision-language-action model (LeLaN) on the robot's Jetson looks at the camera image and the sentence and outputs a speed and a turn rate, ten times per second. Independent LiDAR safety software decides whether the robot may carry them out. The complete chain has been built and works in simulation. On the real robot only stationary, read-only checks have been made. **The real robot has not yet been driven by this software.**
 
@@ -48,7 +48,7 @@ The proposal ([specification](../PROJECT_RECOVERY/PROJECT_SPEC.md)) asks for a L
 | Planned | Simulation | Real robot |
 | --- | --- | --- |
 | Text and camera image → navigation action, on the Jetson | Done | Inference done on live images; never used to drive |
-| Independent LiDAR safety layer | Done: stops and holds | Installed and running; stopping not yet tested |
+| Independent LiDAR safety layer | Done: stops and holds | Installed; stopping not yet tested |
 | 30–60 synchronized teleoperated demonstrations | 48, by a scripted driver | **0: to do** |
 | Split by whole trajectories, fine-tune LeLaN | Done | **To do** |
 | FP16 optimization | Done | Done and timed on recorded images |

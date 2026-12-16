@@ -1,0 +1,962 @@
+[
+ {
+  "id": "trials-200-00-0",
+  "group": "trials-200-00",
+  "target": "ball",
+  "prompt": "go to the ball",
+  "robot": [
+   -0.312,
+   0.595,
+   -0.133
+  ],
+  "objects": {
+   "ball": [
+    2.341,
+    -0.432,
+    1.133
+   ],
+   "nightstand": [
+    2.044,
+    1.395,
+    1.372
+   ],
+   "trash_can": [
+    4.11,
+    1.959,
+    -1.761
+   ]
+  },
+  "radius_m": 0.5,
+  "time_limit_s": 75.0
+ },
+ {
+  "id": "trials-200-01-0",
+  "group": "trials-200-01",
+  "target": "chair",
+  "prompt": "go to the chair",
+  "robot": [
+   -0.695,
+   -0.689,
+   -0.146
+  ],
+  "objects": {
+   "chair": [
+    1.768,
+    -1.815,
+    -2.322
+   ],
+   "nightstand": [
+    1.293,
+    -0.322,
+    0.651
+   ],
+   "trash_can": [
+    4.409,
+    -1.492,
+    0.168
+   ]
+  },
+  "radius_m": 0.5,
+  "time_limit_s": 75.0
+ },
+ {
+  "id": "trials-200-02-0",
+  "group": "trials-200-02",
+  "target": "nightstand",
+  "prompt": "go to the cabinet",
+  "robot": [
+   0.426,
+   0.674,
+   -0.001
+  ],
+  "objects": {
+   "nightstand": [
+    2.93,
+    1.653,
+    -1.068
+   ],
+   "ball": [
+    4.233,
+    -0.877,
+    -2.272
+   ],
+   "trash_can": [
+    2.615,
+    -0.142,
+    2.804
+   ]
+  },
+  "radius_m": 0.5,
+  "time_limit_s": 75.0
+ },
+ {
+  "id": "trials-200-03-0",
+  "group": "trials-200-03",
+  "target": "trash_can",
+  "prompt": "go to the trash can",
+  "robot": [
+   -0.616,
+   1.065,
+   -0.245
+  ],
+  "objects": {
+   "trash_can": [
+    2.066,
+    1.431,
+    -1.757
+   ],
+   "nightstand": [
+    4.218,
+    -2.037,
+    -1.302
+   ],
+   "ball": [
+    3.072,
+    0.691,
+    -2.318
+   ]
+  },
+  "radius_m": 0.5,
+  "time_limit_s": 75.0
+ },
+ {
+  "id": "trials-200-04-0",
+  "group": "trials-200-04",
+  "target": "ball",
+  "prompt": "go to the ball",
+  "robot": [
+   0.504,
+   1.189,
+   -0.599
+  ],
+  "objects": {
+   "ball": [
+    3.034,
+    0.29,
+    1.573
+   ],
+   "trash_can": [
+    2.056,
+    -0.398,
+    1.152
+   ],
+   "nightstand": [
+    4.319,
+    -0.916,
+    -0.691
+   ]
+  },
+  "radius_m": 0.5,
+  "time_limit_s": 75.0
+ },
+ {
+  "id": "trials-200-05-0",
+  "group": "trials-200-05",
+  "target": "chair",
+  "prompt": "go to the chair",
+  "robot": [
+   0.436,
+   -0.826,
+   -0.412
+  ],
+  "objects": {
+   "chair": [
+    3.068,
+    -2.062,
+    0.086
+   ],
+   "trash_can": [
+    2.507,
+    -0.941,
+    2.432
+   ],
+   "nightstand": [
+    4.361,
+    -1.159,
+    -1.081
+   ]
+  },
+  "radius_m": 0.5,
+  "time_limit_s": 75.0
+ },
+ {
+  "id": "trials-200-06-0",
+  "group": "trials-200-06",
+  "target": "nightstand",
+  "prompt": "go to the cabinet",
+  "robot": [
+   -0.064,
+   0.366,
+   -0.366
+  ],
+  "objects": {
+   "nightstand": [
+    2.244,
+    -1.57,
+    0.824
+   ],
+   "chair": [
+    2.021,
+    0.303,
+    -2.831
+   ],
+   "ball": [
+    3.44,
+    -0.294,
+    -2.482
+   ]
+  },
+  "radius_m": 0.5,
+  "time_limit_s": 75.0
+ },
+ {
+  "id": "trials-200-07-0",
+  "group": "trials-200-07",
+  "target": "trash_can",
+  "prompt": "go to the trash can",
+  "robot": [
+   -0.41,
+   -0.727,
+   0.273
+  ],
+  "objects": {
+   "trash_can": [
+    1.247,
+    0.474,
+    -2.885
+   ],
+   "ball": [
+    4.355,
+    1.153,
+    -0.275
+   ],
+   "chair": [
+    2.054,
+    -0.558,
+    1.593
+   ]
+  },
+  "radius_m": 0.5,
+  "time_limit_s": 75.0
+ },
+ {
+  "id": "trials-200-08-0",
+  "group": "trials-200-08",
+  "target": "ball",
+  "prompt": "go to the ball",
+  "robot": [
+   -0.236,
+   -0.508,
+   0.296
+  ],
+  "objects": {
+   "ball": [
+    1.915,
+    0.14,
+    0.632
+   ],
+   "chair": [
+    4.329,
+    0.768,
+    -1.643
+   ],
+   "trash_can": [
+    2.484,
+    1.167,
+    -0.463
+   ]
+  },
+  "radius_m": 0.5,
+  "time_limit_s": 75.0
+ },
+ {
+  "id": "trials-200-09-0",
+  "group": "trials-200-09",
+  "target": "chair",
+  "prompt": "go to the chair",
+  "robot": [
+   0.026,
+   0.754,
+   -0.367
+  ],
+  "objects": {
+   "chair": [
+    2.088,
+    0.379,
+    2.217
+   ],
+   "nightstand": [
+    4.172,
+    -1.084,
+    0.049
+   ],
+   "ball": [
+    2.227,
+    -1.509,
+    -0.323
+   ]
+  },
+  "radius_m": 0.5,
+  "time_limit_s": 75.0
+ },
+ {
+  "id": "trials-200-10-0",
+  "group": "trials-200-10",
+  "target": "nightstand",
+  "prompt": "go to the cabinet",
+  "robot": [
+   -0.321,
+   -1.121,
+   0.275
+  ],
+  "objects": {
+   "nightstand": [
+    1.945,
+    -0.907,
+    2.593
+   ],
+   "ball": [
+    3.685,
+    1.978,
+    1.376
+   ],
+   "trash_can": [
+    2.248,
+    1.332,
+    0.671
+   ]
+  },
+  "radius_m": 0.5,
+  "time_limit_s": 75.0
+ },
+ {
+  "id": "trials-200-11-0",
+  "group": "trials-200-11",
+  "target": "trash_can",
+  "prompt": "go to the trash can",
+  "robot": [
+   0.541,
+   -1.269,
+   0.383
+  ],
+  "objects": {
+   "trash_can": [
+    2.96,
+    -1.178,
+    -2.6
+   ],
+   "chair": [
+    3.79,
+    2.032,
+    -2.185
+   ],
+   "ball": [
+    2.559,
+    0.736,
+    2.798
+   ]
+  },
+  "radius_m": 0.5,
+  "time_limit_s": 75.0
+ },
+ {
+  "id": "trials-200-12-0",
+  "group": "trials-200-12",
+  "target": "ball",
+  "prompt": "go to the ball",
+  "robot": [
+   0.311,
+   1.235,
+   -0.13
+  ],
+  "objects": {
+   "ball": [
+    2.667,
+    1.762,
+    -0.112
+   ],
+   "chair": [
+    4.238,
+    1.176,
+    -1.148
+   ],
+   "trash_can": [
+    3.258,
+    -0.387,
+    0.535
+   ]
+  },
+  "radius_m": 0.5,
+  "time_limit_s": 75.0
+ },
+ {
+  "id": "trials-200-13-0",
+  "group": "trials-200-13",
+  "target": "chair",
+  "prompt": "go to the chair",
+  "robot": [
+   -0.833,
+   -0.788,
+   0.051
+  ],
+  "objects": {
+   "chair": [
+    1.626,
+    -1.267,
+    2.568
+   ],
+   "ball": [
+    1.719,
+    0.603,
+    -0.95
+   ],
+   "trash_can": [
+    2.705,
+    1.317,
+    3.012
+   ]
+  },
+  "radius_m": 0.5,
+  "time_limit_s": 75.0
+ },
+ {
+  "id": "trials-200-14-0",
+  "group": "trials-200-14",
+  "target": "nightstand",
+  "prompt": "go to the cabinet",
+  "robot": [
+   -0.899,
+   1.042,
+   -0.111
+  ],
+  "objects": {
+   "nightstand": [
+    1.378,
+    1.675,
+    -2.011
+   ],
+   "ball": [
+    3.129,
+    -1.059,
+    0.891
+   ],
+   "trash_can": [
+    4.412,
+    0.891,
+    0.126
+   ]
+  },
+  "radius_m": 0.5,
+  "time_limit_s": 75.0
+ },
+ {
+  "id": "trials-200-15-0",
+  "group": "trials-200-15",
+  "target": "trash_can",
+  "prompt": "go to the trash can",
+  "robot": [
+   0.069,
+   -1.161,
+   0.104
+  ],
+  "objects": {
+   "trash_can": [
+    2.324,
+    -1.671,
+    1.254
+   ],
+   "nightstand": [
+    4.091,
+    1.226,
+    2.497
+   ],
+   "chair": [
+    2.407,
+    0.219,
+    -2.016
+   ]
+  },
+  "radius_m": 0.5,
+  "time_limit_s": 75.0
+ },
+ {
+  "id": "trials-200-16-0",
+  "group": "trials-200-16",
+  "target": "ball",
+  "prompt": "go to the ball",
+  "robot": [
+   -0.445,
+   0.215,
+   -0.538
+  ],
+  "objects": {
+   "ball": [
+    1.339,
+    -1.907,
+    -2.024
+   ],
+   "trash_can": [
+    2.441,
+    0.067,
+    -0.234
+   ],
+   "chair": [
+    4.121,
+    -0.021,
+    -2.187
+   ]
+  },
+  "radius_m": 0.5,
+  "time_limit_s": 75.0
+ },
+ {
+  "id": "trials-200-17-0",
+  "group": "trials-200-17",
+  "target": "chair",
+  "prompt": "go to the chair",
+  "robot": [
+   -0.716,
+   -1.203,
+   -0.191
+  ],
+  "objects": {
+   "chair": [
+    1.354,
+    -1.856,
+    -0.931
+   ],
+   "nightstand": [
+    3.302,
+    -1.741,
+    -0.196
+   ],
+   "ball": [
+    3.93,
+    0.305,
+    -1.179
+   ]
+  },
+  "radius_m": 0.5,
+  "time_limit_s": 75.0
+ },
+ {
+  "id": "trials-200-18-0",
+  "group": "trials-200-18",
+  "target": "nightstand",
+  "prompt": "go to the cabinet",
+  "robot": [
+   -0.274,
+   -0.37,
+   -0.227
+  ],
+  "objects": {
+   "nightstand": [
+    1.726,
+    -1.221,
+    -0.954
+   ],
+   "ball": [
+    3.937,
+    0.086,
+    -1.864
+   ],
+   "trash_can": [
+    1.271,
+    0.004,
+    -2.634
+   ]
+  },
+  "radius_m": 0.5,
+  "time_limit_s": 75.0
+ },
+ {
+  "id": "trials-200-19-0",
+  "group": "trials-200-19",
+  "target": "trash_can",
+  "prompt": "go to the trash can",
+  "robot": [
+   -0.548,
+   1.056,
+   -0.061
+  ],
+  "objects": {
+   "trash_can": [
+    1.672,
+    1.705,
+    -2.385
+   ],
+   "ball": [
+    4.186,
+    -1.799,
+    -0.964
+   ],
+   "nightstand": [
+    1.96,
+    -0.415,
+    0.384
+   ]
+  },
+  "radius_m": 0.5,
+  "time_limit_s": 75.0
+ },
+ {
+  "id": "trials-200-20-0",
+  "group": "trials-200-20",
+  "target": "ball",
+  "prompt": "go to the ball",
+  "robot": [
+   -0.337,
+   -1.033,
+   0.001
+  ],
+  "objects": {
+   "ball": [
+    2.453,
+    -1.873,
+    -0.042
+   ],
+   "nightstand": [
+    4.569,
+    1.638,
+    2.623
+   ],
+   "trash_can": [
+    3.864,
+    -2.004,
+    -1.244
+   ]
+  },
+  "radius_m": 0.5,
+  "time_limit_s": 75.0
+ },
+ {
+  "id": "trials-200-21-0",
+  "group": "trials-200-21",
+  "target": "chair",
+  "prompt": "go to the chair",
+  "robot": [
+   -0.223,
+   0.644,
+   0.167
+  ],
+  "objects": {
+   "chair": [
+    2.28,
+    0.278,
+    0.472
+   ],
+   "trash_can": [
+    2.233,
+    1.711,
+    -0.767
+   ],
+   "ball": [
+    4.346,
+    -0.847,
+    -2.033
+   ]
+  },
+  "radius_m": 0.5,
+  "time_limit_s": 75.0
+ },
+ {
+  "id": "trials-200-22-0",
+  "group": "trials-200-22",
+  "target": "nightstand",
+  "prompt": "go to the cabinet",
+  "robot": [
+   -0.022,
+   -0.332,
+   0.431
+  ],
+  "objects": {
+   "nightstand": [
+    2.436,
+    -0.039,
+    1.004
+   ],
+   "ball": [
+    2.412,
+    2.038,
+    1.383
+   ],
+   "chair": [
+    3.91,
+    1.078,
+    1.569
+   ]
+  },
+  "radius_m": 0.5,
+  "time_limit_s": 75.0
+ },
+ {
+  "id": "trials-200-23-0",
+  "group": "trials-200-23",
+  "target": "trash_can",
+  "prompt": "go to the trash can",
+  "robot": [
+   0.099,
+   1.128,
+   -0.087
+  ],
+  "objects": {
+   "trash_can": [
+    2.176,
+    1.228,
+    -3.09
+   ],
+   "ball": [
+    4.487,
+    0.449,
+    -0.291
+   ],
+   "nightstand": [
+    3.269,
+    2.01,
+    3.045
+   ]
+  },
+  "radius_m": 0.5,
+  "time_limit_s": 75.0
+ },
+ {
+  "id": "trials-200-24-0",
+  "group": "trials-200-24",
+  "target": "ball",
+  "prompt": "go to the ball",
+  "robot": [
+   -0.205,
+   -1.206,
+   0.393
+  ],
+  "objects": {
+   "ball": [
+    2.607,
+    -1.125,
+    0.615
+   ],
+   "nightstand": [
+    1.964,
+    0.291,
+    -1.885
+   ],
+   "trash_can": [
+    2.048,
+    1.656,
+    -0.596
+   ]
+  },
+  "radius_m": 0.5,
+  "time_limit_s": 75.0
+ },
+ {
+  "id": "trials-200-25-0",
+  "group": "trials-200-25",
+  "target": "chair",
+  "prompt": "go to the chair",
+  "robot": [
+   -0.715,
+   -0.896,
+   0.246
+  ],
+  "objects": {
+   "chair": [
+    1.291,
+    0.318,
+    0.403
+   ],
+   "nightstand": [
+    3.583,
+    1.916,
+    -1.005
+   ],
+   "ball": [
+    3.062,
+    -1.52,
+    -2.376
+   ]
+  },
+  "radius_m": 0.5,
+  "time_limit_s": 75.0
+ },
+ {
+  "id": "trials-200-26-0",
+  "group": "trials-200-26",
+  "target": "nightstand",
+  "prompt": "go to the cabinet",
+  "robot": [
+   -0.89,
+   0.595,
+   0.204
+  ],
+  "objects": {
+   "nightstand": [
+    1.95,
+    1.678,
+    -1.628
+   ],
+   "trash_can": [
+    3.563,
+    1.789,
+    -0.266
+   ],
+   "ball": [
+    2.109,
+    -0.396,
+    -2.901
+   ]
+  },
+  "radius_m": 0.5,
+  "time_limit_s": 75.0
+ },
+ {
+  "id": "trials-200-27-0",
+  "group": "trials-200-27",
+  "target": "trash_can",
+  "prompt": "go to the trash can",
+  "robot": [
+   -0.624,
+   -1.229,
+   0.376
+  ],
+  "objects": {
+   "trash_can": [
+    1.491,
+    -0.929,
+    1.04
+   ],
+   "ball": [
+    2.01,
+    1.491,
+    2.454
+   ],
+   "nightstand": [
+    2.972,
+    -0.342,
+    1.899
+   ]
+  },
+  "radius_m": 0.5,
+  "time_limit_s": 75.0
+ },
+ {
+  "id": "trials-200-28-0",
+  "group": "trials-200-28",
+  "target": "ball",
+  "prompt": "go to the ball",
+  "robot": [
+   -0.882,
+   -0.35,
+   0.306
+  ],
+  "objects": {
+   "ball": [
+    1.32,
+    0.528,
+    0.988
+   ],
+   "nightstand": [
+    2.941,
+    0.712,
+    0.732
+   ],
+   "trash_can": [
+    2.402,
+    -0.989,
+    1.74
+   ]
+  },
+  "radius_m": 0.5,
+  "time_limit_s": 75.0
+ },
+ {
+  "id": "trials-200-29-0",
+  "group": "trials-200-29",
+  "target": "chair",
+  "prompt": "go to the chair",
+  "robot": [
+   -0.477,
+   0.467,
+   0.098
+  ],
+  "objects": {
+   "chair": [
+    2.144,
+    -0.199,
+    2.086
+   ],
+   "trash_can": [
+    4.405,
+    -1.093,
+    -1.873
+   ],
+   "ball": [
+    3.549,
+    1.955,
+    -1.772
+   ]
+  },
+  "radius_m": 0.5,
+  "time_limit_s": 75.0
+ },
+ {
+  "id": "trials-200-30-0",
+  "group": "trials-200-30",
+  "target": "nightstand",
+  "prompt": "go to the cabinet",
+  "robot": [
+   -0.027,
+   -0.651,
+   0.093
+  ],
+  "objects": {
+   "nightstand": [
+    1.937,
+    -1.002,
+    1.247
+   ],
+   "ball": [
+    4.57,
+    0.606,
+    -1.457
+   ],
+   "chair": [
+    3.525,
+    -1.101,
+    -2.408
+   ]
+  },
+  "radius_m": 0.5,
+  "time_limit_s": 75.0
+ },
+ {
+  "id": "trials-200-31-0",
+  "group": "trials-200-31",
+  "target": "trash_can",
+  "prompt": "go to the trash can",
+  "robot": [
+   -0.454,
+   0.864,
+   -0.185
+  ],
+  "objects": {
+   "trash_can": [
+    1.239,
+    1.199,
+    2.918
+   ],
+   "chair": [
+    2.408,
+    -1.431,
+    2.855
+   ],
+   "nightstand": [
+    3.137,
+    1.05,
+    -2.4
+   ]
+  },
+  "radius_m": 0.5,
+  "time_limit_s": 75.0
+ }
+]

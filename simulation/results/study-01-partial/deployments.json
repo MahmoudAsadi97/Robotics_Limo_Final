@@ -1,0 +1,50 @@
+{
+ "pretrained": {
+  "image": "sha256:b1b713d9c0dcdb03d25a6fbe79c302f31257fe4301edccc5e8251a7cfe55b305",
+  "precision": "fp32",
+  "checkpoint_sha256": "654fa4f4c26f01f1c99451c1d1ed3ef9f2a470f065cf1c3681b73673963f8a48",
+  "files": {
+   "code/vla_drive/policy_server.py": "00df2cd48d0049a5f6c886b4d0605413b6b230399ccfcac152eccd4821848c7a",
+   "code/vla_drive/governor.py": "052f5518d0a238389ad57f66bdf74644450421a3925a968d28d1a200a0e5be91",
+   "code/vla_drive/vla_node.py": "d57d29c6e186cfaa5c57477f1ec5e3c980b966dd9be0bd1695c2c0c7fdfdc4ba",
+   "code/edge_benchmark/lelan_baseline.py": "5211c486976677e6875deef3bf7ef846974f8acffc248a4c2c3138a05afd58de",
+   "PROJECT_RECOVERY/config/safety.example.json": "bc1fac73acd5e87f364485879d4663d28b8438262a5770c5d79a93707158c92b",
+   "simulation/sim_trials.py": "649417378cb2d36d55f9c470baf6d649e819f897252c43c6d7ed874568b1f5fb",
+   "simulation/models/limo_pro/model.sdf": "53897564de777a786e7db5b3fd09a49ed779df1c2164e35efea07befd05002f5",
+   "simulation/worlds/approach_arena.sdf": "c78f9fdda201588c30ed51106426b9dc43499c6b78a98348b8b5065642df88ee"
+  },
+  "weights": "~/limo-edge-artifacts.vaDkd2GH/lelan_finetuned.pth"
+ },
+ "finetuned": {
+  "image": "sha256:b1b713d9c0dcdb03d25a6fbe79c302f31257fe4301edccc5e8251a7cfe55b305",
+  "precision": "fp32",
+  "checkpoint_sha256": "4a1521142e288ff71d87362f494d4d0beef52d561a6d5c2ee1e68afebe92ab6a",
+  "files": {
+   "code/vla_drive/policy_server.py": "00df2cd48d0049a5f6c886b4d0605413b6b230399ccfcac152eccd4821848c7a",
+   "code/vla_drive/governor.py": "052f5518d0a238389ad57f66bdf74644450421a3925a968d28d1a200a0e5be91",
+   "code/vla_drive/vla_node.py": "d57d29c6e186cfaa5c57477f1ec5e3c980b966dd9be0bd1695c2c0c7fdfdc4ba",
+   "code/edge_benchmark/lelan_baseline.py": "5211c486976677e6875deef3bf7ef846974f8acffc248a4c2c3138a05afd58de",
+   "PROJECT_RECOVERY/config/safety.example.json": "bc1fac73acd5e87f364485879d4663d28b8438262a5770c5d79a93707158c92b",
+   "simulation/sim_trials.py": "649417378cb2d36d55f9c470baf6d649e819f897252c43c6d7ed874568b1f5fb",
+   "simulation/models/limo_pro/model.sdf": "53897564de777a786e7db5b3fd09a49ed779df1c2164e35efea07befd05002f5",
+   "simulation/worlds/approach_arena.sdf": "c78f9fdda201588c30ed51106426b9dc43499c6b78a98348b8b5065642df88ee"
+  },
+  "weights": "~/sim-work/run-01/finetune/best.pth"
+ },
+ "finetuned-fp16": {
+  "image": "sha256:b1b713d9c0dcdb03d25a6fbe79c302f31257fe4301edccc5e8251a7cfe55b305",
+  "precision": "amp-fp16",
+  "checkpoint_sha256": "4a1521142e288ff71d87362f494d4d0beef52d561a6d5c2ee1e68afebe92ab6a",
+  "files": {
+   "code/vla_drive/policy_server.py": "00df2cd48d0049a5f6c886b4d0605413b6b230399ccfcac152eccd4821848c7a",
+   "code/vla_drive/governor.py": "052f5518d0a238389ad57f66bdf74644450421a3925a968d28d1a200a0e5be91",
+   "code/vla_drive/vla_node.py": "d57d29c6e186cfaa5c57477f1ec5e3c980b966dd9be0bd1695c2c0c7fdfdc4ba",
+   "code/edge_benchmark/lelan_baseline.py": "5211c486976677e6875deef3bf7ef846974f8acffc248a4c2c3138a05afd58de",
+   "PROJECT_RECOVERY/config/safety.example.json": "bc1fac73acd5e87f364485879d4663d28b8438262a5770c5d79a93707158c92b",
+   "simulation/sim_trials.py": "649417378cb2d36d55f9c470baf6d649e819f897252c43c6d7ed874568b1f5fb",
+   "simulation/models/limo_pro/model.sdf": "53897564de777a786e7db5b3fd09a49ed779df1c2164e35efea07befd05002f5",
+   "simulation/worlds/approach_arena.sdf": "c78f9fdda201588c30ed51106426b9dc43499c6b78a98348b8b5065642df88ee"
+  },
+  "weights": "~/sim-work/run-01/finetune/best.pth"
+ }
+}
