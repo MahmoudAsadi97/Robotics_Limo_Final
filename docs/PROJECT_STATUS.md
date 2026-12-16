@@ -29,7 +29,38 @@ LeLaN never reaches the motors directly. If the model, the camera, the LiDAR or 
 
 The repository also holds a second, earlier approach: search with object detection, mapping and Nav2, then return to the start ([README](../README.md#how-a-mission-works)). It is an extension; the proposal's goal is the LeLaN approach above.
 
-## 2. What has been done
+### The robot
+
+| | LM-003367 |
+| --- | --- |
+| Base | AgileX LIMO Pro, 0.322 × 0.220 m, four wheels, steered by wheel-speed difference in this project |
+| Computer | NVIDIA Jetson Orin Nano, 6 cores, 7.5 GB shared by CPU and GPU, Ubuntu 20.04 |
+| Sensors | Orbbec Dabai colour and depth camera, YDLIDAR T-mini Pro (220° used, about 10 Hz), wheel odometry, IMU |
+| Robot software | Lab Docker stack in ROS 2 Jazzy: drivers, safety layer, mapping, Nav2, web page |
+| Model software | LeLaN in PyTorch 2.2 in a separate GPU container |
+
+Every measured value, topic, frame and container is in the [robot inventory](ROBOT_INVENTORY.md). Earlier records cover [configuration](../PROJECT_RECOVERY/ROBOT_CONFIGURATION.md) and [architecture](../PROJECT_RECOVERY/ARCHITECTURE.md).
+
+## 2. The original plan and where it stands
+
+The proposal ([specification](../PROJECT_RECOVERY/PROJECT_SPEC.md)) asks for a LIMO Pro that approaches a visible object named in text, using a fine-tuned vision-language-action model that runs on the robot, with independent LiDAR safety.
+
+| Planned | Simulation | Real robot |
+| --- | --- | --- |
+| Text and camera image → navigation action, on the Jetson | Done | Inference done on live images; never used to drive |
+| Independent LiDAR safety layer | Done: stops and holds | Installed and running; stopping not yet tested |
+| 30–60 synchronized teleoperated demonstrations | 48, by a scripted driver | **0: to do** |
+| Split by whole trajectories, fine-tune LeLaN | Done | **To do** |
+| FP16 optimization | Done | Done and timed on recorded images |
+| Further quantization (INT8) | Not done | **To investigate**, optional if FP16 is enough |
+| Repeated matched trials of pretrained, fine-tuned and optimized | Running | **To do** |
+| Metrics 1–4: target selection, navigation success, collision rate, intervention rate | Running | **To do** |
+| Metrics 5–9: mean and p95 latency, rate, model size, GPU memory | Running | [Measured on the Jetson for the pretrained model](../PROJECT_RECOVERY/RESULTS.md); repeat for the model trained on real data |
+| Live demonstration and presentation | – | **To do** |
+
+Optional in the plan and not required for the goal: search for hidden objects, mapping and return to start. Their software exists and was rehearsed with generated inputs; it was never run as a physical mission. Earlier plans are kept in the [roadmap](../PROJECT_RECOVERY/ROADMAP.md), the [requirement tracking](../PROJECT_RECOVERY/REQUIREMENTS_TRACEABILITY.md) and the [integration plan](../PROJECT_RECOVERY/FINAL_INTEGRATION.md).
+
+## 3. What has been done
 
 | Part | State | Evidence |
 | --- | --- | --- |
@@ -42,7 +73,7 @@ The repository also holds a second, earlier approach: search with object detecti
 | Fine-tuning LeLaN | Done on simulated demonstrations | [Results](../simulation/results/finetune/) |
 | Pretrained / fine-tuned / FP16 comparison | Running: 96 trials on a plan frozen beforehand | [Method](../simulation/README.md) |
 
-## 3. What has been achieved
+## 4. What has been achieved
 
 **On the real robot (stationary):** preflight and idle checks passed, all sensors stream, and the command route is as expected. A LiDAR driver setting that had turned the scan by 180° was noticed, so that the safety zones looked backwards; the team's driver fix is confirmed in the live scan.
 
@@ -63,7 +94,7 @@ Imitating demonstrations better does not prove better navigation. That is what t
 **Closed-loop comparison (running).** 32 new scenes are driven by each of the three models, followed by a control in which the same scenes name a different object. The control is needed because the named object is also the nearest one in 24 of the 32 scenes, so a model that ignores the words could still score well. No result is quoted until all trials are finished.
 <!-- /study -->
 
-## 4. Next steps to make it fully work
+## 5. Next steps to make it fully work
 
 Steps 1 to 6 need a person beside the real robot with the hardware stop in hand. Commands are in the [final runbook](FINAL_RUNBOOK.md).
 
@@ -83,6 +114,6 @@ Steps 1 to 6 need a person beside the real robot with the hardware stop in hand.
 - **Turning rule.** The LiDAR sees 220°, so the strict rule "any turn needs a full 360° view" would block every LeLaN drive. The simulation uses `--turn-check arc`, which checks a wider front sector.
 - **Speed limit.** The lab stack has none of its own. Only the sender limits speed.
 - **Memory.** LeLaN, the full lab stack and anything else large do not fit together. Stop the perception jobs that a trial does not need ([measurements](ROBOT_INVENTORY.md#memory-what-fits-on-the-computer)).
-- **Baseline.** The "pretrained" weights are the checkpoint available to the team (SHA-256 `654fa4f4…`), not the LeLaN authors' original file. State this in the report.
+- **Baseline.** The "pretrained" weights (SHA-256 `654fa4f4…`) are a LeLaN checkpoint that Stanford had already fine-tuned in simulation, not the LeLaN authors' original file. Obtain the original or state this in the report.
 
 **What simulation cannot tell us:** real lighting and clutter, wheel slip, braking distance, camera blur and the depth-based low-obstacle zone. The fine-tuned weights learned rendered images, so they should be a starting point for step 5, not the final model.
