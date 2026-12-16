@@ -1,0 +1,30 @@
+{
+  "rows": [
+    {
+      "model": "pretrained",
+      "test_trajectories": 6,
+      "first_action_mae": [
+        0.04176816337746354,
+        0.06595967887250768
+      ],
+      "horizon_mae": [
+        0.07094468052188556,
+        0.04416107526049018
+      ],
+      "weights": "654fa4f4c26f"
+    },
+    {
+      "model": "fine-tuned",
+      "test_trajectories": 6,
+      "first_action_mae": [
+        0.01687910978642362,
+        0.019104827315337802
+      ],
+      "horizon_mae": [
+        0.018325588045020897,
+        0.005572812398895621
+      ],
+      "weights": "4a1521142e28"
+    }
+  ]
+}

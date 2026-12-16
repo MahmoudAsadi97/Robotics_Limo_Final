@@ -1,0 +1,31 @@
+{
+  "provenance": "simulation",
+  "initial_sha256": "654fa4f4c26f01f1c99451c1d1ed3ef9f2a470f065cf1c3681b73673963f8a48",
+  "manifest_sha256": "3ae40934f8137c298a213c17f6902255a08039bf36de4cde46bb2f8f8cfb2964",
+  "checkpoint_sha256": "4a1521142e288ff71d87362f494d4d0beef52d561a6d5c2ee1e68afebe92ab6a",
+  "dataset_index_sha256": "5ac3c74a47545f1b6235aedb15df9ae45431a54bad39f85e2a903cd58f5d69cb",
+  "architecture_revision": "a41d478cb966eabce78af2b79e6cbfef3aebd589",
+  "torch": "2.2.0",
+  "python": "3.8.10",
+  "device": "cuda",
+  "hardware": "Orin",
+  "seed": 42,
+  "batch_size": 16,
+  "epochs": 40,
+  "learning_rate": 0.0001,
+  "trainable": "dist_pred_net",
+  "optimizer": "AdamW",
+  "loss": "velocity-scale-normalized MSE",
+  "dataset_format": 2,
+  "observed_pairs": {
+    "train": 163308,
+    "validation": 27101
+  },
+  "windows": {
+    "train": 8184,
+    "validation": 1360
+  },
+  "best_validation_epoch": 10,
+  "best_validation_loss": 0.000817167390213054,
+  "elapsed_s": 515.9520762719999
+}

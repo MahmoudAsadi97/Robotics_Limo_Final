@@ -6,6 +6,8 @@ The operator enters a request such as *find the black box*. The system uses the 
 
 **Status on 15 December 2026** · The team verified stationary sensing and mapping on hardware. An isolated Nav2 run demonstrated search and return with generated inputs. Physical autonomous travel, braking on command loss and the complete round trip remain unverified. The latest directional checks blocked departure in all 24 recorded sensor pairs.
 
+**Update on 16 December 2026** · The LeLaN approach now runs end to end in a Gazebo model of LM-003367 with the lab's own safety layer. The physical robot has not been driven by it. **[Start here: how it works, what is done, what is next](docs/PROJECT_STATUS.md)**
+
 [Quick checks](#quick-checks) · [Results](#measured-results) · [Reproduction and publication notes](docs/SNAPSHOT.md) · [Experiment index](PROJECT_RECOVERY/EXPERIMENT_INDEX.md) · [Team and attribution](PROJECT_RECOVERY/TEAM_CONTRIBUTIONS.md)
 
 ## Two project goals
@@ -70,6 +72,8 @@ The first exercises the benchmark runner with a fixed CPU calculation. The secon
 
 | Area | Entry points |
 | --- | --- |
+| Simulation | [Gazebo model and study tools](simulation/README.md) · [Robot inventory](docs/ROBOT_INVENTORY.md) |
+| Final physical tests | [Final runbook](docs/FINAL_RUNBOOK.md) · [Motion acceptance tests](code/motion_check/motion_check.py) · [Live LeLaN bridge](code/vla_drive/vla_node.py) · [Demo recorder](code/demonstrations/record_demo.sh) · [Demo-to-results pipeline](code/demonstrations/run_pipeline.sh) |
 | Jetson deployment and performance | [Benchmark runner](code/edge_benchmark/README.md) · [Models](code/edge_benchmark/MODELS.md) · [Device checks](code/edge_deploy/README.md) |
 | Data preparation and evaluation | [Demonstration preparation](code/demonstrations/) · [Evaluation protocol](testing/evaluation/PROTOCOL.md) · [MCAP import](testing/evaluation/MCAP.md) · [Approach scoring](testing/evaluation/APPROACH.md) |
 | Perception and geometry | [Sensor relay](testing/integration/course_export.py) · [Object observations](testing/integration/search_perception.py) · [Transforms](testing/integration/sensor_tf.py) |
